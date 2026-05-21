@@ -3202,8 +3202,8 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="key_c_tab",
         classification=ItemClassification.progression,
         category="Key",
-        traits=["SideKey"],
-        duplicate_amount=2
+        duplicate_amount=2,
+        traits=["SideKey"]
     ),
     "Bulb of Hope": FF132ItemData(
         code=454,
@@ -5762,7 +5762,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         category="Artefact",
         traits=["Artefact"]
     ),
-    "Illusory Artefact": FF132ItemData(
+    "Illusionary Artefact": FF132ItemData(
         code=841,
         str_id="opt_ghsn01_cs",
         classification=ItemClassification.progression,

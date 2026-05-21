@@ -16,19 +16,21 @@ class FF132LocationData(NamedTuple):
 
 
 location_data_table: Dict[str, FF132LocationData] = {
-    "Initial - Initial Wild Artefacts": FF132LocationData(
+    "Historia Crux - Initial Wild Artefacts": FF132LocationData(
         region="Historia Crux",
         address=1,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
-        str_id="ran_init_silver"
+        str_id="ran_init_silver",
+        fixed_item="opt_silver"
     ),
-    "Initial - Initial Shop Levels": FF132LocationData(
+    "Historia Crux - Initial Shop Levels": FF132LocationData(
         region="Historia Crux",
         address=2,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="ran_init_shop",
+        fixed_item="key_shop_level"
     ),
     "New Bodhum: 3AF - Winding Way South": FF132LocationData(
         region="h_hm_AD0003",
@@ -2092,35 +2094,35 @@ location_data_table: Dict[str, FF132LocationData] = {
     "Void Beyond - Etro's Sorrow": FF132LocationData(
         region="h_sp_NA0100",
         address=297,
-        classification=LocationProgressType.EXCLUDED,
+        classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_spza001"
     ),
     "Void Beyond - Pulse's Resolution": FF132LocationData(
         region="h_sp_NA0100",
         address=298,
-        classification=LocationProgressType.EXCLUDED,
+        classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_spza002"
     ),
     "Void Beyond - Lindzei's Desire": FF132LocationData(
         region="h_sp_NA0100",
         address=299,
-        classification=LocationProgressType.EXCLUDED,
+        classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_spza003"
     ),
     "Void Beyond - Mwynn's Tenderness": FF132LocationData(
         region="h_sp_NA0100",
         address=300,
-        classification=LocationProgressType.EXCLUDED,
+        classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_spza004"
     ),
     "Void Beyond - Bhunivelze's Sleep": FF132LocationData(
         region="h_sp_NA0100",
         address=301,
-        classification=LocationProgressType.EXCLUDED,
+        classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_spza005"
     ),
@@ -2504,898 +2506,906 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="zfrgcmn_acfa002"
     ),
+    "Valhalla: ???AF - Victory": FF132LocationData(
+        region="h_va_NA0000",
+        address=355,
+        classification=LocationProgressType.DEFAULT,
+        type="treasure",
+        str_id="zvictory",
+        fixed_item="key_r_victory"
+    ),
     "Archylte Steppe: ???AF - Transcript: A Giant Mistake": FF132LocationData(
         region="h_gd_NA0900",
-        address=355,
+        address=356,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe001"
     ),
     "Oerba: 900AF - Transcript: Vanille's Truth": FF132LocationData(
         region="h_gw_AD0900",
-        address=356,
+        address=357,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe002"
     ),
     "Sunleth Waterscape: 900AF - Transcript: Mog's Marvelous Flan Plan": FF132LocationData(
         region="h_sn_AD0900",
-        address=357,
+        address=358,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe003"
     ),
     "Augusta Tower: 900AF - Transcript: Test Subjects": FF132LocationData(
         region="h_gt_AD0900",
-        address=358,
+        address=359,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe004"
     ),
     "Academia: 4XXAF - Transcript: The Future Is Hope": FF132LocationData(
         region="h_aa_AD0400",
-        address=359,
+        address=360,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe005"
     ),
     "New Bodhum: 900AF - Transcript: Beneath a Timeless Sky": FF132LocationData(
         region="h_hm_AD0900",
-        address=360,
+        address=361,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe006"
     ),
     "A Dying World: ???AF - Transcript: Heir to Chaos": FF132LocationData(
         region="h_dd_NA0900",
-        address=361,
+        address=362,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe007"
     ),
     "New Bodhum: 3AF - Transcript: Fate and Freedom": FF132LocationData(
         region="h_hp_AD0003",
-        address=362,
+        address=363,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zfrgcmn_pdxe008"
     ),
     "Bresha Ruins: 5AF - Progressive Shop Level (1)": FF132LocationData(
         region="h_bj_AD0005",
-        address=363,
+        address=364,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_01"
     ),
     "Yaschas Massif: 10AF - Progressive Shop Level (2)": FF132LocationData(
         region="h_gy_AD0010",
-        address=364,
+        address=365,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_02"
     ),
     "Oerba: 200AF - Progressive Shop Level (3)": FF132LocationData(
         region="h_gw_AD0200",
-        address=365,
+        address=366,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_03"
     ),
     "Sunleth Waterscape: 300AF - Progressive Shop Level (4)": FF132LocationData(
         region="h_sn_AD0300",
-        address=366,
+        address=367,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_04"
     ),
     "Archylte Steppe: ???AF - Progressive Shop Level (5)": FF132LocationData(
         region="h_gd_NA0000",
-        address=367,
+        address=368,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_05"
     ),
     "Academia: 400AF - Progressive Shop Level (6)": FF132LocationData(
         region="h_ac_AD0400",
-        address=368,
+        address=369,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_06"
     ),
     "Augusta Tower: 200AF - Progressive Shop Level (7)": FF132LocationData(
         region="h_gt_AD0200",
-        address=369,
+        address=370,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_07"
     ),
     "Academia: 4XXAF - Progressive Shop Level (8)": FF132LocationData(
         region="h_aa_AD0400",
-        address=370,
+        address=371,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_08"
     ),
     "A Dying World: 700AF - Progressive Shop Level (9)": FF132LocationData(
         region="h_dd_AD0700",
-        address=371,
+        address=372,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_09"
     ),
     "Academia: 500AF - Progressive Shop Level (10)": FF132LocationData(
         region="h_ac_AD0500",
-        address=372,
+        address=373,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zshop_level_10"
     ),
     "Valhalla: ???AF - Progressive Shop Level (11)": FF132LocationData(
         region="h_va_NA0000",
-        address=373,
+        address=374,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zshop_level_11"
     ),
     "Academia: 4XXAF - Central Bridge Gate Search Item (1)": FF132LocationData(
         region="h_aa_AD0400",
-        address=374,
+        address=375,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_001:1"
     ),
     "Academia: 4XXAF - Central Bridge Gate Search Item (2)": FF132LocationData(
         region="h_aa_AD0400",
-        address=375,
+        address=376,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_001:2"
     ),
     "Academia: 4XXAF - Grand Avenue Search Item (1)": FF132LocationData(
         region="h_aa_AD0400",
-        address=376,
+        address=377,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_002:1"
     ),
     "Academia: 4XXAF - Grand Avenue Search Item (2)": FF132LocationData(
         region="h_aa_AD0400",
-        address=377,
+        address=378,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_002:2"
     ),
     "Academia: 4XXAF - Grand Avenue Search Item (3)": FF132LocationData(
         region="h_aa_AD0400",
-        address=378,
+        address=379,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_002:3"
     ),
     "Academia: 4XXAF - New Town Search Item (1)": FF132LocationData(
         region="h_aa_AD0400",
-        address=379,
+        address=380,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_003:1"
     ),
     "Academia: 4XXAF - New Town Search Item (2)": FF132LocationData(
         region="h_aa_AD0400",
-        address=380,
+        address=381,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_003:2"
     ),
     "Academia: 4XXAF - Research Facility Search Item (1)": FF132LocationData(
         region="h_aa_AD0400",
-        address=381,
+        address=382,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_004:1"
     ),
     "Academia: 4XXAF - Research Facility Search Item (2)": FF132LocationData(
         region="h_aa_AD0400",
-        address=382,
+        address=383,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_004:2"
     ),
     "Academia: 4XXAF - Research Facility Projector Search Item (1)": FF132LocationData(
         region="h_aa_AD0400",
-        address=383,
+        address=384,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_005:0"
     ),
     "Academia: 4XXAF - Research Facility Projector Search Item (2)": FF132LocationData(
         region="h_aa_AD0400",
-        address=384,
+        address=385,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_acea_005:2"
     ),
     "Bresha Ruins: 100AF/5AF/300AF - Echoes of the Past Search Item (1)": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=385,
+        address=386,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_bjaa_001:1"
     ),
     "Bresha Ruins: 100AF/5AF/300AF - Echoes of the Past Search Item (2)": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=386,
+        address=387,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_bjaa_001:2"
     ),
     "Bresha Ruins: 5AF - Excavation Site Atlas' Hand Search Item": FF132LocationData(
         region="h_bj_AD0005",
-        address=387,
+        address=388,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_bjaa_002:0"
     ),
     "Coliseum: ???AF - Coliseum Search Item (1)": FF132LocationData(
         region="h_cl_NA0000",
-        address=388,
+        address=389,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_clza_001:1"
     ),
     "Coliseum: ???AF - Coliseum Search Item (2)": FF132LocationData(
         region="h_cl_NA0000",
-        address=389,
+        address=390,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_clza_001:2"
     ),
     "Coliseum: ???AF - Coliseum Search Item (3)": FF132LocationData(
         region="h_cl_NA0000",
-        address=390,
+        address=391,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_clza_002:1"
     ),
     "Coliseum: ???AF - Coliseum Search Item (4)": FF132LocationData(
         region="h_cl_NA0000",
-        address=391,
+        address=392,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_clza_002:2"
     ),
     "Coliseum: ???AF - Coliseum Search Item (5)": FF132LocationData(
         region="h_cl_NA0000",
-        address=392,
+        address=393,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_clza_003:1"
     ),
     "Coliseum: ???AF - Coliseum Search Item (6)": FF132LocationData(
         region="h_cl_NA0000",
-        address=393,
+        address=394,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_clza_003:2"
     ),
     "A Dying World: 700AF - Beaten Path Search Item (1)": FF132LocationData(
         region="h_dd_AD0700",
-        address=394,
+        address=395,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_001:1"
     ),
     "A Dying World: 700AF - Beaten Path Search Item (2)": FF132LocationData(
         region="h_dd_AD0700",
-        address=395,
+        address=396,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_001:2"
     ),
     "A Dying World: 700AF - Beaten Path Search Item (3)": FF132LocationData(
         region="h_dd_AD0700",
-        address=396,
+        address=397,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_001:3"
     ),
     "A Dying World: 700AF - The Dead Sands Search Item (1)": FF132LocationData(
         region="h_dd_AD0700",
-        address=397,
+        address=398,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_002:1"
     ),
     "A Dying World: 700AF - The Dead Sands Search Item (2)": FF132LocationData(
         region="h_dd_AD0700",
-        address=398,
+        address=399,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_002:2"
     ),
     "A Dying World: 700AF - The Dead Sands Search Item (3)": FF132LocationData(
         region="h_dd_AD0700",
-        address=399,
+        address=400,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_002:3"
     ),
     "A Dying World: 700AF - The Border Search Item (1)": FF132LocationData(
         region="h_dd_AD0700",
-        address=400,
+        address=401,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_003:1"
     ),
     "A Dying World: 700AF - The Border Search Item (2)": FF132LocationData(
         region="h_dd_AD0700",
-        address=401,
+        address=402,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_003:2"
     ),
     "A Dying World: 700AF - Abyssal Fissure Search Item (1)": FF132LocationData(
         region="h_dd_AD0700",
-        address=402,
+        address=403,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_004:1"
     ),
     "A Dying World: 700AF - Abyssal Fissure Search Item (2)": FF132LocationData(
         region="h_dd_AD0700",
-        address=403,
+        address=404,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_004:2"
     ),
     "A Dying World: 700AF - The Black Sands Chocolina Search Item (1)": FF132LocationData(
         region="h_dd_AD0700",
-        address=404,
+        address=405,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_005:1"
     ),
     "A Dying World: 700AF - The Black Sands Chocolina Search Item (2)": FF132LocationData(
         region="h_dd_AD0700",
-        address=405,
+        address=406,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_005:2"
     ),
     "A Dying World: 700AF - The Black Sands Chocolina Search Item (3)": FF132LocationData(
         region="h_dd_AD0700",
-        address=406,
+        address=407,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_ddha_005:3"
     ),
     "Archylte Steppe: ???AF - Plains of Eternity Flower Patch Search Item (1)": FF132LocationData(
         region="h_gd_NA0000",
-        address=407,
+        address=408,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_001:0"
     ),
     "Archylte Steppe: ???AF - Plains of Eternity Flower Patch Search Item (2)": FF132LocationData(
         region="h_gd_NA0000",
-        address=408,
+        address=409,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_001:2"
     ),
     "Archylte Steppe: ???AF - Clearwater Marshes Lake Search Item": FF132LocationData(
         region="h_gd_NA0000",
-        address=409,
+        address=410,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_002:0"
     ),
     "Archylte Steppe: ???AF - Nomad Camp Search Item (1)": FF132LocationData(
         region="h_gd_NA0000",
-        address=410,
+        address=411,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_003:1"
     ),
     "Archylte Steppe: ???AF - Nomad Camp Search Item (2)": FF132LocationData(
         region="h_gd_NA0000",
-        address=411,
+        address=412,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_003:2"
     ),
     "Archylte Steppe: ???AF - Plains of Eternity Search Item (1)": FF132LocationData(
         region="h_gd_NA0000",
-        address=412,
+        address=413,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_004:1"
     ),
     "Archylte Steppe: ???AF - Plains of Eternity Search Item (2)": FF132LocationData(
         region="h_gd_NA0000",
-        address=413,
+        address=414,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_004:2"
     ),
     "Archylte Steppe: ???AF - Grave Ridge Search Item (1)": FF132LocationData(
         region="h_gd_NA0000",
-        address=414,
+        address=415,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_005:1"
     ),
     "Archylte Steppe: ???AF - Grave Ridge Search Item (2)": FF132LocationData(
         region="h_gd_NA0000",
-        address=415,
+        address=416,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_005:2"
     ),
     "Archylte Steppe: ???AF - Grave Ridge Search Item (3)": FF132LocationData(
         region="h_gd_NA0000",
-        address=416,
+        address=417,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_005:3"
     ),
     "Archylte Steppe: ???AF - Clearwater Marshes Search Item (1)": FF132LocationData(
         region="h_gd_NA0000",
-        address=417,
+        address=418,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_006:1"
     ),
     "Archylte Steppe: ???AF - Clearwater Marshes Search Item (2)": FF132LocationData(
         region="h_gd_NA0000",
-        address=418,
+        address=419,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_006:2"
     ),
     "Archylte Steppe: ???AF - Clearwater Marshes Search Item (3)": FF132LocationData(
         region="h_gd_NA0000",
-        address=419,
+        address=420,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gdza_006:3"
     ),
     "Augusta Tower: 200AF - Augusta 200 Search Item (1)": FF132LocationData(
         region="h_gt_AD0200",
-        address=420,
+        address=421,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtca_001:1"
     ),
     "Augusta Tower: 200AF - Augusta 200 Search Item (2)": FF132LocationData(
         region="h_gt_AD0200",
-        address=421,
+        address=422,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtca_001:2"
     ),
     "Augusta Tower: 300AF - 12th Floor Search Item (1)": FF132LocationData(
         region="h_gt_AD0300",
-        address=422,
+        address=423,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_001:1"
     ),
     "Augusta Tower: 300AF - 12th Floor Search Item (2)": FF132LocationData(
         region="h_gt_AD0300",
-        address=423,
+        address=424,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_001:2"
     ),
     "Augusta Tower: 300AF - 14th Floor Search Item (1)": FF132LocationData(
         region="h_gt_AD0300",
-        address=424,
+        address=425,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_002:1"
     ),
     "Augusta Tower: 300AF - 14th Floor Search Item (2)": FF132LocationData(
         region="h_gt_AD0300",
-        address=425,
+        address=426,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_002:2"
     ),
     "Augusta Tower: 300AF - 15th Floor Search Item (1)": FF132LocationData(
         region="h_gt_AD0300",
-        address=426,
+        address=427,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_003:1"
     ),
     "Augusta Tower: 300AF - 15th Floor Search Item (2)": FF132LocationData(
         region="h_gt_AD0300",
-        address=427,
+        address=428,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_003:2"
     ),
     "Augusta Tower: 300AF - 13th Floor Search Item (1)": FF132LocationData(
         region="h_gt_AD0300",
-        address=428,
+        address=429,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_004:1"
     ),
     "Augusta Tower: 300AF - 13th Floor Search Item (2)": FF132LocationData(
         region="h_gt_AD0300",
-        address=429,
+        address=430,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gtda_004:2"
     ),
     "Oerba: 200AF - Village Proper Search Item (1)": FF132LocationData(
         region="h_gw_AD0200",
-        address=430,
+        address=431,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gwca_001:1"
     ),
     "Oerba: 200AF - Village Proper Search Item (2)": FF132LocationData(
         region="h_gw_AD0200",
-        address=431,
+        address=432,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gwca_001:2"
     ),
     "Oerba: 200AF - Ashensand Search Item (1)": FF132LocationData(
         region="h_gw_AD0200",
-        address=432,
+        address=433,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gwca_002:1"
     ),
     "Oerba: 200AF - Ashensand Search Item (2)": FF132LocationData(
         region="h_gw_AD0200",
-        address=433,
+        address=434,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gwca_002:2"
     ),
     "Oerba: 200AF - Village Proper Tree Search Item": FF132LocationData(
         region="h_gw_AD0200",
-        address=434,
+        address=435,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gwca_003:0"
     ),
     "Yaschas Massif: 10AF - Pass of Paddra Search Item (1)": FF132LocationData(
         region="h_gy_AD0010",
-        address=435,
+        address=436,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_001:1"
     ),
     "Yaschas Massif: 10AF - Pass of Paddra Search Item (2)": FF132LocationData(
         region="h_gy_AD0010",
-        address=436,
+        address=437,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_001:2"
     ),
     "Yaschas Massif: 10AF - Pass of Paddra Chasm Near Chocolina Search Item (1)": FF132LocationData(
         region="h_gy_AD0010",
-        address=437,
+        address=438,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_002:1"
     ),
     "Yaschas Massif: 10AF - Pass of Paddra Chasm Near Chocolina Search Item (2)": FF132LocationData(
         region="h_gy_AD0010",
-        address=438,
+        address=439,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_002:2"
     ),
     "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (1)": FF132LocationData(
         region="h_gy_AD0010",
-        address=439,
+        address=440,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_003:1"
     ),
     "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (2)": FF132LocationData(
         region="h_gy_AD0010",
-        address=440,
+        address=441,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_003:2"
     ),
     "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (3)": FF132LocationData(
         region="h_gy_AD0010",
-        address=441,
+        address=442,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_003:3"
     ),
     "Yaschas Massif: 10AF - Paddreaean Archaeopolis Near Fragment Search Item (1)": FF132LocationData(
         region="h_gy_AD0010",
-        address=442,
+        address=443,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_004:1"
     ),
     "Yaschas Massif: 10AF - Paddreaean Archaeopolis Near Fragment Search Item (2)": FF132LocationData(
         region="h_gy_AD0010",
-        address=443,
+        address=444,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_004:2"
     ),
     "Yaschas Massif: 1XAF - Paddreaean Archaeopolis Top Search Item (1)": FF132LocationData(
         region="h_gh_AD0010",
-        address=444,
+        address=445,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_005:1"
     ),
     "Yaschas Massif: 1XAF - Paddreaean Archaeopolis Top Search Item (2)": FF132LocationData(
         region="h_gh_AD0010",
-        address=445,
+        address=446,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_gyaa_005:2"
     ),
     "New Bodhum: 3AF - NORA House Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=446,
+        address=447,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_001:0"
     ),
     "New Bodhum: 3AF - NORA House Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=447,
+        address=448,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_001:2"
     ),
     "New Bodhum: 3AF - Town Square Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=448,
+        address=449,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_002:1"
     ),
     "New Bodhum: 3AF - Town Square Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=449,
+        address=450,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_002:2"
     ),
     "New Bodhum: 3AF - Winding Way Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=450,
+        address=451,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_003:1"
     ),
     "New Bodhum: 3AF - Winding Way Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=451,
+        address=452,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_003:2"
     ),
     "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=452,
+        address=453,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_004:1"
     ),
     "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=453,
+        address=454,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_004:2"
     ),
     "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (3)": FF132LocationData(
         region="h_hm_AD0003",
-        address=454,
+        address=455,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_004:3"
     ),
     "New Bodhum: 3AF - Tidal Shallows Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=455,
+        address=456,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_005:0"
     ),
     "New Bodhum: 3AF - Tidal Shallows Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=456,
+        address=457,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_005:2"
     ),
     "New Bodhum: 3AF - NORA House Roof Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=457,
+        address=458,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_006:0"
     ),
     "New Bodhum: 3AF - NORA House Roof Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=458,
+        address=459,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_006:2"
     ),
     "New Bodhum: 3AF - Pier Search Item (1)": FF132LocationData(
         region="h_hm_AD0003",
-        address=459,
+        address=460,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_007:0"
     ),
     "New Bodhum: 3AF - Pier Search Item (2)": FF132LocationData(
         region="h_hm_AD0003",
-        address=460,
+        address=461,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_007:2"
     ),
     "New Bodhum: 3AF - Pier Search Item (3)": FF132LocationData(
         region="h_hm_AD0003",
-        address=461,
+        address=462,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmaa_007:3"
     ),
     "New Bodhum: 700AF - Town Square Search Item (3)": FF132LocationData(
         region="h_hm_AD0700",
-        address=462,
+        address=463,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmha_001:1"
     ),
     "New Bodhum: 700AF - Town Square Search Item (4)": FF132LocationData(
         region="h_hm_AD0700",
-        address=463,
+        address=464,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmha_001:2"
     ),
     "New Bodhum: 700AF - Town Square Search Item (5)": FF132LocationData(
         region="h_hm_AD0700",
-        address=464,
+        address=465,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmha_002:1"
     ),
     "New Bodhum: 700AF - Town Square Search Item (6)": FF132LocationData(
         region="h_hm_AD0700",
-        address=465,
+        address=466,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmha_002:2"
     ),
     "New Bodhum: 700AF - Town Square Search Item (7)": FF132LocationData(
         region="h_hm_AD0700",
-        address=466,
+        address=467,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmha_003:1"
     ),
     "New Bodhum: 700AF - Town Square Search Item (8)": FF132LocationData(
         region="h_hm_AD0700",
-        address=467,
+        address=468,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_hmha_003:2"
     ),
     "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (1)": FF132LocationData(
         region="h_sn_AD0300",
-        address=468,
+        address=469,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_snda_001:1"
     ),
     "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (2)": FF132LocationData(
         region="h_sn_AD0300",
-        address=469,
-        classification=LocationProgressType.EXCLUDED,
+        address=470,
+        classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="search_snda_001:2"
     ),
     "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (3)": FF132LocationData(
         region="h_sn_AD0300",
-        address=470,
+        address=471,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_snda_001:3"
     ),
     "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (1)": FF132LocationData(
         region="h_sn_AD0300",
-        address=471,
+        address=472,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_snda_002:0"
     ),
     "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (2)": FF132LocationData(
         region="h_sn_AD0300",
-        address=472,
+        address=473,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_snda_002:2"
     ),
     "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (3)": FF132LocationData(
         region="h_sn_AD0300",
-        address=473,
+        address=474,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_snda_002:3"
     ),
     "Void Beyond - Throne of the Goddess Search Item (1)": FF132LocationData(
         region="h_sp_NA0001",
-        address=474,
+        address=475,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_spza_001:1"
     ),
     "Void Beyond - Throne of the Goddess Search Item (2)": FF132LocationData(
         region="h_sp_NA0001",
-        address=475,
+        address=476,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_spza_001:2"
     ),
     "Vile Peaks: 10AF - Dismal Dunescape Search Item (1)": FF132LocationData(
         region="h_vp_AD0010",
-        address=476,
+        address=477,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_001:1"
     ),
     "Vile Peaks: 10AF - Dismal Dunescape Search Item (2)": FF132LocationData(
         region="h_vp_AD0010",
-        address=477,
+        address=478,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_001:2"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Search Item (1)": FF132LocationData(
         region="h_vp_AD0010",
-        address=478,
+        address=479,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_002:1"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Search Item (2)": FF132LocationData(
         region="h_vp_AD0010",
-        address=479,
+        address=480,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_002:2"
     ),
     "Vile Peaks: 200AF - Another Man's Treasure Search Item (1)": FF132LocationData(
         region="h_vp_AD0200",
-        address=480,
+        address=481,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_003:1"
     ),
     "Vile Peaks: 200AF - Another Man's Treasure Search Item (2)": FF132LocationData(
         region="h_vp_AD0200",
-        address=481,
+        address=482,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_003:2"
     ),
     "Vile Peaks: 200AF - Another Man's Treasure Search Item (3)": FF132LocationData(
         region="h_vp_AD0200",
-        address=482,
+        address=483,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_vpba_003:3"

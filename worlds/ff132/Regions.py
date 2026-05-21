@@ -3,7 +3,7 @@ from .RegionTypes import FF132RegionData, FF132RegionType
 
 
 region_data_table: Dict[str, FF132RegionData] = {
-    "Historia Crux": FF132RegionData(connecting_regions=[], type=FF132RegionType.HistoriaCrux, alias="Historia Crux"),
+    "Historia Crux": FF132RegionData(connecting_regions=[], type=FF132RegionType.TreasureGroup, alias="Historia Crux"),
     "h_bj_AD0005|h_bj_AD0300": FF132RegionData(connecting_regions=[], type=FF132RegionType.TreasureGroup, alias="Bresha Ruins: 5AF/300AF"),
     "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300": FF132RegionData(connecting_regions=[], type=FF132RegionType.TreasureGroup, alias="Bresha Ruins: 5AF/300AF/100AF"),
     "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200": FF132RegionData(connecting_regions=[], type=FF132RegionType.TreasureGroup, alias="Yaschas Massif: 1XAF/110AF/100AF"),
