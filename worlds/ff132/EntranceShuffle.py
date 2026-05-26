@@ -25,9 +25,9 @@ def link_entrances(multiworld: MultiWorld, player: int, shuffle: bool):
     for region_name, data in region_data_table.items():
             region = multiworld.get_region(region_name, player)
             if region_name in area_graph:
-               region.add_exits(region_data_table[region_name].connecting_regions + [o.target_area for o in area_graph[region_name].links])
-            elif region_name == 'Historia Crux':
-               region.add_exits(['h_zz_NA0970', 'h_hm_AD0003'])
+               region.add_exits(data.connecting_regions + [o.target_area for o in area_graph[region_name].links])
+          #   elif region_name == 'Historia Crux':
+          #      region.add_exits(['h_zz_NA0970', 'h_hm_AD0003'])
     # Once the graph is built, setup the entrance links
     # Also need to bake in the structure to the grid
     # for crux placement later on.
@@ -40,6 +40,7 @@ def generate_entrance_rules(world: World, multiworld: MultiWorld, player: int, a
             if region.player != player:
                 continue
             for entrance in region.exits:
+                # TODO: check this doesn't break now that crux is included in graph
                 # TODO: map in area graph between link name and area name
                 # lookup requirements based on fake check logic in entrance_rule_data_table (rough below)
                 if entrance.parent_region and entrance.connected_region and entrance.parent_region.name in area_graph:
@@ -53,7 +54,14 @@ def generate_entrance_rules(world: World, multiworld: MultiWorld, player: int, a
 
 def generate_vanilla_graph() -> dict[str, FF132AreaGraphNode]:
     return {
-         # DLC regions
+        'Historia Crux': FF132AreaGraphNode(
+            loc_y=-1, loc_x=-1,
+            links=[
+                 FF132AreaGraphLink('Start area', 'h_hm_AD0003'),
+                 FF132AreaGraphLink('Start DLC', 'h_zz_NA0970')       
+            ]
+        ),
+        # DLC regions
         'h_zz_NA0970': FF132AreaGraphNode(
             loc_x=1, loc_y=5,
             links=[

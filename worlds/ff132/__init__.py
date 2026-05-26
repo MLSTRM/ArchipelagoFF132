@@ -66,8 +66,6 @@ class FF132World(World):
     location_name_to_id = location_table
     item_name_to_id = item_table
 
-    ut_can_gen_without_yaml = True
-
     def __init__(self, world: MultiWorld, player: int):
         super().__init__(world, player)
         self.used_items = set()
@@ -92,7 +90,10 @@ class FF132World(World):
                 for loc in [location for location in self.multiworld.get_locations(self.player) if location.name == fixed_key]:
                     loc.place_locked_item(self.create_item(name))
             if not is_fixed:
-                if not "Fixed" in item_data_table[name].traits:
+                is_event_grant = [val for val in event_data_table.keys() if event_data_table[val].item == item_id]
+                if is_event_grant:
+                    self.used_items.add(name)
+                if not is_event_grant and not "Fixed" in item_data_table[name].traits:
                     for _ in range(item_data_table[name].duplicate_amount):
                         item_pool.append(self.create_item(name))                
 
@@ -164,7 +165,7 @@ class FF132World(World):
         # Add all locations
         for location_name, loc_data in location_data_table.items():
             # If it's excluded, add it to the excluded locations dictionary with an empty item
-            if self.excluded_locations.get(location_name) is not None:
+            if self.excluded_locations.get(location_name) is not None: #  and not self.options.fully_remote_items
                 continue
 
             region = self.multiworld.get_region(loc_data.region, self.player)
@@ -176,11 +177,6 @@ class FF132World(World):
         for event_name, e_data in event_data_table.items():
             region = self.multiworld.get_region(e_data.region, self.player)
             region.locations.append(FF132Location(self.player, event_name, None, region))
-
-        # debug log
-        import logging
-        logging.debug(f"FF132: Created {len(self.multiworld.regions)} regions, "
-                      f"{len(self.multiworld.get_locations(self.player))} locations.")
         
     def get_loc_classification(self, location_name: str) -> LocationProgressType:
         location_data = location_data_table[location_name]
@@ -267,6 +263,7 @@ class FF132World(World):
                 "name": display_name,
                 "region": loc.parent_region.name,
                 "address": location_data_table[loc.name].address
+                # Add field for item id if item belongs to this player
             })
 
         # Build local item placements, starting with the initial equipment checks
@@ -296,7 +293,7 @@ class FF132World(World):
                 "local_item_placements": local_item_placements,
                 "allow_dlc_items": bool(self.options.allow_dlc_items),
                 "fully_remote_items": self.options.fully_remote_items.value,
-                "area_graph": self.area_graph
+                "area_graph": self.serialise_area_graph()
             }
         }
         # Package output using an APPlayerContainer for consistency with other worlds
@@ -309,6 +306,24 @@ class FF132World(World):
             data=data,
         )
         container.write()
+
+    def serialise_area_graph(self) -> Dict[str, Any]:
+        out_dict = {}
+        for key in self.area_graph.keys():
+            links = []
+            node = self.area_graph[key]
+            for link in node.links:
+                links.append({
+                    "link_name": link.link_name,
+                    "target_area": link.target_area
+                })
+            out_dict[key] = {
+                "loc_x": node.loc_x,
+                "loc_y": node.loc_y,
+                "links": links
+            }
+        return out_dict
+
 
     def fill_slot_data(self) -> Dict[str, Any]:
 

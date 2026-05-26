@@ -3315,7 +3315,7 @@ location_data_table: Dict[str, FF132LocationData] = {
     "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (2)": FF132LocationData(
         region="h_sn_AD0300",
         address=470,
-        classification=LocationProgressType.DEFAULT,
+        classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="search_snda_001:2"
     ),

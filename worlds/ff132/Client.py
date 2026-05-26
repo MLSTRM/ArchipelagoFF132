@@ -221,25 +221,25 @@ class FF132Context(CommonContext):
         
         try:
             if not self.game_state_cache.in_main_menu and not self.game_state_cache.in_normal_menu:
-                logger.info("Not in menu")
+                #logger.info("Not in menu")
                 # Send the next item in items_received using the index from get_ap_num_collected
                 ap_num_collected = self.get_ap_num_collected()
                 received : List[NetworkItem] = self.items_received
-                logger.info(f" num collected {ap_num_collected}, received {len(received)}")
+                #logger.info(f" num collected {ap_num_collected}, received {len(received)}")
                 added_count = self.game_state_cache.key_items.get("key_r_added", 0)
                 multi_0 = self.game_state_cache.key_items.get("key_r_multi_0", 0)
                 multi_1 = self.game_state_cache.key_items.get("key_r_multi_1", 0)
                 multi_2 = self.game_state_cache.key_items.get("key_r_multi_2", 0)
-                logger.info(f"added_count {added_count}, multi0 {multi_0} muli1 {multi_1} multi2 {multi_2}")
-                logger.info(f"key items: {len(self.game_state_cache.key_items)}, {self.game_state_cache.key_items.keys()}")
+                #logger.info(f"added_count {added_count}, multi0 {multi_0} muli1 {multi_1} multi2 {multi_2}")
+                #logger.info(f"key items: {len(self.game_state_cache.key_items)}, {self.game_state_cache.key_items.keys()}")
                 if ap_num_collected < len(received) and (added_count > 0) and multi_0 > 0 and multi_1 > 0 and multi_2 > 0:
-                    logger.info("Checking received item")
+                    #logger.info("Checking received item")
                     item = received[ap_num_collected]
                     if item.item in inv_item_table:
                         item_name = inv_item_table[item.item]
                         item_info = item_data_table[item_name]
 
-                        logger.info(f"writing item name {item_info.str_id} amount {item_info.amount}")
+                        #logger.info(f"writing item name {item_info.str_id} amount {item_info.amount}")
 
                         amount = item_info.amount if not ("Fragment" in item_info.traits or "Graviton" in item_info.traits) else 0
 
@@ -407,7 +407,7 @@ class FF132Context(CommonContext):
                     except Exception:
                         new_cache.rando_multi_count_address = 0
                 
-                logger.info(f"ptrs, name {hex(name_addr)}, item {hex(item_addr + 16 + 1)}, count {hex(count_addr)}")
+                #logger.info(f"ptrs, name {hex(name_addr)}, item {hex(item_addr + 16 + 1)}, count {hex(count_addr)}")
             else:
                 new_cache.rando_multi_name_address = self.game_state_cache.rando_multi_name_address
                 new_cache.rando_multi_item_address = self.game_state_cache.rando_multi_item_address

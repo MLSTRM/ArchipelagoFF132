@@ -82,13 +82,13 @@ rule_data_list: list[Rule[Any]] = [
     Has("frg_cmn_ddha001"),  # Rule 21
     Has("Access Key 50"),  # Rule 22
     (Has("Access Key 50") & Has("Progressive Mog Level", 2)),  # Rule 23
-    (Has("Access Key 50") & Has("Access Key 51")),  # Rule 24
-    ((Has("Access Key 50") & Has("Access Key 51")) & Has("Progressive Mog Level", 2)),  # Rule 25
-    (Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52")),  # Rule 26
-    ((Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52")) & Has("Progressive Mog Level", 2)),  # Rule 27
-    Has("Top Floor Access Key"),  # Rule 28
-    (Has("Top Floor Access Key") & Has("Progressive Mog Level", 1)),  # Rule 29
-    (Has("Top Floor Access Key") & Has("Progressive Mog Level", 2)),  # Rule 30
+    (Has("Access Key 50") & Has("key_access_51")),  # Rule 24
+    ((Has("Access Key 50") & Has("key_access_51")) & Has("Progressive Mog Level", 2)),  # Rule 25
+    (Has("Access Key 50") & Has("key_access_51") & Has("key_access_52")),  # Rule 26
+    ((Has("Access Key 50") & Has("key_access_51") & Has("key_access_52")) & Has("Progressive Mog Level", 2)),  # Rule 27
+    Has("key_access_la"),  # Rule 28
+    (Has("key_access_la") & Has("Progressive Mog Level", 1)),  # Rule 29
+    (Has("key_access_la") & Has("Progressive Mog Level", 2)),  # Rule 30
     (Has("frg_gt_3") & Has("Paradox Agent Type C")),  # Rule 31
     (Has("Access Key 13") & Has("Progressive Mog Level", 2)),  # Rule 32
     (Has("Access Key 13") & Has("Progressive Mog Level", 1)),  # Rule 33
@@ -112,77 +112,77 @@ rule_data_list: list[Rule[Any]] = [
     Has("mutantomato_weakened"),  # Rule 51
     Has("key_unk_s_opt"),  # Rule 52
     (Has("boss_mutantomato") & Has("Progressive Mog Level", 2)),  # Rule 53
-    Has("Medical Kit"),  # Rule 54
-    Has("Capsule", 2),  # Rule 55
-    (Has("boss_atlas") & Has("frg_bj_1") & Has("frg_bj_2")),  # Rule 56
-    (Has("frg_bj_3_init") & Has("Personal Notes")),  # Rule 57
-    (Has("boss_atlas") & Has("frg_bj_1") & Has("frg_bj_2") & Has("frg_bj_3")),  # Rule 58
-    (Has("Silver Petal") & Has("frg_bj_8_init")),  # Rule 59
-    Has("frg_bj_14"),  # Rule 60
-    (Has("frg_bj_12") & Has("frg_bj_13") & Has("frg_bj_10")),  # Rule 61
-    Has("Weapon Material"),  # Rule 62
-    Has("Monster Analysis Report"),  # Rule 63
-    Has("frg_bj_11"),  # Rule 64
-    (Has("frg_bj_14_init") & Has("frg_bj_18") & Has("frg_gy_17")),  # Rule 65
-    Has("Recording Device"),  # Rule 66
-    Has("Commander's Report"),  # Rule 67
-    (Has("frg_bj_15") & Has("frg_bj_16") & Has("frg_bj_17") & Has("frg_bj_14_init")),  # Rule 68
-    Has("Behemoth Fang"),  # Rule 69
-    Has("Outdoor Watch"),  # Rule 70
-    Has("Fruit of Fenrir"),  # Rule 71
-    Has("Tablet of Paddra"),  # Rule 72
-    (Has("Emerald Crystal") & Has("Onyx Crystal") & Has("Ivory Crystal")),  # Rule 73
-    (Has("Comm Device") & Has("frg_gy_11")),  # Rule 74
-    Has("Picture Frame"),  # Rule 75
-    (Has("Bulb of Hope") & Has("frg_gy_11")),  # Rule 76
-    (Has("Sealed Tablet") & Has("frg_gy_11") & Has("frg_gy_12") & Has("frg_gy_10")),  # Rule 77
-    Has("frg_gy_13"),  # Rule 78
-    (Has("Thorne's Information") & CanReachRegion("h_gy_AD0100")),  # Rule 79
-    (Has("frg_gy_14") & Has("frg_gy_22")),  # Rule 80
-    Has("Service Manual"),  # Rule 81
-    Has("Wedding Jewelry"),  # Rule 82
-    Has("Terrorists' Mark"),  # Rule 83
-    Has("frg_gy_21"),  # Rule 84
-    Has("frg_gd_7"),  # Rule 85
-    (Has("Rough Wool") & Has("Fluffy Wool") & Has("Thick Wool")),  # Rule 86
-    Has("frg_map_complete", 10),  # Rule 87
-    CanReachRegion("h_hm_AD0003"),  # Rule 88
-    (CanReachRegion("h_bj_AD0005") & CanReachRegion("h_bj_AD0100") & CanReachRegion("h_bj_AD0300")),  # Rule 89
-    (CanReachRegion("h_gy_AD0100") & CanReachRegion("h_gy_AD0200")),  # Rule 90
-    CanReachRegion("h_gw_AD0400"),  # Rule 91
-    (CanReachRegion("h_sn_AD0300") & CanReachRegion("h_sn_AD0400")),  # Rule 92
-    CanReachRegion("h_aa_AD0400"),  # Rule 93
-    (CanReachRegion("h_gt_AD0200") & CanReachRegion("h_gt_AD0300")),  # Rule 94
-    CanReachRegion("h_vp_AD0010"),  # Rule 95
-    CanReachRegion("h_gd_NA0000"),  # Rule 96
-    CanReachRegion("h_dd_AD0700"),  # Rule 97
-    Has("Paradox Agent Type A"),  # Rule 98
-    (Has("frg_gt_2") & Has("Paradox Agent Type B")),  # Rule 99
-    Has("Giant's Artefact"),  # Rule 100
-    Has("Artefact of the Ark"),  # Rule 101
-    (Has("boss_atlas") & Has("Reunion Artefact")),  # Rule 102
-    (Has("boss_atlas") & Has("Eclipse Artefact")),  # Rule 103
-    (Has("Frozen Artefact") & Has("Holding Cell Key")),  # Rule 104
-    Has("Artefact of Penumbra"),  # Rule 105
-    Has("Hollow Artefact"),  # Rule 106
-    Has("Rainbow Artefact"),  # Rule 107
-    Has("Spire Artefact"),  # Rule 108
-    Has("Illusionary Artefact"),  # Rule 109
-    Has("Artefact of Origins"),  # Rule 110
-    Has("Arenaceous Artefact"),  # Rule 111
-    Has("Combat Artefact"),  # Rule 112
-    Has("Thundering Artefact"),  # Rule 113
-    Has("Restoration Artefact"),  # Rule 114
-    (Has("Blitz Artefact") & Has("frg_gd_1")),  # Rule 115
-    Has("Tower Artefact"),  # Rule 116
-    Has("Artefact of Umbra"),  # Rule 117
-    (HasCategoryRule("Graviton", 5) & Has("Vagabond Artefact")),  # Rule 118
-    Has("Artefact of Wrack and Ruin"),  # Rule 119
-    (Has("Artefact of Rebirth") & Has("Top Floor Access Key")),  # Rule 120
-    (Has("Sandstorm Artefact") & Has("Top Floor Access Key")),  # Rule 121
-    Has("Overgrown Artefact"),  # Rule 122
-    Has("Reunion Artefact"),  # Rule 123
-    Has("key_unk_y_opt"),  # Rule 124
+    Has("key_unk_y_opt"),  # Rule 54
+    Has("Medical Kit"),  # Rule 55
+    Has("Capsule", 2),  # Rule 56
+    (Has("boss_atlas") & Has("frg_bj_1") & Has("frg_bj_2")),  # Rule 57
+    (Has("frg_bj_3_init") & Has("Personal Notes")),  # Rule 58
+    (Has("boss_atlas") & Has("frg_bj_1") & Has("frg_bj_2") & Has("frg_bj_3")),  # Rule 59
+    (Has("Silver Petal") & Has("frg_bj_8_init")),  # Rule 60
+    Has("frg_bj_14"),  # Rule 61
+    (Has("frg_bj_12") & Has("frg_bj_13") & Has("frg_bj_10")),  # Rule 62
+    Has("Weapon Material"),  # Rule 63
+    Has("Monster Analysis Report"),  # Rule 64
+    Has("frg_bj_11"),  # Rule 65
+    (Has("frg_bj_14_init") & Has("frg_bj_18") & Has("frg_gy_17")),  # Rule 66
+    Has("Recording Device"),  # Rule 67
+    Has("Commander's Report"),  # Rule 68
+    (Has("frg_bj_15") & Has("frg_bj_16") & Has("frg_bj_17") & Has("frg_bj_14_init")),  # Rule 69
+    Has("Behemoth Fang"),  # Rule 70
+    Has("Outdoor Watch"),  # Rule 71
+    Has("Fruit of Fenrir"),  # Rule 72
+    Has("Tablet of Paddra"),  # Rule 73
+    (Has("Emerald Crystal") & Has("Onyx Crystal") & Has("Ivory Crystal")),  # Rule 74
+    (Has("Comm Device") & Has("frg_gy_11")),  # Rule 75
+    Has("Picture Frame"),  # Rule 76
+    (Has("Bulb of Hope") & Has("frg_gy_11")),  # Rule 77
+    (Has("Sealed Tablet") & Has("frg_gy_11") & Has("frg_gy_12") & Has("frg_gy_10")),  # Rule 78
+    Has("frg_gy_13"),  # Rule 79
+    (Has("Thorne's Information") & CanReachRegion("h_gy_AD0100")),  # Rule 80
+    (Has("frg_gy_14") & Has("frg_gy_22")),  # Rule 81
+    Has("Service Manual"),  # Rule 82
+    Has("Wedding Jewelry"),  # Rule 83
+    Has("Terrorists' Mark"),  # Rule 84
+    Has("frg_gy_21"),  # Rule 85
+    Has("frg_gd_7"),  # Rule 86
+    (Has("Rough Wool") & Has("Fluffy Wool") & Has("Thick Wool")),  # Rule 87
+    Has("frg_map_complete", 10),  # Rule 88
+    CanReachRegion("h_hm_AD0003"),  # Rule 89
+    (CanReachRegion("h_bj_AD0005") & CanReachRegion("h_bj_AD0100") & CanReachRegion("h_bj_AD0300")),  # Rule 90
+    (CanReachRegion("h_gy_AD0100") & CanReachRegion("h_gy_AD0200")),  # Rule 91
+    CanReachRegion("h_gw_AD0400"),  # Rule 92
+    (CanReachRegion("h_sn_AD0300") & CanReachRegion("h_sn_AD0400")),  # Rule 93
+    CanReachRegion("h_aa_AD0400"),  # Rule 94
+    (CanReachRegion("h_gt_AD0200") & CanReachRegion("h_gt_AD0300")),  # Rule 95
+    CanReachRegion("h_vp_AD0010"),  # Rule 96
+    CanReachRegion("h_gd_NA0000"),  # Rule 97
+    CanReachRegion("h_dd_AD0700"),  # Rule 98
+    Has("Paradox Agent Type A"),  # Rule 99
+    (Has("frg_gt_2") & Has("Paradox Agent Type B")),  # Rule 100
+    Has("Giant's Artefact"),  # Rule 101
+    Has("Artefact of the Ark"),  # Rule 102
+    (Has("boss_atlas") & Has("Reunion Artefact")),  # Rule 103
+    (Has("boss_atlas") & Has("Eclipse Artefact")),  # Rule 104
+    (Has("Frozen Artefact") & Has("Holding Cell Key")),  # Rule 105
+    Has("Artefact of Penumbra"),  # Rule 106
+    Has("Hollow Artefact"),  # Rule 107
+    Has("Rainbow Artefact"),  # Rule 108
+    Has("Spire Artefact"),  # Rule 109
+    Has("opt_ghsn01_cs"),  # Rule 110
+    Has("Artefact of Origins"),  # Rule 111
+    Has("Arenaceous Artefact"),  # Rule 112
+    Has("Combat Artefact"),  # Rule 113
+    Has("Thundering Artefact"),  # Rule 114
+    Has("opt_ghsn02_ac"),  # Rule 115
+    (Has("Blitz Artefact") & Has("frg_gd_1")),  # Rule 116
+    Has("Tower Artefact"),  # Rule 117
+    Has("Artefact of Umbra"),  # Rule 118
+    (HasCategoryRule("Graviton", 5) & Has("Vagabond Artefact")),  # Rule 119
+    Has("Artefact of Wrack and Ruin"),  # Rule 120
+    (Has("Artefact of Rebirth") & Has("key_access_la")),  # Rule 121
+    (Has("Sandstorm Artefact") & Has("key_access_la")),  # Rule 122
+    Has("Overgrown Artefact"),  # Rule 123
+    Has("Reunion Artefact"),  # Rule 124
 ]
 
 location_trait_data_table = {
@@ -286,11 +286,11 @@ location_trait_data_table = {
     "Academia: 500AF - Academia 500 West static platform": ("Endgame"),
     "Academia: 500AF - Amethyst and Luvulite Fragment": ("Endgame", "Fragment", "ScrEvent"),
     "Academia: 500AF - Progressive Shop Level (10)": ("Endgame", "ScrEvent", "ShopLevel"),
-    "Academic Rank: Paradox Professor Event": ("Fake", "Fragment"),
-    "Access Key 51 Event": ("Fake", "SideKey"),
-    "Access Key 52 Event": ("Fake", "SideKey"),
-    "Adamantite Ring Event": ("Fake", "Fragment"),
-    "Anima Miseria Event": ("Fake", "Fragment"),
+    "Academic Rank: Paradox Professor Event (1)": ("Fake", "Fragment"),
+    "Access Key 51 Event (1)": ("Fake", "SideKey"),
+    "Access Key 52 Event (1)": ("Fake", "SideKey"),
+    "Adamantite Ring Event (1)": ("Fake", "Fragment"),
+    "Anima Miseria Event (1)": ("Fake", "Fragment"),
     "Archylte Steppe: ???AF - Amber Crystal": ("Fragment", "ScrEvent"),
     "Archylte Steppe: ???AF - Azure Crystal": ("Fragment", "ScrEvent"),
     "Archylte Steppe: ???AF - Clearwater Marshes Central": (),
@@ -334,7 +334,7 @@ location_trait_data_table = {
     "Archylte Steppe: ???AF - Thick Wool": ("ScrEvent", "SideKey"),
     "Archylte Steppe: ???AF - Transcript: A Giant Mistake": ("Missable", "Paradox", "ScrEvent"),
     "Archylte Steppe: ???AF - Violet Crystal": ("Fragment", "ScrEvent"),
-    "Ars Symphonica Event": ("Fake", "Fragment"),
+    "Ars Symphonica Event (1)": ("Fake", "Fragment"),
     "Augusta Tower: 200AF - 49th Floor Outer Ring East": (),
     "Augusta Tower: 200AF - 49th Floor Outer Ring Northeast Throw": ("SideKey"),
     "Augusta Tower: 200AF - 49th Floor Outer Ring West Throw": ("SideKey"),
@@ -386,9 +386,9 @@ location_trait_data_table = {
     "Augusta Tower: 300AF - 15th Floor Search Item (1)": (),
     "Augusta Tower: 300AF - 15th Floor Search Item (2)": (),
     "Augusta Tower: 900AF - Transcript: Test Subjects": ("Missable", "Paradox", "ScrEvent"),
-    "Black Hole Gem Event": ("Fake", "Fragment"),
-    "Book of Avalon Event": ("Fake", "Fragment"),
-    "Book of Shambala Event": ("Fake", "Fragment"),
+    "Black Hole Gem Event (1)": ("Fake", "Fragment"),
+    "Book of Avalon Event (1)": ("Fake", "Fragment"),
+    "Book of Shambala Event (1)": ("Fake", "Fragment"),
     "Bresha Ruins: 100AF - Echoes of the Past East": (),
     "Bresha Ruins: 100AF - Echoes of the Past East Advanced Reveal": (),
     "Bresha Ruins: 100AF - Echoes of the Past Near control panel": ("GateSeal"),
@@ -452,28 +452,28 @@ location_trait_data_table = {
     "Coliseum: ???AF - Coliseum Search Item (5)": (),
     "Coliseum: ???AF - Coliseum Search Item (6)": (),
     "Coliseum: ???AF - White Hole Gem": ("Fixed", "Fragment", "ScrEvent"),
-    "Control Device Password 1 Event": ("Fake", "Fragment"),
-    "Control Device Password 2 Event": ("Fake", "Fragment"),
-    "Defeat Atlas Event": ("AreaKey", "Boss", "Fake"),
-    "Defeat Mutantomato Event": ("AreaKey", "Boss", "Fake"),
-    "Difference Engine Event": ("Fake", "Fragment"),
-    "Enigma Codex Event": ("Fake", "Fragment"),
-    "Gerhilde's Blossom Event": ("Fake", "Fragment"),
-    "Ghast Fragment Event": ("Fake", "Fragment"),
-    "Gogmagog Fragment Gamma Event": ("Fake", "Fragment"),
-    "Heart Prism Event": ("Fake", "Fragment"),
-    "Helmwige's Nightshade Event": ("Fake", "Fragment"),
+    "Control Device Password 1 Event (1)": ("Fake", "Fragment"),
+    "Control Device Password 2 Event (1)": ("Fake", "Fragment"),
+    "Defeat Atlas Event (1)": ("AreaKey", "Boss", "Fake"),
+    "Defeat Mutantomato Event (1)": ("AreaKey", "Boss", "Fake"),
+    "Difference Engine Event (1)": ("Fake", "Fragment"),
+    "Enigma Codex Event (1)": ("Fake", "Fragment"),
+    "Gerhilde's Blossom Event (1)": ("Fake", "Fragment"),
+    "Ghast Fragment Event (1)": ("Fake", "Fragment"),
+    "Gogmagog Fragment Gamma Event (1)": ("Fake", "Fragment"),
+    "Heart Prism Event (1)": ("Fake", "Fragment"),
+    "Helmwige's Nightshade Event (1)": ("Fake", "Fragment"),
     "Historia Crux - Initial Shop Levels": ("APSkip", "Fixed"),
     "Historia Crux - Initial Wild Artefacts": ("APSkip", "Fixed"),
-    "Idea Circuit Event": ("Fake", "Fragment"),
-    "Illusionary Artefact exchange Event": ("Fake", "SideKey"),
-    "Innocence's Sacred Sphere Event": ("Fake", "Fragment"),
-    "Iridium Ring Event": ("Fake", "Fragment"),
-    "Kalavinka Fragment Event": ("Fake", "Fragment"),
-    "Mirror of Atropos Event": ("Fake", "Fragment"),
-    "Misery's Bead Event": ("Fake", "Fragment"),
-    "Mutantomato Weakened Event": ("Fake", "SideKey"),
-    "Mythril Ring Event": ("Fake", "Fragment"),
+    "Idea Circuit Event (1)": ("Fake", "Fragment"),
+    "Illusionary Artefact exchange Event (1)": ("Fake", "SideKey"),
+    "Innocence's Sacred Sphere Event (1)": ("Fake", "Fragment"),
+    "Iridium Ring Event (1)": ("Fake", "Fragment"),
+    "Kalavinka Fragment Event (1)": ("Fake", "Fragment"),
+    "Mirror of Atropos Event (1)": ("Fake", "Fragment"),
+    "Misery's Bead Event (1)": ("Fake", "Fragment"),
+    "Mutantomato Weakened Event (1)": ("Fake", "SideKey"),
+    "Mythril Ring Event (1)": ("Fake", "Fragment"),
     "New Bodhum: 3AF - Giant's Artefact": ("Artefact", "ScrEvent"),
     "New Bodhum: 3AF - Gogmagog Alpha Fragment": ("Fragment", "ScrEvent"),
     "New Bodhum: 3AF - Gogmagog Beta Fragment": ("Fragment", "ScrEvent"),
@@ -551,16 +551,16 @@ location_trait_data_table = {
     "Oerba: 400AF - The Ashensand West Shoreline": (),
     "Oerba: 400AF - Village Proper Eastern Throw": ("GateSeal"),
     "Oerba: 900AF - Transcript: Vanille's Truth": ("Missable", "Paradox", "ScrEvent"),
-    "Orb of Clotho Event": ("Fake", "Fragment"),
-    "Ortlinde's Bloom Event": ("Fake", "Fragment"),
-    "Osmium Ring Event": ("Fake", "Fragment"),
-    "Palladium Ring Event": ("Fake", "Fragment"),
-    "Platinum Ring Event": ("Fake", "Fragment"),
-    "Restoration Artefact exchange Event": ("Fake", "SideKey"),
-    "Rhodium Ring Event": ("Fake", "Fragment"),
-    "Rhuthenium Ring Event": ("Fake", "Fragment"),
-    "Rossweisse Skyblossom Event": ("Fake", "Fragment"),
-    "Schwertleite's Flower Event": ("Fake", "Fragment"),
+    "Orb of Clotho Event (1)": ("Fake", "Fragment"),
+    "Ortlinde's Bloom Event (1)": ("Fake", "Fragment"),
+    "Osmium Ring Event (1)": ("Fake", "Fragment"),
+    "Palladium Ring Event (1)": ("Fake", "Fragment"),
+    "Platinum Ring Event (1)": ("Fake", "Fragment"),
+    "Restoration Artefact exchange Event (1)": ("Fake", "SideKey"),
+    "Rhodium Ring Event (1)": ("Fake", "Fragment"),
+    "Rhuthenium Ring Event (1)": ("Fake", "Fragment"),
+    "Rossweisse Skyblossom Event (1)": ("Fake", "Fragment"),
+    "Schwertleite's Flower Event (1)": ("Fake", "Fragment"),
     "Serendipity: ???AF - Anti-grav Jump": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Bargain Hunter": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Battlemania": ("Fixed", "FragmentSkill", "ScrEvent"),
@@ -579,12 +579,12 @@ location_trait_data_table = {
     "Serendipity: ???AF - Temptation Plaza Inside": ("GateSeal"),
     "Serendipity: ???AF - Temptation Plaza Outside": (),
     "Serendipity: ???AF - Wild Artefact In Shop": ("Fixed", "Wild"),
-    "Siegrune's Spiritbloom Event": ("Fake", "Fragment"),
-    "Start Adamantite Ring Quest Event": ("Fake"),
-    "Start Anima Miseria Quest Event": ("Fake"),
-    "Start Ars Symphonica Quest Event": ("Fake"),
-    "Starting Area Unlocked Event": ("Fake"),
-    "Sunleth Mysterious Artefact Event": ("Fake", "SideKey"),
+    "Siegrune's Spiritbloom Event (1)": ("Fake", "Fragment"),
+    "Start Adamantite Ring Quest Event (1)": ("Fake"),
+    "Start Anima Miseria Quest Event (1)": ("Fake"),
+    "Start Ars Symphonica Quest Event (1)": ("Fake"),
+    "Starting Area Unlocked Event (1)": ("Fake"),
+    "Sunleth Mysterious Artefact Event (1)": ("Fake", "SideKey"),
     "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (1)": (),
     "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (2)": (),
     "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (3)": (),
@@ -620,21 +620,21 @@ location_trait_data_table = {
     "Sunleth Waterscape: 400AF - Lapis Lazuli": ("Fragment", "ScrEvent"),
     "Sunleth Waterscape: 400AF - Miniflan Fragment": ("Fragment", "ScrEvent"),
     "Sunleth Waterscape: 900AF - Transcript: Mog's Marvelous Flan Plan": ("Missable", "Paradox", "ScrEvent"),
-    "Sword of Lachesis Event": ("Fake", "Fragment"),
-    "Time's Coral Event": ("Fake", "Fragment"),
-    "Top Floor Access Key Event": ("Fake", "SideKey"),
-    "Travel Guide: A Dying World Event": ("Fake", "Fragment"),
-    "Travel Guide: Academia Event": ("Fake", "Fragment"),
-    "Travel Guide: Archylte Event": ("Fake", "Fragment"),
-    "Travel Guide: Augusta Tower Event": ("Fake", "Fragment"),
-    "Travel Guide: Bresha Ruins Event": ("Fake", "Fragment"),
-    "Travel Guide: New Bodhum Event": ("Fake", "Fragment"),
-    "Travel Guide: Oerba Event": ("Fake", "Fragment"),
-    "Travel Guide: Sunleth Waterscape Event": ("Fake", "Fragment"),
-    "Travel Guide: Vile Peaks Event": ("Fake", "Fragment"),
-    "Travel Guide: Yaschas Massif Event": ("Fake", "Fragment"),
-    "Ugallu Fragment Event": ("Fake", "Fragment"),
-    "Unio Mystica Event": ("Fake", "Fragment"),
+    "Sword of Lachesis Event (1)": ("Fake", "Fragment"),
+    "Time's Coral Event (1)": ("Fake", "Fragment"),
+    "Top Floor Access Key Event (1)": ("Fake", "SideKey"),
+    "Travel Guide: A Dying World Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Academia Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Archylte Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Augusta Tower Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Bresha Ruins Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: New Bodhum Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Oerba Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Sunleth Waterscape Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Vile Peaks Event (1)": ("Fake", "Fragment"),
+    "Travel Guide: Yaschas Massif Event (1)": ("Fake", "Fragment"),
+    "Ugallu Fragment Event (1)": ("Fake", "Fragment"),
+    "Unio Mystica Event (1)": ("Fake", "Fragment"),
     "Valhalla: ???AF - Paradox Scope": ("Missable", "Paradox", "ScrEvent"),
     "Valhalla: ???AF - Progressive Shop Level (11)": ("Missable", "ScrEvent", "ShopLevel"),
     "Valhalla: ???AF - Victory": ("Fixed", "ScrEvent"),
@@ -673,10 +673,10 @@ location_trait_data_table = {
     "Void Beyond - Throne of the Goddess Southeast": ("Endgame", "Missable"),
     "Void Beyond - Throne of the Goddess Southwest": ("Endgame", "Missable"),
     "Void Beyond - Walk of Time Outer Ledge": ("Endgame", "Missable"),
-    "Waltraute's Flower Event": ("Fake", "Fragment"),
-    "Weaken Atlas Event": ("AreaKey", "Event", "Fake"),
-    "Win! Event": ("Fake"),
-    "Woolly Stone Event": ("Fake", "Fragment"),
+    "Waltraute's Flower Event (1)": ("Fake", "Fragment"),
+    "Weaken Atlas Event (1)": ("AreaKey", "Event", "Fake"),
+    "Win! Event (1)": ("Fake"),
+    "Woolly Stone Event (1)": ("Fake", "Fragment"),
     "Yaschas Massif: 100AF - Paddreaean Archaeopolis Behind statue fence": ("SideKey"),
     "Yaschas Massif: 100AF - Paddreaean Archaeopolis Below slope out": ("GateSeal"),
     "Yaschas Massif: 100AF - Paddreaean Archaeopolis Clear Rift": ("ScrEvent", "Wild"),
@@ -733,7 +733,7 @@ location_trait_data_table = {
     "Yaschas Massif: 1XAF - Pass of Paddra Near South Gate": ("SideKey"),
     "Yaschas Massif: 1XAF - Pass of Paddra Southeast corridor": ("SideKey"),
     "Yaschas Massif: 1XAF/110AF/100AF - Paddreaean Archaeopolis Upper South Balcony": (),
-    "Yaschas Mysterious Artefact Event": ("Fake", "SideKey"),
+    "Yaschas Mysterious Artefact Event (1)": ("Fake", "SideKey"),
 }
 
 location_rule_data_table: Dict[str, Rule[Any]] = {
@@ -1220,71 +1220,71 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Vile Peaks: 200AF - Another Man's Treasure Search Item (1)": rule_data_list[47],
     "Vile Peaks: 200AF - Another Man's Treasure Search Item (2)": rule_data_list[47],
     "Vile Peaks: 200AF - Another Man's Treasure Search Item (3)": rule_data_list[47],
-    "Starting Area Unlocked Event": rule_data_list[0],
-    "Win! Event": rule_data_list[0],
-    "Access Key 51 Event": rule_data_list[22],
-    "Access Key 52 Event": rule_data_list[24],
-    "Top Floor Access Key Event": rule_data_list[26],
-    "Mutantomato Weakened Event": rule_data_list[50],
-    "Defeat Mutantomato Event": rule_data_list[51],
-    "Restoration Artefact exchange Event": rule_data_list[52],
-    "Sunleth Mysterious Artefact Event": rule_data_list[53],
-    "Illusionary Artefact exchange Event": rule_data_list[124],
-    "Yaschas Mysterious Artefact Event": rule_data_list[1],
-    "Heart Prism Event": rule_data_list[54],
-    "Weaken Atlas Event": rule_data_list[0],
-    "Defeat Atlas Event": rule_data_list[8],
-    "Ghast Fragment Event": rule_data_list[0],
-    "Unio Mystica Event": rule_data_list[55],
-    "Start Ars Symphonica Quest Event": rule_data_list[56],
-    "Ars Symphonica Event": rule_data_list[57],
-    "Start Anima Miseria Quest Event": rule_data_list[58],
-    "Anima Miseria Event": rule_data_list[59],
-    "Kalavinka Fragment Event": rule_data_list[60],
-    "Rhuthenium Ring Event": rule_data_list[0],
-    "Rhodium Ring Event": rule_data_list[61],
-    "Palladium Ring Event": rule_data_list[62],
-    "Osmium Ring Event": rule_data_list[63],
-    "Start Adamantite Ring Quest Event": rule_data_list[64],
-    "Adamantite Ring Event": rule_data_list[65],
-    "Platinum Ring Event": rule_data_list[66],
-    "Mythril Ring Event": rule_data_list[67],
-    "Iridium Ring Event": rule_data_list[0],
-    "Control Device Password 2 Event": rule_data_list[68],
-    "Misery's Bead Event": rule_data_list[69],
-    "Innocence's Sacred Sphere Event": rule_data_list[70],
-    "Sword of Lachesis Event": rule_data_list[71],
-    "Orb of Clotho Event": rule_data_list[72],
-    "Mirror of Atropos Event": rule_data_list[73],
-    "Schwertleite's Flower Event": rule_data_list[74],
-    "Helmwige's Nightshade Event": rule_data_list[75],
-    "Siegrune's Spiritbloom Event": rule_data_list[76],
-    "Rossweisse Skyblossom Event": rule_data_list[77],
-    "Book of Shambala Event": rule_data_list[78],
-    "Control Device Password 1 Event": rule_data_list[79],
-    "Ugallu Fragment Event": rule_data_list[80],
-    "Waltraute's Flower Event": rule_data_list[81],
-    "Gerhilde's Blossom Event": rule_data_list[82],
-    "Ortlinde's Bloom Event": rule_data_list[83],
-    "Book of Avalon Event": rule_data_list[84],
-    "Time's Coral Event": rule_data_list[1],
-    "Black Hole Gem Event": rule_data_list[85],
-    "Woolly Stone Event": rule_data_list[86],
-    "Academic Rank: Paradox Professor Event": rule_data_list[87],
-    "Travel Guide: New Bodhum Event": rule_data_list[88],
-    "Travel Guide: Bresha Ruins Event": rule_data_list[89],
-    "Travel Guide: Yaschas Massif Event": rule_data_list[90],
-    "Travel Guide: Oerba Event": rule_data_list[91],
-    "Travel Guide: Sunleth Waterscape Event": rule_data_list[92],
-    "Travel Guide: Academia Event": rule_data_list[93],
-    "Travel Guide: Augusta Tower Event": rule_data_list[94],
-    "Travel Guide: Vile Peaks Event": rule_data_list[95],
-    "Travel Guide: Archylte Event": rule_data_list[96],
-    "Travel Guide: A Dying World Event": rule_data_list[97],
-    "Idea Circuit Event": rule_data_list[98],
-    "Enigma Codex Event": rule_data_list[99],
-    "Difference Engine Event": rule_data_list[31],
-    "Gogmagog Fragment Gamma Event": rule_data_list[1],
+    "Starting Area Unlocked Event (1)": rule_data_list[0],
+    "Win! Event (1)": rule_data_list[0],
+    "Access Key 51 Event (1)": rule_data_list[22],
+    "Access Key 52 Event (1)": rule_data_list[24],
+    "Top Floor Access Key Event (1)": rule_data_list[26],
+    "Mutantomato Weakened Event (1)": rule_data_list[50],
+    "Defeat Mutantomato Event (1)": rule_data_list[51],
+    "Restoration Artefact exchange Event (1)": rule_data_list[52],
+    "Sunleth Mysterious Artefact Event (1)": rule_data_list[53],
+    "Illusionary Artefact exchange Event (1)": rule_data_list[54],
+    "Yaschas Mysterious Artefact Event (1)": rule_data_list[1],
+    "Heart Prism Event (1)": rule_data_list[55],
+    "Weaken Atlas Event (1)": rule_data_list[0],
+    "Defeat Atlas Event (1)": rule_data_list[8],
+    "Ghast Fragment Event (1)": rule_data_list[0],
+    "Unio Mystica Event (1)": rule_data_list[56],
+    "Start Ars Symphonica Quest Event (1)": rule_data_list[57],
+    "Ars Symphonica Event (1)": rule_data_list[58],
+    "Start Anima Miseria Quest Event (1)": rule_data_list[59],
+    "Anima Miseria Event (1)": rule_data_list[60],
+    "Kalavinka Fragment Event (1)": rule_data_list[61],
+    "Rhuthenium Ring Event (1)": rule_data_list[0],
+    "Rhodium Ring Event (1)": rule_data_list[62],
+    "Palladium Ring Event (1)": rule_data_list[63],
+    "Osmium Ring Event (1)": rule_data_list[64],
+    "Start Adamantite Ring Quest Event (1)": rule_data_list[65],
+    "Adamantite Ring Event (1)": rule_data_list[66],
+    "Platinum Ring Event (1)": rule_data_list[67],
+    "Mythril Ring Event (1)": rule_data_list[68],
+    "Iridium Ring Event (1)": rule_data_list[0],
+    "Control Device Password 2 Event (1)": rule_data_list[69],
+    "Misery's Bead Event (1)": rule_data_list[70],
+    "Innocence's Sacred Sphere Event (1)": rule_data_list[71],
+    "Sword of Lachesis Event (1)": rule_data_list[72],
+    "Orb of Clotho Event (1)": rule_data_list[73],
+    "Mirror of Atropos Event (1)": rule_data_list[74],
+    "Schwertleite's Flower Event (1)": rule_data_list[75],
+    "Helmwige's Nightshade Event (1)": rule_data_list[76],
+    "Siegrune's Spiritbloom Event (1)": rule_data_list[77],
+    "Rossweisse Skyblossom Event (1)": rule_data_list[78],
+    "Book of Shambala Event (1)": rule_data_list[79],
+    "Control Device Password 1 Event (1)": rule_data_list[80],
+    "Ugallu Fragment Event (1)": rule_data_list[81],
+    "Waltraute's Flower Event (1)": rule_data_list[82],
+    "Gerhilde's Blossom Event (1)": rule_data_list[83],
+    "Ortlinde's Bloom Event (1)": rule_data_list[84],
+    "Book of Avalon Event (1)": rule_data_list[85],
+    "Time's Coral Event (1)": rule_data_list[1],
+    "Black Hole Gem Event (1)": rule_data_list[86],
+    "Woolly Stone Event (1)": rule_data_list[87],
+    "Academic Rank: Paradox Professor Event (1)": rule_data_list[88],
+    "Travel Guide: New Bodhum Event (1)": rule_data_list[89],
+    "Travel Guide: Bresha Ruins Event (1)": rule_data_list[90],
+    "Travel Guide: Yaschas Massif Event (1)": rule_data_list[91],
+    "Travel Guide: Oerba Event (1)": rule_data_list[92],
+    "Travel Guide: Sunleth Waterscape Event (1)": rule_data_list[93],
+    "Travel Guide: Academia Event (1)": rule_data_list[94],
+    "Travel Guide: Augusta Tower Event (1)": rule_data_list[95],
+    "Travel Guide: Vile Peaks Event (1)": rule_data_list[96],
+    "Travel Guide: Archylte Event (1)": rule_data_list[97],
+    "Travel Guide: A Dying World Event (1)": rule_data_list[98],
+    "Idea Circuit Event (1)": rule_data_list[99],
+    "Enigma Codex Event (1)": rule_data_list[100],
+    "Difference Engine Event (1)": rule_data_list[31],
+    "Gogmagog Fragment Gamma Event (1)": rule_data_list[1],
 }
 
 item_rule_data_table: Dict[str, Callable[[Item], bool]] = {
@@ -1293,65 +1293,65 @@ item_rule_data_table: Dict[str, Callable[[Item], bool]] = {
 entrance_rule_data_table: Dict[Tuple[str, str], Rule[Any]] = {
     ("Historia Crux", "hs_hmaa_def"): rule_data_list[0],
     ("Historia Crux", "hs_hmaa10_zz"): rule_data_list[0],
-    ("h_hm_AD0003", "hs_hmaa01_bj"): rule_data_list[100],
-    ("h_hm_AD0700", "hs_hmha01_ac"): rule_data_list[101],
+    ("h_hm_AD0003", "hs_hmaa01_bj"): rule_data_list[101],
+    ("h_hm_AD0700", "hs_hmha01_ac"): rule_data_list[102],
     ("h_hp_AD0003", "hs_hpaa01_zz"): rule_data_list[0],
-    ("h_bj_AD0005", "hs_bjaa02_zz"): rule_data_list[102],
-    ("h_bj_AD0005", "hs_bjaa01_gy"): rule_data_list[103],
-    ("h_bj_AD0005", "hs_bjaa03_bj"): rule_data_list[104],
+    ("h_bj_AD0005", "hs_bjaa02_zz"): rule_data_list[103],
+    ("h_bj_AD0005", "hs_bjaa01_gy"): rule_data_list[104],
+    ("h_bj_AD0005", "hs_bjaa03_bj"): rule_data_list[105],
     ("h_bj_AD0005", "h_bj_AD0005|h_bj_AD0300"): rule_data_list[0],
     ("h_bj_AD0005", "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300"): rule_data_list[0],
     ("h_bj_AD0100", "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300"): rule_data_list[0],
-    ("h_bj_AD0300", "hs_bjda01_gy"): rule_data_list[105],
+    ("h_bj_AD0300", "hs_bjda01_gy"): rule_data_list[106],
     ("h_bj_AD0300", "h_bj_AD0005|h_bj_AD0300"): rule_data_list[0],
     ("h_bj_AD0300", "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300"): rule_data_list[0],
-    ("h_gy_AD0010", "hs_gyaa01_gw"): rule_data_list[106],
+    ("h_gy_AD0010", "hs_gyaa01_gw"): rule_data_list[107],
     ("h_gy_AD0010", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
-    ("h_gy_AD0100", "hs_gyba01_sn"): rule_data_list[107],
+    ("h_gy_AD0100", "hs_gyba01_sn"): rule_data_list[108],
     ("h_gy_AD0100", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0100", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0200", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0200", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
-    ("h_gh_AD0010", "hs_ghaa02_gt"): rule_data_list[108],
-    ("h_sn_AD0300", "hs_ghaa01_cs"): rule_data_list[109],
+    ("h_gh_AD0010", "hs_ghaa02_gt"): rule_data_list[109],
+    ("h_sn_AD0300", "hs_ghaa01_cs"): rule_data_list[110],
     ("h_gh_AD0010", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gh_AD0010", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
-    ("h_gw_AD0200", "hs_gwca01_zz"): rule_data_list[110],
+    ("h_gw_AD0200", "hs_gwca01_zz"): rule_data_list[111],
     ("h_gw_AD0200", "h_gw_AD0200|h_gw_AD0300|h_gw_AD0400"): rule_data_list[0],
-    ("h_gw_AD0300", "hs_gwda01_gw"): rule_data_list[111],
+    ("h_gw_AD0300", "hs_gwda01_gw"): rule_data_list[112],
     ("h_gw_AD0300", "h_gw_AD0200|h_gw_AD0300|h_gw_AD0400"): rule_data_list[0],
     ("h_gw_AD0400", "h_gw_AD0200|h_gw_AD0300|h_gw_AD0400"): rule_data_list[0],
-    ("h_sn_AD0300", "hs_snda01_zz"): rule_data_list[112],
-    ("h_sn_AD0300", "hs_snda02_gd"): rule_data_list[113],
-    ("h_sn_AD0300", "hs_snda03_ac"): rule_data_list[114],
+    ("h_sn_AD0300", "hs_snda01_zz"): rule_data_list[113],
+    ("h_sn_AD0300", "hs_snda02_gd"): rule_data_list[114],
+    ("h_sn_AD0300", "hs_snda03_ac"): rule_data_list[115],
     ("h_sn_AD0300", "h_sn_AD0300|h_sn_AD0400"): rule_data_list[0],
     ("h_sn_AD0400", "h_sn_AD0300|h_sn_AD0400"): rule_data_list[0],
-    ("h_gd_NA0000", "hs_gdza01_vp"): rule_data_list[115],
-    ("h_ac_AD0400", "hs_acea01_gt"): rule_data_list[116],
-    ("h_ac_AD0400", "hs_acea02_gy"): rule_data_list[117],
+    ("h_gd_NA0000", "hs_gdza01_vp"): rule_data_list[116],
+    ("h_ac_AD0400", "hs_acea01_gt"): rule_data_list[117],
+    ("h_ac_AD0400", "hs_acea02_gy"): rule_data_list[118],
     ("h_ac_AD0400", "h_aa_AD0400|h_ac_AD0400"): rule_data_list[0],
     ("h_ac_AD0500", "hs_acfa01_zz"): rule_data_list[18],
-    ("h_aa_AD0400", "hs_aaea02_sp"): rule_data_list[118],
-    ("h_aa_AD0400", "hs_aaea01_vp"): rule_data_list[119],
+    ("h_aa_AD0400", "hs_aaea02_sp"): rule_data_list[119],
+    ("h_aa_AD0400", "hs_aaea01_vp"): rule_data_list[120],
     ("h_aa_AD0400", "h_aa_AD0400|h_ac_AD0400"): rule_data_list[0],
-    ("h_gt_AD0200", "hs_gtca01_zz"): rule_data_list[120],
-    ("h_gt_AD0200", "hs_gtca02_gw"): rule_data_list[121],
+    ("h_gt_AD0200", "hs_gtca01_zz"): rule_data_list[121],
+    ("h_gt_AD0200", "hs_gtca02_gw"): rule_data_list[122],
     ("h_vp_AD0010", "h_vp_AD0010|h_vp_AD0200"): rule_data_list[0],
     ("h_vp_AD0200", "h_vp_AD0010|h_vp_AD0200"): rule_data_list[0],
     ("h_dd_AD0700", "hs_ddha01_zz"): rule_data_list[0],
-    ("h_dd_AD0700", "hs_ddha02_bj"): rule_data_list[122],
+    ("h_dd_AD0700", "hs_ddha02_bj"): rule_data_list[123],
     ("h_sp_NA0001", "hs_spza02_ac"): rule_data_list[0],
     ("h_sp_NA0001", "h_sp_NA0001|h_sp_NA0100"): rule_data_list[0],
     ("h_sp_NA0100", "hs_spza03_hp"): rule_data_list[0],
     ("h_sp_NA0100", "h_sp_NA0001|h_sp_NA0100"): rule_data_list[0],
     ("h_zz_NA0910", "hs_bjaa91_gd"): rule_data_list[0],
-    ("h_zz_NA0910", "hs_bjaa02_sn"): rule_data_list[123],
+    ("h_zz_NA0910", "hs_bjaa02_sn"): rule_data_list[124],
     ("h_zz_NA0920", "hs_gwca92_gw"): rule_data_list[0],
-    ("h_zz_NA0920", "hs_gwca01_gh"): rule_data_list[110],
+    ("h_zz_NA0920", "hs_gwca01_gh"): rule_data_list[111],
     ("h_zz_NA0930", "hs_snda93_sn"): rule_data_list[0],
-    ("h_zz_NA0930", "hs_snda01_cl"): rule_data_list[112],
+    ("h_zz_NA0930", "hs_snda01_cl"): rule_data_list[113],
     ("h_zz_NA0940", "hs_gtca94_gt"): rule_data_list[0],
-    ("h_zz_NA0940", "hs_gtca01_aa"): rule_data_list[120],
+    ("h_zz_NA0940", "hs_gtca01_aa"): rule_data_list[121],
     ("h_zz_NA0950", "hs_hpaa95_hm"): rule_data_list[0],
     ("h_zz_NA0950", "hs_hpaa01_dd"): rule_data_list[0],
     ("h_zz_NA0960", "hs_ddha96_dd"): rule_data_list[0],
