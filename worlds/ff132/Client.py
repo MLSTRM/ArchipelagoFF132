@@ -334,7 +334,7 @@ class FF132Context(CommonContext):
             #logger.info(f"ptr chain: 0x212a15c -> {temp_ptr} - {zone_curr_state}")
 
             new_cache.in_main_menu = (zone_curr_state == 0)
-            new_cache.in_normal_menu = (zone_curr_state != 3) #TODO: crux on 78 maybe safe?
+            new_cache.in_normal_menu = (zone_curr_state not in [3, 78])
 
             if not new_cache.in_main_menu:
                 # Read entries until we hit an empty name or 200 entries

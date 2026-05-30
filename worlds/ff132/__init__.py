@@ -160,7 +160,7 @@ class FF132World(World):
             self.multiworld.regions.append(region)
 
         # Setup exits on all regions
-        self.area_graph = link_entrances(multiworld, player, shuffleCrux)
+        self.area_graph = link_entrances(multiworld, player, shuffleCrux, self)
 
         # Add all locations
         for location_name, loc_data in location_data_table.items():

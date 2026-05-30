@@ -95,6 +95,10 @@ event_data_table: Dict[str, FF132EventData] = {
         region="h_bj_AD0100",
         item="frg_bj_10"
     ),
+    "Start Rhodium Ring Event (1)": FF132EventData(
+        region="h_bj_AD0100",
+        item="frg_bj_11_init"
+    ),
     "Rhodium Ring Event (1)": FF132EventData(
         region="h_bj_AD0100",
         item="frg_bj_11"
@@ -207,49 +211,9 @@ event_data_table: Dict[str, FF132EventData] = {
         region="h_gd_NA0000",
         item="frg_gd_7"
     ),
-    "Academic Rank: Paradox Professor Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_ac_2"
-    ),
-    "Travel Guide: New Bodhum Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Bresha Ruins Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Yaschas Massif Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Oerba Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Sunleth Waterscape Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Academia Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Augusta Tower Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Vile Peaks Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: Archylte Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
-    ),
-    "Travel Guide: A Dying World Event (1)": FF132EventData(
-        region="h_aa_AD0400",
-        item="frg_map_complete"
+    "Chocobo access Event (1)": FF132EventData(
+        region="h_gd_NA0000",
+        item="gd_choco"
     ),
     "Idea Circuit Event (1)": FF132EventData(
         region="h_gt_AD0200",
@@ -262,9 +226,5 @@ event_data_table: Dict[str, FF132EventData] = {
     "Difference Engine Event (1)": FF132EventData(
         region="h_gt_AD0200",
         item="frg_gt_4"
-    ),
-    "Gogmagog Fragment Gamma Event (1)": FF132EventData(
-        region="h_dd_AD0700",
-        item="frg_cmn_ddha001"
     ),
 }
