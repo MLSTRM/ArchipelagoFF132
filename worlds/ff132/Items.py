@@ -837,7 +837,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         category="Accessory",
         weight=50
     ),
-    "Sinper's Eye": FF132ItemData(
+    "Sniper's Eye": FF132ItemData(
         code=118,
         str_id="acc_055_000",
         classification=ItemClassification.filler,

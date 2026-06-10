@@ -519,6 +519,7 @@ def try_place_children(root: TreeNode, coords: tuple[int, int], placed: dict[tup
         remaining_choices.remove(selection)
         new_remaining.remove(selection)
     
+    # TODO: retain fixed links at start of list
     ordered_pref.sort(reverse=True, key= lambda x:
                       (len(gate_table[x]) if x in area_links else 0))
 
@@ -576,7 +577,7 @@ def try_place_children(root: TreeNode, coords: tuple[int, int], placed: dict[tup
             attempt_y -= 1
         elif true_dir == 2:
             attempt_x += 1
-            attempt_y -= 1
+            attempt_y += 1
         elif true_dir == 3:
             attempt_x -= 1
             attempt_y -= 1
@@ -655,8 +656,10 @@ def try_place_children(root: TreeNode, coords: tuple[int, int], placed: dict[tup
         unlink_recursive(root)
         return (False, placed, remaining, openOrig)
     
+    fixed = fixed_links.get(root.name, [])
+    # Fixed links first, else order by outgoing gate count
     root.children.sort(reverse=True, key=lambda n:
-        ((10 - len(fixed_links[n.name])) if n in fixed_links else len(gate_table.get(n.name,[])))
+        ((10 - fixed.index(n.name) if n.name in fixed else len(gate_table.get(n.name,[]))))
     )
 
     return (True, new_placement, new_remaining, open_branches)

@@ -20,8 +20,6 @@ class AllowDLCItems(Toggle):
 class FullyRemoteItems(Toggle):
     """
     Have Archipelago handle excluded locations instead of filling them locally.
-
-    Initial equipment always stays local.
     """
     display_name = "Fully Remote Items"
     default = True
@@ -30,9 +28,9 @@ class FixedHistoriaCruxStart(Choice):
     """
     When using Shuffle Historia Crux, whether or not the starting location(s) should
     be fixed to be:
-    - None
-    - Bodhum 3AF
-    - Bodhum 3AF -> Bresha 5AF
+    - 0: None
+    - 1: Bodhum 3AF
+    - 2: Bodhum 3AF -> Bresha 5AF
 
     Note that when Allow DLC Locations is also enabled, the 3 DLC locations will be
     randomised and connected to the initial location even if it is fixed here.

@@ -80,10 +80,10 @@ rule_data_list: list[Rule[Any]] = [
     Has("boss_mutantomato"),  # Rule 19
     ((Has("gd_choco") | Has("Progressive Mog Level", 2)) & Has("Progressive Mog Level", 2)),  # Rule 20
     (CanReachRegion("h_bj_AD0005") & CanReachRegion("h_bj_AD0100") & CanReachRegion("h_bj_AD0300")),  # Rule 21
-    (CanReachRegion("h_hm_AD0003") & CanReachRegion("h_hm_AD0700")),  # Rule 22
-    (CanReachRegion("h_gy_AD0100") & CanReachRegion("h_gy_AD0200")),  # Rule 23
+    (CanReachRegion("h_hm_AD0003") | CanReachRegion("h_hm_AD0700")),  # Rule 22
+    (CanReachRegion("h_gy_AD0100") | CanReachRegion("h_gy_AD0200")),  # Rule 23
     CanReachRegion("h_gw_AD0400"),  # Rule 24
-    (CanReachRegion("h_sn_AD0300") & CanReachRegion("h_sn_AD0400")),  # Rule 25
+    (CanReachRegion("h_sn_AD0300") | CanReachRegion("h_sn_AD0400")),  # Rule 25
     (CanReachRegion("h_aa_AD0400") & CanReachRegion("h_ac_AD0400")),  # Rule 26
     ((Has("Access Key 13") & Has("Access Key 50") & Has("key_access_51") & Has("key_access_52") & Has("key_access_la")) & CanReachRegion("h_gt_AD0200") & CanReachRegion("h_gt_AD0300")),  # Rule 27
     CanReachRegion("h_vp_AD0010"),  # Rule 28
@@ -190,6 +190,7 @@ rule_data_list: list[Rule[Any]] = [
     (Has("Sandstorm Artefact") & Has("key_access_la")),  # Rule 129
     Has("Overgrown Artefact"),  # Rule 130
     Has("Reunion Artefact"),  # Rule 131
+    (Has("frg_gd_1") & Has("Progressive Mog Level", 1)), # Rule 132
 ]
 
 location_trait_data_table = {
@@ -944,7 +945,7 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Archylte Steppe: ???AF - Azure Crystal": rule_data_list[1],
     "Archylte Steppe: ???AF - Forest Crystal": rule_data_list[1],
     "Archylte Steppe: ???AF - Amber Crystal": rule_data_list[1],
-    "Archylte Steppe: ???AF - Violet Crystal": rule_data_list[1],
+    "Archylte Steppe: ???AF - Violet Crystal": rule_data_list[132],
     "Archylte Steppe: ???AF - Rough Wool": rule_data_list[0],
     "Archylte Steppe: ???AF - Thick Wool": rule_data_list[0],
     "Archylte Steppe: ???AF - Fluffy Wool": rule_data_list[0],
