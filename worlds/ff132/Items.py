@@ -3025,20 +3025,20 @@ item_data_table: Dict[str, FF132ItemData] = {
         category="Fragment",
         traits=["Fragment"]
     ),
-    "Amur's Sphere": FF132ItemData(
+    "Aloeidai Fragment": FF132ItemData(
         code=428,
         str_id="frg_cmn_gyaa003",
         classification=ItemClassification.progression,
         category="Fragment",
         traits=["Fragment"]
     ),
-    "Gerhilde's Blossom": FF132ItemData(
-        code=429,
-        str_id="frg_itm_gyaa007",
-        classification=ItemClassification.progression,
-        category="Fragment",
-        traits=["Fragment"]
-    ),
+    ########"Gerhilde's Blossom": FF132ItemData(
+    ########    code=429,
+    ########    str_id="frg_itm_gyaa007",
+    ########    classification=ItemClassification.progression,
+    ########    category="Fragment",
+    ########    traits=["Fragment"]
+    ########),
     "Travel Guide: Bresha Ruins": FF132ItemData(
         code=430,
         str_id="frg_cmn_acea001",

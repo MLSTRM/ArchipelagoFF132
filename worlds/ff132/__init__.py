@@ -1,6 +1,7 @@
 import json
 import os
-from typing import List, Any, Dict, Tuple
+from typing import List, Any, Dict, Optional, Tuple
+import logging
 
 from BaseClasses import Region, Tutorial, ItemClassification, LocationProgressType, \
     MultiWorld
@@ -10,7 +11,7 @@ from worlds.generic.Rules import add_item_rule
 from worlds.LauncherComponents import launch_subprocess, components, Component, Type
 
 from .Options import FF132GameOptions
-from .EntranceShuffle import link_entrances, generate_entrance_rules
+from .EntranceShuffle import FF132AreaGraphLink, FF132AreaGraphNode, link_entrances, generate_entrance_rules, generate_area_graph
 
 from .Items import FF132Item, item_data_table, item_table, filler_items, filler_weights
 from .Locations import FF132Location, location_data_table, location_table
@@ -66,17 +67,22 @@ class FF132World(World):
     location_name_to_id = location_table
     item_name_to_id = item_table
 
+    # UT Support
+    ut_can_gen_without_yaml = True
+
     def __init__(self, world: MultiWorld, player: int):
         super().__init__(world, player)
         self.used_items = set()
         self.re_gen_data = {}
         self.origin_region_name = "Historia Crux"
         self.excluded_locations: Dict[str, tuple[str, int]] = {}
+        self.area_graph = None
     
     def create_item(self, name: str) -> FF132Item:
         return FF132Item(name, item_data_table[name].classification, item_data_table[name].code, self.player)
 
     def create_items(self) -> None:
+        logging.info("create items")
         self.used_items.clear()
         item_pool: List[FF132Item] = []
         # Start progression items
@@ -85,7 +91,8 @@ class FF132World(World):
 
         for name in progression_items:
             item_id = item_data_table[name].str_id
-            is_fixed = [val for val in location_data_table.keys() if location_data_table[val].fixed_item == item_id]
+            # Ignore excluded locations since this was improperly picking up the initial wild artefact/shop level locations
+            is_fixed = [val for val in location_data_table.keys() if location_data_table[val].fixed_item == item_id and location_data_table[val].classification != LocationProgressType.EXCLUDED]
             for fixed_key in is_fixed:
                 for loc in [location for location in self.multiworld.get_locations(self.player) if location.name == fixed_key]:
                     loc.place_locked_item(self.create_item(name))
@@ -149,6 +156,7 @@ class FF132World(World):
                 item_pool.append(self.create_item(name))
 
     def create_regions(self) -> None:
+        logging.info("create regions")
         player = self.player
         multiworld = self.multiworld
 
@@ -160,7 +168,13 @@ class FF132World(World):
             self.multiworld.regions.append(region)
 
         # Setup exits on all regions
-        self.area_graph = link_entrances(multiworld, player, shuffleCrux, self)
+        if hasattr(multiworld, "re_gen_passthrough"):
+            logging.info("has regen passthrough graph")
+            self.area_graph = multiworld.re_gen_passthrough[self.game]["area_graph"] # type: ignore
+        else:
+            self.area_graph = generate_area_graph(shuffleCrux, self)
+
+        link_entrances(multiworld, player, self.area_graph)
 
         # Add all locations
         for location_name, loc_data in location_data_table.items():
@@ -189,6 +203,7 @@ class FF132World(World):
         return self.multiworld.random.choices(possible, weights=possible_weights)[0]
     
     def set_rules(self) -> None:
+        logging.info("set rules")
         # Set location rules
         for location in self.multiworld.get_locations(self.player):
             # Use location rule table if available
@@ -211,14 +226,14 @@ class FF132World(World):
 
         # Completion condition.
         self.multiworld.completion_condition[self.player] = lambda state: state.has("Victory", self.player)
-
-        visualize_regions(self.multiworld.get_region("Historia Crux", self.player), "my_world.puml")
     
     def create_event(self, event_item: str) -> FF132Item:
         name = event_item
         return FF132Item(name, ItemClassification.progression, None, self.player)
     
     def generate_early(self) -> None:
+        logging.info("generate early")
+        self.handle_ut_yamlless(None)
         excluded_str_ids = set()
         # TODO: exclusions
 
@@ -326,13 +341,53 @@ class FF132World(World):
 
 
     def fill_slot_data(self) -> Dict[str, Any]:
-
         return {
+            "options": {
+                "fully_remote_items": self.options.fully_remote_items.value,
+                "allow_dlc_items": self.options.allow_dlc_items.value
+            },
+            "area_graph": self.serialise_area_graph()
         }
 
     # From Tunic implementation
     # For the universal tracker, doesn't get called in standard gen
     @staticmethod
     def interpret_slot_data(slot_data: Dict[str, Any]) -> Dict[str, Any]:
+        logging.info("Slot data:")
+        logging.info(json.dumps(slot_data))
         # returning slot_data so it regens, giving it back in multiworld.re_gen_passthrough
-        return slot_data
+        interpreted = {
+            "options": {
+                "fully_remote_items": slot_data["options"]["fully_remote_items"],
+                "allow_dlc_items": slot_data["options"]["allow_dlc_items"]
+            },
+            "area_graph": parse_area_graph(slot_data["area_graph"])
+        }
+        logging.info(json.dumps(interpreted))
+        return interpreted
+    
+    def handle_ut_yamlless(self, slot_data: Optional[Dict[str, Any]]) -> None:
+        logging.info("handling ut info")
+        if not slot_data \
+                and hasattr(self.multiworld, "re_gen_passthrough") \
+                and isinstance(self.multiworld.re_gen_passthrough, dict) \
+                and self.game in self.multiworld.re_gen_passthrough:
+            slot_data = self.multiworld.re_gen_passthrough[self.game]
+
+        if not slot_data:
+            return None
+
+        # Parse out any options that UT requires
+        self.options.fully_remote_items.value = slot_data["options"]["fully_remote_items"]
+        self.options.allow_dlc_items.value = slot_data["options"]["allow_dlc_items"]
+        self.options.shuffle_historia_crux.value = True
+
+
+def parse_area_graph(data: Dict[str, Any]) -> Dict[str, FF132AreaGraphNode]:
+    out_dict = {}
+    for key in data.keys():
+        area_data = data[key]
+        links = [FF132AreaGraphLink(link_name=f["link_name"],target_area=f["target_area"]) for f in area_data["links"]]
+        node = FF132AreaGraphNode(links, area_data["loc_x"], area_data["loc_y"])
+        out_dict[key] = node
+    return out_dict

@@ -578,7 +578,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_bjaa_reopt"
     ),
-    "Yaschas Massif: 10AF - Amur's Sphere": FF132LocationData(
+    "Yaschas Massif: 10AF - Aloeidai Fragment": FF132LocationData(
         region="h_gy_AD0010",
         address=81,
         classification=LocationProgressType.DEFAULT,

@@ -17,10 +17,12 @@ class FF132AreaGraphNode(NamedTuple):
     loc_x: int
     loc_y: int
 
-
-def link_entrances(multiworld: MultiWorld, player: int, shuffle: bool, world: World):
+def generate_area_graph(shuffle: bool, world: World):
     # Do some stuff
     area_graph = generate_crux_graph(world) if shuffle else generate_vanilla_graph()
+    return area_graph
+
+def link_entrances(multiworld: MultiWorld, player: int, area_graph: dict[str, FF132AreaGraphNode]):
     
     # Validate exit placement with shuffled graph
     for region_name, data in region_data_table.items():
