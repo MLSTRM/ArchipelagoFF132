@@ -80,6 +80,17 @@ Entering A Dying World will remove Noel from your party until defeating the boss
 
 Once the Gate Seal is obtained, closing the Gates from this area will cause you to restart the area from the Serah solo section, allowing the paradox ending to be still obtained (in theory) even with Historia Crux randomisation.
 
+### Academia 400AF
+
+Map completion requirements for Academia only now require 4xx/400 access - 500 map completion is not necessary (to account/allow for fixed endgame)
+
+### Academia 4XXAF
+
+Monster professor can now also be obtained after defeating 13 bosses. Each boss grants a Boss Token, and the count is used here.
+
+The bosses included are:
+
+
 ## Full fragment list
 
 ## Known Issues/Limitations

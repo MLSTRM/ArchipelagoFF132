@@ -169,27 +169,27 @@ rule_data_list: list[Rule[Any]] = [
     Has("Giant's Artefact"),  # Rule 108
     Has("Artefact of the Ark"),  # Rule 109
     (Has("boss_atlas") & Has("Reunion Artefact")),  # Rule 110
-    (Has("boss_atlas") & Has("Eclipse Artefact")),  # Rule 111
+    (Has("boss_atlas") & Has("Eclipse Artefact") & Has("Progressive Mog Level", 1)),  # Rule 111
     (Has("Frozen Artefact") & Has("Holding Cell Key")),  # Rule 112
     Has("Artefact of Penumbra"),  # Rule 113
     Has("Hollow Artefact"),  # Rule 114
     Has("Rainbow Artefact"),  # Rule 115
     Has("Spire Artefact"),  # Rule 116
     Has("opt_ghsn01_cs"),  # Rule 117
-    Has("Artefact of Origins"),  # Rule 118
-    Has("Arenaceous Artefact"),  # Rule 119
+    (Has("Artefact of Origins")& Has("Progressive Mog Level", 1)),  # Rule 118
+    (Has("Arenaceous Artefact")& Has("Progressive Mog Level", 1)),  # Rule 119
     Has("Combat Artefact"),  # Rule 120
-    Has("Thundering Artefact"),  # Rule 121
+    (Has("Thundering Artefact")& Has("Progressive Mog Level", 1)),  # Rule 121
     Has("opt_ghsn02_ac"),  # Rule 122
-    (Has("Blitz Artefact") & Has("frg_gd_1")),  # Rule 123
+    (Has("Blitz Artefact") & Has("frg_gd_1") & Has("Progressive Mog Level", 1)),  # Rule 123
     Has("Tower Artefact"),  # Rule 124
     Has("Artefact of Umbra"),  # Rule 125
     (HasCategoryRule("Graviton", 5) & Has("Vagabond Artefact")),  # Rule 126
     Has("Artefact of Wrack and Ruin"),  # Rule 127
     (Has("Artefact of Rebirth") & Has("key_access_la")),  # Rule 128
     (Has("Sandstorm Artefact") & Has("key_access_la")),  # Rule 129
-    Has("Overgrown Artefact"),  # Rule 130
-    Has("Reunion Artefact"),  # Rule 131
+    (Has("Overgrown Artefact")& Has("Progressive Mog Level", 3)),  # Rule 130
+    (Has("Reunion Artefact") & Has("Progressive Mog Level", 1)),  # Rule 131
     (Has("frg_gd_1") & Has("Progressive Mog Level", 1)), # Rule 132
 ]
 
@@ -1358,9 +1358,9 @@ entrance_rule_data_table: Dict[Tuple[str, str], Rule[Any]] = {
     ("h_sp_NA0001", "h_sp_NA0001|h_sp_NA0100"): rule_data_list[0],
     ("h_sp_NA0100", "hs_spza03_hp"): rule_data_list[0],
     ("h_sp_NA0100", "h_sp_NA0001|h_sp_NA0100"): rule_data_list[0],
-    ("h_zz_NA0910", "hs_bjaa91_gd"): rule_data_list[0],
+    ("h_zz_NA0910", "hs_bjaa91_gd"): rule_data_list[1],
     ("h_zz_NA0910", "hs_bjaa02_sn"): rule_data_list[131],
-    ("h_zz_NA0920", "hs_gwca92_gw"): rule_data_list[0],
+    ("h_zz_NA0920", "hs_gwca92_gw"): rule_data_list[1],
     ("h_zz_NA0920", "hs_gwca01_gh"): rule_data_list[118],
     ("h_zz_NA0930", "hs_snda93_sn"): rule_data_list[0],
     ("h_zz_NA0930", "hs_snda01_cl"): rule_data_list[120],
