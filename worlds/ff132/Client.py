@@ -1,5 +1,6 @@
 import os
 import asyncio
+import time
 from typing import List
 
 import pymem
@@ -16,6 +17,7 @@ from .Items import item_data_table, inv_item_table
 from.Locations import location_data_table
 
 tracker_loaded = False
+MEMORY_START_DELAY = 2.0
 
 try:
     from worlds.tracker.TrackerClient import TrackerGameContext, TrackerCommandProcessor
@@ -50,13 +52,15 @@ class FF132Context(CommonContext):
     game = "Final Fantasy XIII-2"
     # Indicates you get items sent from other worlds.
     items_handling = 0b111
-    tags = ["AP"]
+    tags = {"AP"}
 
     def __init__(self, server_address, password):
         super().__init__(server_address, password)
         self.server_connected = False
         self.ff132_connected = False
         self.ff132_game = None
+        self.ff132_connected_at = None
+        self.ap_save_ready_frames = 0
         self.slot_data = None
         self.game_state_cache = FF132StateCache()
 
@@ -68,15 +72,12 @@ class FF132Context(CommonContext):
 
     async def connection_closed(self):
         self.server_connected = False
-        self.ff132_connected = False
-        self.game_state_cache = FF132StateCache()
+        self.reset_game_connection()
         await super(FF132Context, self).connection_closed()
 
     async def disconnect(self, allow_autoreconnect: bool = False):
         self.server_connected = False
-        self.ff132_connected = False
-        self.ff132_game = None
-        self.game_state_cache = FF132StateCache()
+        self.reset_game_connection()
         await super(FF132Context, self).disconnect()
 
     @property
@@ -88,6 +89,15 @@ class FF132Context(CommonContext):
 
     async def shutdown(self):
         await super().shutdown()
+
+    def reset_game_connection(self, message: str | None = None):
+        if message is not None:
+            logger.info(message)
+        self.ff132_connected = False
+        self.ff132_game = None
+        self.ff132_connected_at = None
+        self.ap_save_ready_frames = 0
+        self.game_state_cache = FF132StateCache()
 
     def on_package(self, cmd: str, args: dict):
         if cmd in {"Connected"}:
@@ -112,18 +122,14 @@ class FF132Context(CommonContext):
 
         super().on_package(cmd, args)
 
-    def run_gui(self):
-        """Import kivy UI system and start running it as self.ui_task."""
-        from kvui import GameManager
 
-        class FF132Manager(GameManager):
-            logging_pairs = [
-                ("Client", "Archipelago")
-            ]
-            base_title = "Archipelago FF13-2 Client"
-
-        self.ui = FF132Manager(self)
-        self.ui_task = asyncio.create_task(self.ui.async_run(), name="UI")     
+    def make_gui(self):
+        ui = super().make_gui()
+        ui.logging_pairs = [
+            {"Client","Archipelago"}
+        ]
+        ui.base_title = "Archipelago FF13-2 Client"
+        return ui  
 
     # Helpers for reading memory
     def read_u64(self, addr: int, use_base: bool = True) -> int:
@@ -170,16 +176,22 @@ class FF132Context(CommonContext):
         else:
             self.ff132_game.write_string(addr, value)
 
-    def find_game(self):
+    def find_game(self, log_failure: bool = True):
         if not self.ff132_connected:
             try:
                 self.ff132_game = pymem.Pymem(process_name="ffxiii2img")
                 logger.info("You are now auto-tracking")
                 self.ff132_connected = True
+                self.ff132_connected_at = time.monotonic()
+                self.ap_save_ready_frames = 0
+                self.game_state_cache = FF132StateCache()
             except Exception:
-                if self.ff132_connected:
-                    self.ff132_connected = False
-                logger.info("Game is not open (Try running the client as an admin if already open).")
+                self.reset_game_connection()
+                if log_failure:
+                    logger.info("Game is not open (Try running the client as an admin if already open).")
+
+    def is_ap_save_loaded(self) -> bool:
+        return all(self.game_state_cache.key_items.get(f"key_r_multi_{i}", 0) > 0 for i in range(3))
 
     def get_ap_num_collected(self) -> int:
         total = 0
@@ -211,12 +223,10 @@ class FF132Context(CommonContext):
         if not self.ff132_connected:
             return
 
-        if self.game_state_cache.in_main_menu:
-            # Reset rando_multi item and count values if they are different
-            if self.game_state_cache.rando_multi_item != "rando_multiitem":
-                self.write_string(self.game_state_cache.rando_multi_item_address, "rando_multiitem", False)
-            if self.game_state_cache.rando_multi_count != 32500:
-                self.write_u32(self.game_state_cache.rando_multi_count_address, 32500, False)
+        if self.game_state_cache.in_main_menu or not self.is_ap_save_loaded():
+            return
+        
+        if not self.game_state_cache.rando_multi_item_address or not self.game_state_cache.rando_multi_count_address:
             return
         
         try:
@@ -268,13 +278,12 @@ class FF132Context(CommonContext):
                             self.write_byte(self.game_state_cache.key_items_addresses["key_r_added"] + 16, 1, False)
 
         except Exception as e:
-            if self.ff132_connected:
-                self.ff132_connected = False
+            self.reset_game_connection()
             logger.info(e)
 
     async def ff132_check_locations(self):
-        if self.game_state_cache.in_main_menu and not self.game_state_cache.in_normal_menu or not self.ff132_connected:
-            return        
+        if self.game_state_cache.in_main_menu or self.ff132_connected or not self.is_ap_save_loaded():
+            return
         
         # Victory, check if the key item key_r_victory is present
         if self.game_state_cache.key_items.get("key_r_victory", 0) > 0 and not self.finished_game:
@@ -302,8 +311,7 @@ class FF132Context(CommonContext):
 
             await self.check_locations(locations)
         except Exception as e:
-            if self.ff132_connected:
-                self.ff132_connected = False
+            self.reset_game_connection()
             logger.info(e)
 
     async def update_game_state_cache(self):
@@ -315,6 +323,7 @@ class FF132Context(CommonContext):
             p_header = self.read_u64(0x211E5AC)
             header_val = self.read_string(p_header+0x11b0, 5, False)
             if not header_val or header_val != "white":
+                self.game_state_cache = FF132StateCache()
                 return
             
             p_inventory_start = self.read_u64(self.read_u64(0x04D34A84)+0x1C, False)
@@ -357,9 +366,9 @@ class FF132Context(CommonContext):
                     new_cache.key_items = key_items
                     new_cache.key_items_addresses = key_items_addresses
                 except Exception as e:
-                    if self.ff132_connected:
-                        self.ff132_connected = False
+                    self.reset_game_connection()
                     logger.info(e)
+                    return
             #else:
                 #logger.info("In main menu")
 
@@ -395,7 +404,7 @@ class FF132Context(CommonContext):
                 new_cache.rando_multi_name_address = name_addr
                 # Special case for the item address, as we use the findstring before the actual item data
                 # This prevents issues where the client needs to restart but the item data changed
-                new_cache.rando_multi_item_address = item_addr + 16
+                new_cache.rando_multi_item_address = item_addr + 16 if item_addr else 0
 
                 count_addr = 0
 
@@ -425,8 +434,7 @@ class FF132Context(CommonContext):
 
             self.game_state_cache = new_cache
         except Exception as e:
-            if self.ff132_connected:
-                self.ff132_connected = False
+            self.reset_game_connection()
             logger.info(e)
 
 
@@ -434,16 +442,24 @@ async def ff132_watcher(ctx: FF132Context):
     while not ctx.exit_event.is_set():
         try:
             if ctx.ff132_connected and ctx.server_connected:
+                if ctx.ff132_connected_at and time.monotonic() - ctx.ff132_connected_at < MEMORY_START_DELAY:
+                    await asyncio.sleep(0.5)
+                    continue
                 await ctx.update_game_state_cache()
+                if ctx.game_state_cache.in_main_menu or not ctx.is_ap_save_loaded():
+                    ctx.ap_save_ready_frames = 0
+                    await asyncio.sleep(0.5)
+                    continue
+                ctx.ap_save_ready_frames += 1
+                if ctx.ap_save_ready_frames < 2:
+                    await asyncio.sleep(0.5)
+                    continue
                 await ctx.ff132_check_locations()
                 await ctx.give_items()
             elif not ctx.ff132_connected and ctx.server_connected:
-                logger.info("Game Connection lost. Disconnecting...")
-                ctx.ff132_game = None
-                await ctx.disconnect()
+                ctx.find_game(log_failure=False)
         except Exception as e:
-            if ctx.ff132_connected:
-                ctx.ff132_connected = False
+            ctx.reset_game_connection()
             logger.info(e)
         await asyncio.sleep(0.5)
 
