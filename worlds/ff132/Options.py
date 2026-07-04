@@ -1,6 +1,6 @@
 from typing import Dict
 from dataclasses import dataclass
-from Options import Toggle, PerGameCommonOptions, Choice
+from Options import Toggle, PerGameCommonOptions, Choice, Range
 
 class ShuffleHistoriaCrux(Toggle):
     """Allow randomization of the Historia Crux (entrance rando)"""
@@ -43,6 +43,40 @@ class FixedHistoriaCruxStart(Choice):
     option_bodhum_bresha = 0x2
     default = option_none
 
+class WinConditionType(Choice):
+    """
+    In addition to reaching the end of Academia 500AF, extra conditions can be placed
+    which will prevent you from accessing the final bosses until they are completed.
+    - 0: No additional checks
+    - 1: Fragment Hunt - A minimum number of fragments will be required
+    """
+    display_name = "Win Condition"
+    option_none = 0x0
+    option_fragment_count = 0x1
+    default = option_none
+
+class WinConditionFragmentHuntCount(Range):
+    """
+    If the win condition is set to "Fragment Count" this controls how many fragments are required
+
+    NOTE: Currently game logic does not take this into account at all, so UT may falsely report
+    "Go Mode" when you do not have enough fragments. Until more (or at least most) of them are in
+    the pool this will likely not be resolved. Sorry :)
+    """
+    display_name = "Fragment Hunt Count"
+    range_start = 0
+    range_end = 160
+    default = 0
+
+class WinConditionRequireFinalBosses(Toggle):
+    """
+    If disabled, victory will be granted once whatever win condition check is cleared at the end of
+    Academia 500AF.
+    If enabled, the final bosses must be defeated to win the seed.
+    """
+    display_name = "Require Final Bosses for victory"
+    default = True
+
 @dataclass
 class FF132GameOptions(PerGameCommonOptions):
     shuffle_historia_crux: ShuffleHistoriaCrux
@@ -50,3 +84,6 @@ class FF132GameOptions(PerGameCommonOptions):
     fully_remote_items: FullyRemoteItems
     allow_dlc_locations: AllowDLCLocations
     fixed_crux_start: FixedHistoriaCruxStart
+    win_condition: WinConditionType
+    win_condition_fragment_hunt: WinConditionFragmentHuntCount
+    win_condition_require_final: WinConditionRequireFinalBosses

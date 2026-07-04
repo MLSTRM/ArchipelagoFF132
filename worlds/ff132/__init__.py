@@ -308,7 +308,12 @@ class FF132World(World):
                 "local_item_placements": local_item_placements,
                 "allow_dlc_items": bool(self.options.allow_dlc_items),
                 "fully_remote_items": self.options.fully_remote_items.value,
-                "area_graph": self.serialise_area_graph()
+                "area_graph": self.serialise_area_graph(),
+                "win_condition": {
+                    "type": self.options.win_condition.value,
+                    "fragment_count": self.options.win_condition_fragment_hunt.value,
+                    "require_final": self.options.win_condition_require_final.value
+                }
             }
         }
         # Package output using an APPlayerContainer for consistency with other worlds

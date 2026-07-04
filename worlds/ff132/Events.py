@@ -227,4 +227,5 @@ event_data_table: Dict[str, FF132EventData] = {
         region="h_gt_AD0200",
         item="frg_gt_4"
     ),
+    # Fake event for each area to check "opening" for sphere purposes
 }

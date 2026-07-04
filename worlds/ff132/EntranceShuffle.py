@@ -673,6 +673,7 @@ def unlink_recursive(root: TreeNode):
         child.parent = None
     root.children.clear()
 
+# TODO: expose to options
 forced_endgame = True
 
 def is_location_allowed(location: str, parent: TreeNode, placed: list[str], nodes: dict[str,TreeNode]) -> bool:

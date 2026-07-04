@@ -1,0 +1,28 @@
+generation failures
+- hint placement to ensure outward areas are unlocked as priority placement
+- rebalance after reshuffles?
+- finally offload useful items into different placer to reduce noise?
+- split key and sidekey for placement to work better
+
+update docs for crux diagram
+- keep meaning to do this, would be much easier to read
+- can include metadata on link requirements
+
+AP stuff
+- testing
+
+cleanup category filters for standalone and expose in archi logic
+
+battle rando enabled breaks generation - test now with a seed
+support item granting in historia crux? should work fine in theory - not currently
+- might need a different loop event for this or hook it somewhere else.
+
+AP notes for the readme:
+include artefact table for unlock purposes
+
+valhalla script replacement still not correct in modpack lol. ffs. why?
+should be sorted now but maybe get someone to confirm this? idk...
+
+force test fragments in miniflan grants to match seasoner issue
+
+fix map duplication (useful should be prteventing this?)
