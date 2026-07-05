@@ -893,7 +893,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_gwda_reopt"
     ),
-    "Oerba: 400AF - Village Proper Eastern Throw": FF132LocationData(
+    "Oerba: 400AF - Village Proper Branches Throw near beach": FF132LocationData(
         region="h_gw_AD0400",
         address=126,
         classification=LocationProgressType.DEFAULT,
@@ -914,14 +914,14 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_gwca_011"
     ),
-    "Oerba: 400AF - The Ashensand West Shoreline": FF132LocationData(
+    "Oerba: 400AF - The Ashensand Village entrance": FF132LocationData(
         region="h_gw_AD0400",
         address=129,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_gwca_012"
     ),
-    "Oerba: 400AF - The Ashensand Fragment Far South": FF132LocationData(
+    "Oerba: 400AF - The Ashensand Fragment West Shoreline": FF132LocationData(
         region="h_gw_AD0400",
         address=130,
         classification=LocationProgressType.DEFAULT,
@@ -949,7 +949,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_gwca_003"
     ),
-    "Oerba: 200AF/300AF/400AF - Village Proper Raise area near beach stairs": FF132LocationData(
+    "Oerba: 200AF/300AF/400AF - Village Proper Raise area south of beach stairs": FF132LocationData(
         region="h_gw_AD0200|h_gw_AD0300|h_gw_AD0400",
         address=134,
         classification=LocationProgressType.DEFAULT,

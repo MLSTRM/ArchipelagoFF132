@@ -8,7 +8,7 @@ from BaseClasses import Region, Tutorial, ItemClassification, LocationProgressTy
 from worlds.AutoWorld import WebWorld, World
 from worlds.Files import APPlayerContainer
 from worlds.generic.Rules import add_item_rule
-from worlds.LauncherComponents import launch_subprocess, components, Component, Type
+from worlds.LauncherComponents import launch_subprocess, components, Component, Type, icon_paths
 
 from .Options import FF132GameOptions
 from .EntranceShuffle import FF132AreaGraphLink, FF132AreaGraphNode, link_entrances, generate_entrance_rules, generate_area_graph
@@ -41,10 +41,10 @@ def launch_client(*args):
     from .Client import launch
     launch_subprocess(launch, name="Final Fantasy XIII-2 Client", args=args)
 
-
+icon_paths['ff132apicon'] = f"ap:{__name__}/data/icon.png"
 components.append(Component("Final Fantasy XIII-2 Client", "FF132Client",
                             func=launch_client, component_type=Type.CLIENT,
-                            game_name="Final Fantasy XIII-2", supports_uri=True))
+                            game_name="Final Fantasy XIII-2", supports_uri=True, icon='ff132apicon'))
 
 class FF132WebWorld(WebWorld):
     theme = "partyTime"
