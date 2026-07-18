@@ -17,6 +17,7 @@ from .Items import FF132Item, item_data_table, item_table, filler_items, filler_
 from .Locations import FF132Location, location_data_table, location_table
 from .Regions import region_data_table
 from .Rules import location_rule_data_table, entrance_rule_data_table, item_rule_data_table, location_trait_data_table
+from .MetaRules import build_win_condition_rule
 from .Events import event_data_table
 
 from Utils import visualize_regions
@@ -90,14 +91,13 @@ class FF132World(World):
                              if data.classification & ItemClassification.progression and (not "DLC" in data.traits or self.options.allow_dlc_items)]
 
         for name in progression_items:
-            item_id = item_data_table[name].str_id
             # Ignore excluded locations since this was improperly picking up the initial wild artefact/shop level locations
-            is_fixed = [val for val in location_data_table.keys() if location_data_table[val].fixed_item == item_id and location_data_table[val].classification != LocationProgressType.EXCLUDED]
+            is_fixed = [val for val in location_data_table.keys() if location_data_table[val].fixed_item == name and location_data_table[val].classification != LocationProgressType.EXCLUDED]
             for fixed_key in is_fixed:
                 for loc in [location for location in self.multiworld.get_locations(self.player) if location.name == fixed_key]:
                     loc.place_locked_item(self.create_item(name))
             if not is_fixed:
-                is_event_grant = [val for val in event_data_table.keys() if event_data_table[val].item == item_id]
+                is_event_grant = [val for val in event_data_table.keys() if event_data_table[val].item == name]
                 if is_event_grant:
                     self.used_items.add(name)
                 if not is_event_grant and not "Fixed" in item_data_table[name].traits:
@@ -208,7 +208,11 @@ class FF132World(World):
         for location in self.multiworld.get_locations(self.player):
             # Use location rule table if available
             if location.name in location_rule_data_table:
-                self.set_rule(location, location_rule_data_table[location.name])
+                # TODO: meta rules such as final boss access
+                if location.name == "Access Final Bosses Event (1)":
+                    self.set_rule(location, build_win_condition_rule(self))
+                else:
+                    self.set_rule(location, location_rule_data_table[location.name])
 
         # Set entrance rules
         generate_entrance_rules(self, self.multiworld, self.player, self.area_graph)
@@ -226,7 +230,7 @@ class FF132World(World):
 
         # Completion condition.
         self.multiworld.completion_condition[self.player] = lambda state: state.has("Victory", self.player)
-    
+
     def create_event(self, event_item: str) -> FF132Item:
         name = event_item
         return FF132Item(name, ItemClassification.progression, None, self.player)

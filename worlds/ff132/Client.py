@@ -126,7 +126,7 @@ class FF132Context(CommonContext):
     def make_gui(self):
         ui = super().make_gui()
         ui.logging_pairs = [
-            {"Client","Archipelago"}
+            ("Client","Archipelago")
         ]
         ui.base_title = "Archipelago FF13-2 Client"
         return ui  
@@ -282,7 +282,7 @@ class FF132Context(CommonContext):
             logger.info(e)
 
     async def ff132_check_locations(self):
-        if self.game_state_cache.in_main_menu or self.ff132_connected or not self.is_ap_save_loaded():
+        if self.game_state_cache.in_main_menu or not self.ff132_connected or not self.is_ap_save_loaded():
             return
         
         # Victory, check if the key item key_r_victory is present
@@ -404,7 +404,7 @@ class FF132Context(CommonContext):
                 new_cache.rando_multi_name_address = name_addr
                 # Special case for the item address, as we use the findstring before the actual item data
                 # This prevents issues where the client needs to restart but the item data changed
-                new_cache.rando_multi_item_address = item_addr + 16 if item_addr else 0
+                new_cache.rando_multi_item_address = (item_addr + 16) if item_addr else 0
 
                 count_addr = 0
 
@@ -426,11 +426,11 @@ class FF132Context(CommonContext):
             new_cache.rando_multi_count = self.read_u32(new_cache.rando_multi_count_address, False) if new_cache.rando_multi_count_address else 0
 
             ## # Log key items list for debugging
-            ## logger.info(f"LRFF13: Key Items: {new_cache.key_items}")
+            #logger.info(f"FF132: Key Items: {new_cache.key_items}")
             ## logger.info(f"LRFF13: Max EP: {new_cache.max_ep}")
             ## # Log the rando_multi item current value and the count
-            ## logger.info(f"LRFF13: Rando Multi Item: {new_cache.rando_multi_item}")
-            ## logger.info(f"LRFF13: Rando Multi Count: {new_cache.rando_multi_count}")
+            #logger.info(f"LRFF13: Rando Multi Item: {new_cache.rando_multi_item}")
+            #logger.info(f"LRFF13: Rando Multi Count: {new_cache.rando_multi_count}")
 
             self.game_state_cache = new_cache
         except Exception as e:
