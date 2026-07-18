@@ -284,250 +284,250 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_hmaa_reopt"
     ),
-    "Bresha Ruins: 5AF - Echoes of the Past North Inside Central": FF132LocationData(
-        region="h_bj_AD0005",
-        address=39,
-        classification=LocationProgressType.DEFAULT,
-        type="treasure",
-        str_id="tre_bjaa_020"
-    ),
     "Bresha Ruins: 5AF - Echoes of the Past Southeast": FF132LocationData(
         region="h_bj_AD0005",
-        address=40,
+        address=39,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_023"
     ),
     "Bresha Ruins: 5AF - Echoes of the Past Locked Inside West": FF132LocationData(
         region="h_bj_AD0005",
-        address=41,
+        address=40,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_010"
     ),
     "Bresha Ruins: 5AF - Echoes of the Past Locked Inside East": FF132LocationData(
         region="h_bj_AD0005",
-        address=42,
+        address=41,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_019"
     ),
     "Bresha Ruins: 5AF - Echoes of the Past Locked Inside North": FF132LocationData(
         region="h_bj_AD0005",
-        address=43,
+        address=42,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_021"
     ),
     "Bresha Ruins: 5AF - Echoes of the Past Wild Artefact": FF132LocationData(
         region="h_bj_AD0005",
-        address=44,
+        address=43,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_opts1"
     ),
     "Bresha Ruins: 5AF - Eclipse Artefact": FF132LocationData(
         region="h_bj_AD0005",
-        address=45,
+        address=44,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_opt01"
     ),
     "Bresha Ruins: 5AF - Reunion Artefact": FF132LocationData(
         region="h_bj_AD0005",
-        address=46,
+        address=45,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_opt02"
     ),
     "Bresha Ruins: 5AF - Echoes of the Past Fragment": FF132LocationData(
         region="h_bj_AD0005",
-        address=47,
+        address=46,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_gvtn2"
     ),
     "Bresha Ruins: 5AF - Academy Communicator": FF132LocationData(
         region="h_bj_AD0005",
-        address=48,
+        address=47,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zkey_acdmycom"
     ),
     "Bresha Ruins: 5AF - Map of the Bresha Ruins": FF132LocationData(
         region="h_bj_AD0005",
-        address=49,
+        address=48,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="ztmap_bj"
     ),
     "Bresha Ruins: 5AF - Delicate Crystal": FF132LocationData(
         region="h_bj_AD0005",
-        address=50,
+        address=49,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgpzl_bjaa001"
     ),
     "Bresha Ruins: 5AF - Atlas Fragment": FF132LocationData(
         region="h_bj_AD0005",
-        address=51,
+        address=50,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_bjaa001"
     ),
     "Bresha Ruins: 100AF - Echoes of the Past East Advanced Reveal": FF132LocationData(
         region="h_bj_AD0100",
-        address=52,
+        address=51,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_006"
     ),
     "Bresha Ruins: 100AF - Echoes of the Past East": FF132LocationData(
         region="h_bj_AD0100",
-        address=53,
+        address=52,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_016"
     ),
     "Bresha Ruins: 100AF - Echoes of the Past North Inside central": FF132LocationData(
         region="h_bj_AD0100",
-        address=54,
+        address=53,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjba_001"
     ),
     "Bresha Ruins: 100AF - Echoes of the Past Near control panel": FF132LocationData(
         region="h_bj_AD0100",
-        address=55,
+        address=54,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjba_reopt"
     ),
     "Bresha Ruins: 100AF - Echoes of the Past Pillar area": FF132LocationData(
         region="h_bj_AD0100",
-        address=56,
+        address=55,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_csza_reopt"
     ),
     "Bresha Ruins: 100AF - Toilet Paper Coupon": FF132LocationData(
         region="h_bj_AD0100",
-        address=57,
+        address=56,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zkey_tissue"
     ),
     "Bresha Ruins: 100AF - Monster Analysis Report": FF132LocationData(
         region="h_bj_AD0100",
-        address=58,
+        address=57,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zkey_mon_data"
     ),
     "Bresha Ruins: 300AF - Echoes of the Past Wild gate area": FF132LocationData(
         region="h_bj_AD0300",
-        address=59,
+        address=58,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_025"
     ),
     "Bresha Ruins: 300AF - Echoes of the Past Recording Device": FF132LocationData(
         region="h_bj_AD0300",
-        address=60,
+        address=59,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjda_001"
     ),
     "Bresha Ruins: 300AF - Echoes of the Past Chocobo jump area": FF132LocationData(
         region="h_bj_AD0300",
-        address=61,
+        address=60,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjda_reopt"
     ),
     "Bresha Ruins: 300AF - Lamentable Rest Wild Artefact": FF132LocationData(
         region="h_bj_AD0300",
-        address=62,
+        address=61,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjda_opts1"
     ),
     "Bresha Ruins: 300AF - Old Device": FF132LocationData(
         region="h_bj_AD0300",
-        address=63,
+        address=62,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zkey_kansoku"
     ),
     "Bresha Ruins: 300AF - Commander's Report": FF132LocationData(
         region="h_bj_AD0300",
-        address=64,
+        address=63,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zkey_f_colonel"
     ),
     "Bresha Ruins: 300AF - My Buddy's Message": FF132LocationData(
         region="h_bj_AD0300",
-        address=65,
+        address=64,
         classification=LocationProgressType.EXCLUDED,
         type="treasure",
         str_id="zkey_f_message"
     ),
     "Bresha Ruins: 300AF - Silver Petal": FF132LocationData(
         region="h_bj_AD0300",
-        address=66,
+        address=65,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zkey_yukimi"
     ),
     "Bresha Ruins: 5AF/300AF - Echoes of the Past Chocobo Jump area": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0300",
-        address=67,
+        address=66,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_005"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past Outside North Slope": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=68,
+        address=67,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_002"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past Inside Northwest Reveal": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=69,
+        address=68,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_004"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past Outside Northeast": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=70,
+        address=69,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_013"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past Outside Reveal near tunnel": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=71,
+        address=70,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_015"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside East": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=72,
+        address=71,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_017"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside Lower": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
-        address=73,
+        address=72,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_018"
+    ),
+    "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past North Inside Central": FF132LocationData(
+        region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
+        address=73,
+        classification=LocationProgressType.DEFAULT,
+        type="treasure",
+        str_id="tre_bjaa_020"
     ),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside West": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
@@ -1796,28 +1796,28 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_acfa_004"
     ),
-    "Academia: 500AF - Academia 500 Second half west platform": FF132LocationData(
+    "Academia: 500AF - Academia 500 Second half west drop platform": FF132LocationData(
         region="h_ac_AD0500",
         address=255,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_acfa_005"
     ),
-    "Academia: 500AF - Academia 500 Second half east platform": FF132LocationData(
+    "Academia: 500AF - Academia 500 Second half east drop platform": FF132LocationData(
         region="h_ac_AD0500",
         address=256,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_acfa_006"
     ),
-    "Academia: 500AF - Academia 500 Second half west drop platform": FF132LocationData(
+    "Academia: 500AF - Academia 500 Second half west platform": FF132LocationData(
         region="h_ac_AD0500",
         address=257,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_acfa_007"
     ),
-    "Academia: 500AF - Academia 500 Second half east drop platform": FF132LocationData(
+    "Academia: 500AF - Academia 500 Second half east platform": FF132LocationData(
         region="h_ac_AD0500",
         address=258,
         classification=LocationProgressType.DEFAULT,
@@ -2278,8 +2278,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         address=323,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege04",
-        fixed_item="privilege04"
+        str_id="zprivilege04"
     ),
     "Serendipity: ???AF - Anti-grav Jump": FF132LocationData(
         region="h_cs_NA0000",
@@ -2300,56 +2299,49 @@ location_data_table: Dict[str, FF132LocationData] = {
         address=326,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege08",
-        fixed_item="privilege08"
+        str_id="zprivilege08"
     ),
     "Serendipity: ???AF - Mobile Mog": FF132LocationData(
         region="h_cs_NA0000",
         address=327,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege10",
-        fixed_item="privilege10"
+        str_id="zprivilege10"
     ),
     "Serendipity: ???AF - Monster Collector": FF132LocationData(
         region="h_cs_NA0000",
         address=328,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege11",
-        fixed_item="privilege11"
+        str_id="zprivilege11"
     ),
     "Serendipity: ???AF - Encounter Master": FF132LocationData(
         region="h_cs_NA0000",
         address=329,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege12",
-        fixed_item="privilege12"
+        str_id="zprivilege12"
     ),
     "Serendipity: ???AF - Battlemania": FF132LocationData(
         region="h_cs_NA0000",
         address=330,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege14",
-        fixed_item="privilege14"
+        str_id="zprivilege14"
     ),
     "Serendipity: ???AF - Field Killer": FF132LocationData(
         region="h_cs_NA0000",
         address=331,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege15",
-        fixed_item="privilege15"
+        str_id="zprivilege15"
     ),
     "Serendipity: ???AF - Eyes of the Goddess": FF132LocationData(
         region="h_cs_NA0000",
         address=332,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
-        str_id="zprivilege18",
-        fixed_item="privilege18"
+        str_id="zprivilege18"
     ),
     "A Dying World: 700AF - Abyssal Fissure Northwest": FF132LocationData(
         region="h_dd_AD0700",
@@ -2442,7 +2434,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_ddha_map"
     ),
-    "A Dying World: 700AF - The Farseers' Settlement Northwest": FF132LocationData(
+    "A Dying World: 700AF - The Farseers' Settlement Northeast": FF132LocationData(
         region="h_dd_AD0700",
         address=346,
         classification=LocationProgressType.DEFAULT,

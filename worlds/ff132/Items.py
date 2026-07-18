@@ -2701,14 +2701,14 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_hmaa001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment", "Event"]
+        traits=["Fragment", "Event", "Bodhum3", "frgmb"]
     ),
     "Gogmagog Fragment Beta": FF132ItemData(
         code=382,
         str_id="frg_cmn_hmaa002",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment", "Event"]
+        traits=["Fragment", "Event", "Bodhum3", "frgmb"]
     ),
     "Hope's Message": FF132ItemData(
         code=383,
@@ -2736,14 +2736,14 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_bjaa001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb", "Bresha5"]
     ),
     "Delicate Crystal": FF132ItemData(
         code=387,
         str_id="frg_pzl_bjaa001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "Bresha5", "frgmw"]
     ),
     "White Hole Gem": FF132ItemData(
         code=388,
@@ -2792,28 +2792,28 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_gtca001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb"]
     ),
     "Graviton Core Alpha": FF132ItemData(
         code=395,
         str_id="frg_cmn_gvtn001",
         classification=ItemClassification.progression,
         category="Graviton",
-        traits=["Graviton", "Fragment"]
+        traits=["Graviton", "Fragment", "Bodhum3"]
     ),
     "Graviton Core Beta": FF132ItemData(
         code=396,
         str_id="frg_cmn_gvtn002",
         classification=ItemClassification.progression,
         category="Graviton",
-        traits=["Graviton", "Fragment"]
+        traits=["Graviton", "Fragment", "Bresha5"]
     ),
     "Graviton Core Gamma": FF132ItemData(
         code=397,
         str_id="frg_cmn_gvtn003",
         classification=ItemClassification.progression,
         category="Graviton",
-        traits=["Graviton", "Fragment"]
+        traits=["Graviton", "Fragment", "Oerba200"]
     ),
     "Graviton Core Delta": FF132ItemData(
         code=398,
@@ -2827,7 +2827,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_gvtn005",
         classification=ItemClassification.progression,
         category="Graviton",
-        traits=["Graviton", "Fragment"]
+        traits=["Graviton", "Fragment", "Yaschas"]
     ),
     "Graviton Core Zeta": FF132ItemData(
         code=400,
@@ -2848,7 +2848,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_gyaa001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "Yaschas10"]
     ),
     "Vanille's Fruit": FF132ItemData(
         code=403,
@@ -2925,7 +2925,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_snda002",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb", "Sunleth300"]
     ),
     "Lapis Lazuli": FF132ItemData(
         code=414,
@@ -2967,7 +2967,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_snea006",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb"]
     ),
     "Etro's Sorrow": FF132ItemData(
         code=420,
@@ -3009,28 +3009,28 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_vpba001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment", "Event"]
+        traits=["Fragment", "Event", "frgvp"]
     ),
     "Torreno's Last Light": FF132ItemData(
         code=426,
         str_id="frg_cmn_vpca001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment", "Event"]
+        traits=["Fragment", "Event", "frgvp"]
     ),
     "Falcon's Last Light": FF132ItemData(
         code=427,
         str_id="frg_cmn_vpca005",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgvp"]
     ),
     "Aloeidai Fragment": FF132ItemData(
         code=428,
         str_id="frg_cmn_gyaa003",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb", "Yaschas10"]
     ),
     "Travel Guide: Bresha Ruins": FF132ItemData(
         code=429,
@@ -3107,21 +3107,21 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_acea011",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgac"]
     ),
     "Zenobia Fragment": FF132ItemData(
         code=440,
         str_id="frg_cmn_acea012",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment", "Event"]
+        traits=["Fragment", "Event", "frgmb"]
     ),
     "Amethyst and Luvulite Fragment": FF132ItemData(
         code=441,
         str_id="frg_cmn_acfa001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb"]
     ),
     "Paradox Scope": FF132ItemData(
         code=442,
@@ -3135,7 +3135,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_ddha001",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "frgmb"]
     ),
     "Ultima Brand": FF132ItemData(
         code=444,
@@ -3163,7 +3163,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         str_id="frg_cmn_snda003",
         classification=ItemClassification.progression,
         category="Fragment",
-        traits=["Fragment"]
+        traits=["Fragment", "Sunleth300"]
     ),
     "Antidote": FF132ItemData(
         code=448,
@@ -3284,57 +3284,36 @@ item_data_table: Dict[str, FF132ItemData] = {
         category="Key",
         traits=["SideKey", "AugustaKey"]
     ),
-    "Access Key 51": FF132ItemData(
-        code=465,
-        str_id="key_access_51",
-        classification=ItemClassification.progression,
-        category="Key",
-        traits=["SideKey", "AugustaKey"]
-    ),
-    "Access Key 52": FF132ItemData(
-        code=466,
-        str_id="key_access_52",
-        classification=ItemClassification.progression,
-        category="Key",
-        traits=["SideKey", "AugustaKey"]
-    ),
-    "Top Floor Access Key": FF132ItemData(
-        code=467,
-        str_id="key_access_la",
-        classification=ItemClassification.progression,
-        category="Key",
-        traits=["SideKey", "AugustaKey"]
-    ),
     "Academy Communicator": FF132ItemData(
-        code=468,
+        code=465,
         str_id="key_acdmycom",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Behemoth Fang": FF132ItemData(
-        code=469,
+        code=466,
         str_id="key_behi_fang",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Terrorists' Mark": FF132ItemData(
-        code=470,
+        code=467,
         str_id="key_black_flw",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Onyx Crystal": FF132ItemData(
-        code=471,
+        code=468,
         str_id="key_black_ystn",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Capsule": FF132ItemData(
-        code=472,
+        code=469,
         str_id="key_c_tab",
         classification=ItemClassification.progression,
         category="Key",
@@ -3342,210 +3321,210 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["SideKey"]
     ),
     "Bulb of Hope": FF132ItemData(
-        code=473,
+        code=470,
         str_id="key_common_art",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Commander's Report": FF132ItemData(
-        code=474,
+        code=471,
         str_id="key_f_colonel",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Recording Device": FF132ItemData(
-        code=475,
+        code=472,
         str_id="key_f_kioku",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Medical Kit": FF132ItemData(
-        code=476,
+        code=473,
         str_id="key_f_kit",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Service Manual": FF132ItemData(
-        code=477,
+        code=474,
         str_id="key_f_manual",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "My Buddy's Message": FF132ItemData(
-        code=478,
+        code=475,
         str_id="key_f_message",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Technician's Note": FF132ItemData(
-        code=479,
+        code=476,
         str_id="key_f_proof",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Fruit of Fenrir": FF132ItemData(
-        code=480,
+        code=477,
         str_id="key_fenr_flw",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Fortune Medal": FF132ItemData(
-        code=481,
+        code=478,
         str_id="key_fortune",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey", "DLC"]
     ),
     "Rough Wool": FF132ItemData(
-        code=482,
+        code=479,
         str_id="key_gowa_wool",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Emerald Crystal": FF132ItemData(
-        code=483,
+        code=480,
         str_id="key_green_ystn",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Old Device": FF132ItemData(
-        code=484,
+        code=481,
         str_id="key_kansoku",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Lightning's Knife": FF132ItemData(
-        code=485,
+        code=482,
         str_id="key_l_knife",
         classification=ItemClassification.progression,
         category="Key",
         traits=["Event"]
     ),
     "Holding Cell Key": FF132ItemData(
-        code=486,
+        code=483,
         str_id="key_lockjail",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Army Comm Device": FF132ItemData(
-        code=487,
+        code=484,
         str_id="key_lostcom",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Tablet of Paddra": FF132ItemData(
-        code=488,
+        code=485,
         str_id="key_miss_art",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Outdoor Watch": FF132ItemData(
-        code=489,
+        code=486,
         str_id="key_miss_watch",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Fluffy Wool": FF132ItemData(
-        code=490,
+        code=487,
         str_id="key_moko_wool",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Monster Analysis Report": FF132ItemData(
-        code=491,
+        code=488,
         str_id="key_mon_data",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Thick Wool": FF132ItemData(
-        code=492,
+        code=489,
         str_id="key_nuku_wool",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Picture Frame": FF132ItemData(
-        code=493,
+        code=490,
         str_id="key_osonae",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Paradox Agent Type A": FF132ItemData(
-        code=494,
+        code=491,
         str_id="key_para50f",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Paradox Agent Type B": FF132ItemData(
-        code=495,
+        code=492,
         str_id="key_para52f",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Paradox Agent Type C": FF132ItemData(
-        code=496,
+        code=493,
         str_id="key_paraxxf",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Sealed Tablet": FF132ItemData(
-        code=497,
+        code=494,
         str_id="key_rem_ring",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Snow's Necklace": FF132ItemData(
-        code=498,
+        code=495,
         str_id="key_s_neck",
         classification=ItemClassification.progression,
         category="Key",
         traits=["Event"]
     ),
     "Old Battery": FF132ItemData(
-        code=499,
+        code=496,
         str_id="key_search_pow",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Thorne's Information": FF132ItemData(
-        code=500,
+        code=497,
         str_id="key_sone_info",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Toilet Paper Coupon": FF132ItemData(
-        code=501,
+        code=498,
         str_id="key_tissue",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Progressive Mog Level": FF132ItemData(
-        code=502,
+        code=499,
         str_id="key_mog_level",
         classification=ItemClassification.progression,
         category="Key",
@@ -3553,7 +3532,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["MogLevel"]
     ),
     "Progressive Shop Level": FF132ItemData(
-        code=503,
+        code=500,
         str_id="key_shop_level",
         classification=ItemClassification.progression,
         category="Key",
@@ -3561,2394 +3540,2380 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["ShopLevel"]
     ),
     "Weapon Material": FF132ItemData(
-        code=504,
+        code=501,
         str_id="key_wep_sozai",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Ivory Crystal": FF132ItemData(
-        code=505,
+        code=502,
         str_id="key_white_ystn",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Wedding Jewelry": FF132ItemData(
-        code=506,
+        code=503,
         str_id="key_y_baggage",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Comm Device": FF132ItemData(
-        code=507,
+        code=504,
         str_id="key_y_diary",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Silver Petal": FF132ItemData(
-        code=508,
+        code=505,
         str_id="key_yukimi",
         classification=ItemClassification.progression,
         category="Key",
         traits=["SideKey"]
     ),
     "Potent Droplet": FF132ItemData(
-        code=509,
+        code=506,
         str_id="material_a000",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Silver": FF132ItemData(
-        code=510,
+        code=507,
         str_id="material_a001",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Orb": FF132ItemData(
-        code=511,
+        code=508,
         str_id="material_a002",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Essence": FF132ItemData(
-        code=512,
+        code=509,
         str_id="material_a003",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Crystal": FF132ItemData(
-        code=513,
+        code=510,
         str_id="material_a004",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Droplet": FF132ItemData(
-        code=514,
+        code=511,
         str_id="material_a005",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Sliver": FF132ItemData(
-        code=515,
+        code=512,
         str_id="material_a006",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Orb": FF132ItemData(
-        code=516,
+        code=513,
         str_id="material_a007",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Essence": FF132ItemData(
-        code=517,
+        code=514,
         str_id="material_a008",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Crystal": FF132ItemData(
-        code=518,
+        code=515,
         str_id="material_a009",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Droplet": FF132ItemData(
-        code=519,
+        code=516,
         str_id="material_a010",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Sliver": FF132ItemData(
-        code=520,
+        code=517,
         str_id="material_a011",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Orb": FF132ItemData(
-        code=521,
+        code=518,
         str_id="material_a012",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Essence": FF132ItemData(
-        code=522,
+        code=519,
         str_id="material_a013",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Crystal": FF132ItemData(
-        code=523,
+        code=520,
         str_id="material_a014",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Droplet": FF132ItemData(
-        code=524,
+        code=521,
         str_id="material_a015",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Sliver": FF132ItemData(
-        code=525,
+        code=522,
         str_id="material_a016",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Orb": FF132ItemData(
-        code=526,
+        code=523,
         str_id="material_a017",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Essence": FF132ItemData(
-        code=527,
+        code=524,
         str_id="material_a018",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Crystal": FF132ItemData(
-        code=528,
+        code=525,
         str_id="material_a019",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Bolt": FF132ItemData(
-        code=529,
+        code=526,
         str_id="material_a020",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Chip": FF132ItemData(
-        code=530,
+        code=527,
         str_id="material_a021",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Engine": FF132ItemData(
-        code=531,
+        code=528,
         str_id="material_a022",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Booster": FF132ItemData(
-        code=532,
+        code=529,
         str_id="material_a023",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Power Generator": FF132ItemData(
-        code=533,
+        code=530,
         str_id="material_a024",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Bolt": FF132ItemData(
-        code=534,
+        code=531,
         str_id="material_a025",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Chip": FF132ItemData(
-        code=535,
+        code=532,
         str_id="material_a026",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Engine": FF132ItemData(
-        code=536,
+        code=533,
         str_id="material_a027",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Booster": FF132ItemData(
-        code=537,
+        code=534,
         str_id="material_a028",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mana Generator": FF132ItemData(
-        code=538,
+        code=535,
         str_id="material_a029",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Bolt": FF132ItemData(
-        code=539,
+        code=536,
         str_id="material_a030",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Chip": FF132ItemData(
-        code=540,
+        code=537,
         str_id="material_a031",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Engine": FF132ItemData(
-        code=541,
+        code=538,
         str_id="material_a032",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Booster": FF132ItemData(
-        code=542,
+        code=539,
         str_id="material_a033",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vitality Generator": FF132ItemData(
-        code=543,
+        code=540,
         str_id="material_a034",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Bolt": FF132ItemData(
-        code=544,
+        code=541,
         str_id="material_a035",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Chip": FF132ItemData(
-        code=545,
+        code=542,
         str_id="material_a036",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Engine": FF132ItemData(
-        code=546,
+        code=543,
         str_id="material_a037",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Booster": FF132ItemData(
-        code=547,
+        code=544,
         str_id="material_a038",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Potent Generator": FF132ItemData(
-        code=548,
+        code=545,
         str_id="material_a039",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gogmagog Nail": FF132ItemData(
-        code=549,
+        code=546,
         str_id="material_b000",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gogmagogite": FF132ItemData(
-        code=550,
+        code=547,
         str_id="material_b001",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Chronomist": FF132ItemData(
-        code=551,
+        code=548,
         str_id="material_b002",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Giant Knuckle": FF132ItemData(
-        code=552,
+        code=549,
         str_id="material_b003",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Crystal Turbine": FF132ItemData(
-        code=553,
+        code=550,
         str_id="material_b004",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mutant Extract": FF132ItemData(
-        code=554,
+        code=551,
         str_id="material_b005",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ripened Flanjuice": FF132ItemData(
-        code=555,
+        code=552,
         str_id="material_b006",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Faeryl Fang": FF132ItemData(
-        code=556,
+        code=553,
         str_id="material_b007",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Insulated Cabling": FF132ItemData(
-        code=557,
+        code=554,
         str_id="material_j000",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Fiber-optic Cable": FF132ItemData(
-        code=558,
+        code=555,
         str_id="material_j001",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Liquid Crystal Lens": FF132ItemData(
-        code=559,
+        code=556,
         str_id="material_j002",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ring Joint": FF132ItemData(
-        code=560,
+        code=557,
         str_id="material_j003",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Epicyclic Gear": FF132ItemData(
-        code=561,
+        code=558,
         str_id="material_j004",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Crankshaft": FF132ItemData(
-        code=562,
+        code=559,
         str_id="material_j005",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Electrolytic Capacitor": FF132ItemData(
-        code=563,
+        code=560,
         str_id="material_j006",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Flywheel": FF132ItemData(
-        code=564,
+        code=561,
         str_id="material_j007",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Sprocket": FF132ItemData(
-        code=565,
+        code=562,
         str_id="material_j008",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Actuator": FF132ItemData(
-        code=566,
+        code=563,
         str_id="material_j009",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Spark Plug": FF132ItemData(
-        code=567,
+        code=564,
         str_id="material_j010",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Iridium Plug": FF132ItemData(
-        code=568,
+        code=565,
         str_id="material_j011",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Needle Valve": FF132ItemData(
-        code=569,
+        code=566,
         str_id="material_j012",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Butterfly Valve": FF132ItemData(
-        code=570,
+        code=567,
         str_id="material_j013",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Analog Circuit": FF132ItemData(
-        code=571,
+        code=568,
         str_id="material_j014",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Digital Circuit": FF132ItemData(
-        code=572,
+        code=569,
         str_id="material_j015",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gyroscope": FF132ItemData(
-        code=573,
+        code=570,
         str_id="material_j016",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Electrode": FF132ItemData(
-        code=574,
+        code=571,
         str_id="material_j017",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ceramic Armor": FF132ItemData(
-        code=575,
+        code=572,
         str_id="material_j018",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Chobham Armor": FF132ItemData(
-        code=576,
+        code=573,
         str_id="material_j019",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Radial Bearing": FF132ItemData(
-        code=577,
+        code=574,
         str_id="material_j020",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Thrust Bearing": FF132ItemData(
-        code=578,
+        code=575,
         str_id="material_j021",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Solenoid": FF132ItemData(
-        code=579,
+        code=576,
         str_id="material_j022",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mobius Coil": FF132ItemData(
-        code=580,
+        code=577,
         str_id="material_j023",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Tungsten Tube": FF132ItemData(
-        code=581,
+        code=578,
         str_id="material_j024",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Titanium Tube": FF132ItemData(
-        code=582,
+        code=579,
         str_id="material_j025",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Passive Detector": FF132ItemData(
-        code=583,
+        code=580,
         str_id="material_j026",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Active Detector": FF132ItemData(
-        code=584,
+        code=581,
         str_id="material_j027",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Transformer": FF132ItemData(
-        code=585,
+        code=582,
         str_id="material_j028",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Amplifier": FF132ItemData(
-        code=586,
+        code=583,
         str_id="material_j029",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Carburetor": FF132ItemData(
-        code=587,
+        code=584,
         str_id="material_j030",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Supercharger": FF132ItemData(
-        code=588,
+        code=585,
         str_id="material_j031",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Piezoelectric Element": FF132ItemData(
-        code=589,
+        code=586,
         str_id="material_j032",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Crystal Oscillator": FF132ItemData(
-        code=590,
+        code=587,
         str_id="material_j033",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Paraffin Oil": FF132ItemData(
-        code=591,
+        code=588,
         str_id="material_j034",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Silicone Oil": FF132ItemData(
-        code=592,
+        code=589,
         str_id="material_j035",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Synthetic Muscle": FF132ItemData(
-        code=593,
+        code=590,
         str_id="material_j036",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Turboprop": FF132ItemData(
-        code=594,
+        code=591,
         str_id="material_j037",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Turbojet": FF132ItemData(
-        code=595,
+        code=592,
         str_id="material_j038",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Tesla Turbine": FF132ItemData(
-        code=596,
+        code=593,
         str_id="material_j039",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Polymer Emulsion": FF132ItemData(
-        code=597,
+        code=594,
         str_id="material_j040",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ferroelectric Film": FF132ItemData(
-        code=598,
+        code=595,
         str_id="material_j041",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Superconductor": FF132ItemData(
-        code=599,
+        code=596,
         str_id="material_j042",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Perfect Conductor": FF132ItemData(
-        code=600,
+        code=597,
         str_id="material_j043",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Particle Accelerator": FF132ItemData(
-        code=601,
+        code=598,
         str_id="material_j044",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ultracompact Reactor": FF132ItemData(
-        code=602,
+        code=599,
         str_id="material_j045",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Begrimed Claw": FF132ItemData(
-        code=603,
+        code=600,
         str_id="material_m000",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Bestial Claw": FF132ItemData(
-        code=604,
+        code=601,
         str_id="material_m001",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gargantuan Claw": FF132ItemData(
-        code=605,
+        code=602,
         str_id="material_m002",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Hellish Talon": FF132ItemData(
-        code=606,
+        code=603,
         str_id="material_m003",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Shattered Bone": FF132ItemData(
-        code=607,
+        code=604,
         str_id="material_m004",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Sturdy Bone": FF132ItemData(
-        code=608,
+        code=605,
         str_id="material_m005",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Otherworldly Bone": FF132ItemData(
-        code=609,
+        code=606,
         str_id="material_m006",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ancient Bone": FF132ItemData(
-        code=610,
+        code=607,
         str_id="material_m007",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Moistened Scale": FF132ItemData(
-        code=611,
+        code=608,
         str_id="material_m009",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Seapetal Scale": FF132ItemData(
-        code=612,
+        code=609,
         str_id="material_m010",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Abyssal Scale": FF132ItemData(
-        code=613,
+        code=610,
         str_id="material_m011",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Sea King's Beard": FF132ItemData(
-        code=614,
+        code=611,
         str_id="material_m012",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Segmented Carapace": FF132ItemData(
-        code=615,
+        code=612,
         str_id="material_m013",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Iron Shell": FF132ItemData(
-        code=616,
+        code=613,
         str_id="material_m014",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Armored Shell": FF132ItemData(
-        code=617,
+        code=614,
         str_id="material_m015",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Regenerating Carapace": FF132ItemData(
-        code=618,
+        code=615,
         str_id="material_m016",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Chipped Fang": FF132ItemData(
-        code=619,
+        code=616,
         str_id="material_m017",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Wicked Fang": FF132ItemData(
-        code=620,
+        code=617,
         str_id="material_m018",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Monstrous Fang": FF132ItemData(
-        code=621,
+        code=618,
         str_id="material_m019",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Sinister Fang": FF132ItemData(
-        code=622,
+        code=619,
         str_id="material_m020",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Severed Wing": FF132ItemData(
-        code=623,
+        code=620,
         str_id="material_m021",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Scaled Wing": FF132ItemData(
-        code=624,
+        code=621,
         str_id="material_m022",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Abominable Wing": FF132ItemData(
-        code=625,
+        code=622,
         str_id="material_m023",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Menacing Wings": FF132ItemData(
-        code=626,
+        code=623,
         str_id="material_m024",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Molted Tail": FF132ItemData(
-        code=627,
+        code=624,
         str_id="material_m025",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Barbed Tail": FF132ItemData(
-        code=628,
+        code=625,
         str_id="material_m026",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Diabolic Tail": FF132ItemData(
-        code=629,
+        code=626,
         str_id="material_m027",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Entrancing Tail": FF132ItemData(
-        code=630,
+        code=627,
         str_id="material_m028",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Torn Leather": FF132ItemData(
-        code=631,
+        code=628,
         str_id="material_m029",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Thickened Hide": FF132ItemData(
-        code=632,
+        code=629,
         str_id="material_m030",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Smooth Hide": FF132ItemData(
-        code=633,
+        code=630,
         str_id="material_m031",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Supple Leather": FF132ItemData(
-        code=634,
+        code=631,
         str_id="material_m032",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gummy Oil": FF132ItemData(
-        code=635,
+        code=632,
         str_id="material_m033",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Fragrant Oil": FF132ItemData(
-        code=636,
+        code=633,
         str_id="material_m034",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Medicinal Oil": FF132ItemData(
-        code=637,
+        code=634,
         str_id="material_m035",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Esoteric Oil": FF132ItemData(
-        code=638,
+        code=635,
         str_id="material_m036",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Bomb Ashes": FF132ItemData(
-        code=639,
+        code=636,
         str_id="material_m041",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Bomb Fragment": FF132ItemData(
-        code=640,
+        code=637,
         str_id="material_m042",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Bomb Shell": FF132ItemData(
-        code=641,
+        code=638,
         str_id="material_m043",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Bomb Core": FF132ItemData(
-        code=642,
+        code=639,
         str_id="material_m044",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Murky Ooze": FF132ItemData(
-        code=643,
+        code=640,
         str_id="material_m045",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Vibrant Ooze": FF132ItemData(
-        code=644,
+        code=641,
         str_id="material_m046",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Transparent Ooze": FF132ItemData(
-        code=645,
+        code=642,
         str_id="material_m047",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Wonder Gel": FF132ItemData(
-        code=646,
+        code=643,
         str_id="material_m048",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Fractured Horn": FF132ItemData(
-        code=647,
+        code=644,
         str_id="material_m049",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Spined Horn": FF132ItemData(
-        code=648,
+        code=645,
         str_id="material_m050",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Fiendish Horn": FF132ItemData(
-        code=649,
+        code=646,
         str_id="material_m051",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Infernal Horn": FF132ItemData(
-        code=650,
+        code=647,
         str_id="material_m052",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Strange Fluid": FF132ItemData(
-        code=651,
+        code=648,
         str_id="material_m053",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Enigmatic Fluid": FF132ItemData(
-        code=652,
+        code=649,
         str_id="material_m054",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mysterious Fluid": FF132ItemData(
-        code=653,
+        code=650,
         str_id="material_m055",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Ineffable Fluid": FF132ItemData(
-        code=654,
+        code=651,
         str_id="material_m056",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Cie'th Tear": FF132ItemData(
-        code=655,
+        code=652,
         str_id="material_m057",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Tear of Frustration": FF132ItemData(
-        code=656,
+        code=653,
         str_id="material_m058",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Tear of Remorse": FF132ItemData(
-        code=657,
+        code=654,
         str_id="material_m059",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Tear of Woe": FF132ItemData(
-        code=658,
+        code=655,
         str_id="material_m060",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Chocobo Plume": FF132ItemData(
-        code=659,
+        code=656,
         str_id="material_m061",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Chocobo Tail Feather": FF132ItemData(
-        code=660,
+        code=657,
         str_id="material_m062",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Green Needle": FF132ItemData(
-        code=661,
+        code=658,
         str_id="material_m063",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Dawnlight Dew": FF132ItemData(
-        code=662,
+        code=659,
         str_id="material_m064",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Dusklight Dew": FF132ItemData(
-        code=663,
+        code=660,
         str_id="material_m065",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gloomstalk": FF132ItemData(
-        code=664,
+        code=661,
         str_id="material_m066",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Sunpetal": FF132ItemData(
-        code=665,
+        code=662,
         str_id="material_m067",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Red Mycelium": FF132ItemData(
-        code=666,
+        code=663,
         str_id="material_m068",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Blue Mycelium": FF132ItemData(
-        code=667,
+        code=664,
         str_id="material_m069",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "White Mycelium": FF132ItemData(
-        code=668,
+        code=665,
         str_id="material_m070",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Black Mycelium": FF132ItemData(
-        code=669,
+        code=666,
         str_id="material_m071",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Succulent Fruit": FF132ItemData(
-        code=670,
+        code=667,
         str_id="material_m072",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Malodorous Fruit": FF132ItemData(
-        code=671,
+        code=668,
         str_id="material_m073",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Moonblossom Seed": FF132ItemData(
-        code=672,
+        code=669,
         str_id="material_m074",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Starblossom Seed": FF132ItemData(
-        code=673,
+        code=670,
         str_id="material_m075",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Perfume": FF132ItemData(
-        code=674,
+        code=671,
         str_id="material_m076",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Pot Shard": FF132ItemData(
-        code=675,
+        code=672,
         str_id="material_m077",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Fractal Pot": FF132ItemData(
-        code=676,
+        code=673,
         str_id="material_m078",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Millerite": FF132ItemData(
-        code=677,
+        code=674,
         str_id="material_o000",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Rhodochrosite": FF132ItemData(
-        code=678,
+        code=675,
         str_id="material_o001",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Cobaltite": FF132ItemData(
-        code=679,
+        code=676,
         str_id="material_o002",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Perovskite": FF132ItemData(
-        code=680,
+        code=677,
         str_id="material_o003",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Uraninite": FF132ItemData(
-        code=681,
+        code=678,
         str_id="material_o004",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Mnar Stone": FF132ItemData(
-        code=682,
+        code=679,
         str_id="material_o005",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Scarletite": FF132ItemData(
-        code=683,
+        code=680,
         str_id="material_o006",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Adamantite": FF132ItemData(
-        code=684,
+        code=681,
         str_id="material_o007",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Dark Matter": FF132ItemData(
-        code=685,
+        code=682,
         str_id="material_o008",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Trapezohedron": FF132ItemData(
-        code=686,
+        code=683,
         str_id="material_o009",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gold Dust": FF132ItemData(
-        code=687,
+        code=684,
         str_id="material_o010",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Gold Nugget": FF132ItemData(
-        code=688,
+        code=685,
         str_id="material_o011",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Platinum Ingot": FF132ItemData(
-        code=689,
+        code=686,
         str_id="material_o012",
         classification=ItemClassification.filler,
         category="Material",
         weight=22400
     ),
     "Silver Lobo": FF132ItemData(
-        code=690,
+        code=687,
         str_id="mcr_k002",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gorgonopsid": FF132ItemData(
-        code=691,
+        code=688,
         str_id="mcr_k003",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Mánagarmr": FF132ItemData(
-        code=692,
+        code=689,
         str_id="mcr_k005",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Flanbanero": FF132ItemData(
-        code=693,
+        code=690,
         str_id="mcr_k008",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Flanborg": FF132ItemData(
-        code=694,
+        code=691,
         str_id="mcr_k010",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Dreadnought": FF132ItemData(
-        code=695,
+        code=692,
         str_id="mcr_k012",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Feral Behemoth": FF132ItemData(
-        code=696,
+        code=693,
         str_id="mcr_k015",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Orion": FF132ItemData(
-        code=697,
+        code=694,
         str_id="mcr_k018",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Yaksha": FF132ItemData(
-        code=698,
+        code=695,
         str_id="mcr_k036",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Triffid": FF132ItemData(
-        code=699,
+        code=696,
         str_id="mcr_k037",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Vespid": FF132ItemData(
-        code=700,
+        code=697,
         str_id="mcr_k038",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Barbed Specter": FF132ItemData(
-        code=701,
+        code=698,
         str_id="mcr_k039",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Vespid Soldier": FF132ItemData(
-        code=702,
+        code=699,
         str_id="mcr_k040",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gremlin": FF132ItemData(
-        code=703,
+        code=700,
         str_id="mcr_k041",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Imp": FF132ItemData(
-        code=704,
+        code=701,
         str_id="mcr_k042",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Zwerg Scandroid": FF132ItemData(
-        code=705,
+        code=702,
         str_id="mcr_k043",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Leyak": FF132ItemData(
-        code=706,
+        code=703,
         str_id="mcr_k045",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Garuda": FF132ItemData(
-        code=707,
+        code=704,
         str_id="mcr_k048",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Munchkin": FF132ItemData(
-        code=708,
+        code=705,
         str_id="mcr_k054",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Goblin Chieftain": FF132ItemData(
-        code=709,
+        code=706,
         str_id="mcr_k056",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Munchkin Maestro": FF132ItemData(
-        code=710,
+        code=707,
         str_id="mcr_k057",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pulsework Soldier": FF132ItemData(
-        code=711,
+        code=708,
         str_id="mcr_k063",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pulsework Knight": FF132ItemData(
-        code=712,
+        code=709,
         str_id="mcr_k064",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pulsework Gladiator": FF132ItemData(
-        code=713,
+        code=710,
         str_id="mcr_k065",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Bomb": FF132ItemData(
-        code=714,
+        code=711,
         str_id="mcr_k066",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Navidon": FF132ItemData(
-        code=715,
+        code=712,
         str_id="mcr_k069",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Lucidon": FF132ItemData(
-        code=716,
+        code=713,
         str_id="mcr_k071",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Thermadon": FF132ItemData(
-        code=717,
+        code=714,
         str_id="mcr_k072",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Greater Behemoth": FF132ItemData(
-        code=718,
+        code=715,
         str_id="mcr_k075",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Proto-behemoth": FF132ItemData(
-        code=719,
+        code=716,
         str_id="mcr_k077",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Flanitor": FF132ItemData(
-        code=720,
+        code=717,
         str_id="mcr_k079",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Goblin?": FF132ItemData(
-        code=721,
+        code=718,
         str_id="mcr_k094",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Crawler": FF132ItemData(
-        code=722,
+        code=719,
         str_id="mcr_k099",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Frag Leech": FF132ItemData(
-        code=723,
+        code=720,
         str_id="mcr_k102",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Bloodfang Bass": FF132ItemData(
-        code=724,
+        code=721,
         str_id="mcr_k123",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Breshan Bass": FF132ItemData(
-        code=725,
+        code=722,
         str_id="mcr_k124",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Hedge Frog": FF132ItemData(
-        code=726,
+        code=723,
         str_id="mcr_k125",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Mud Frog": FF132ItemData(
-        code=727,
+        code=724,
         str_id="mcr_k126",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Ceratosaur": FF132ItemData(
-        code=728,
+        code=725,
         str_id="mcr_k127",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Ceratoraptor": FF132ItemData(
-        code=729,
+        code=726,
         str_id="mcr_k128",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Thexteron": FF132ItemData(
-        code=730,
+        code=727,
         str_id="mcr_k150",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Viking": FF132ItemData(
-        code=731,
+        code=728,
         str_id="mcr_k152",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Phosphoric Ooze": FF132ItemData(
-        code=732,
+        code=729,
         str_id="mcr_k172",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Garchimacera": FF132ItemData(
-        code=733,
+        code=730,
         str_id="mcr_k173",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Rangda": FF132ItemData(
-        code=734,
+        code=731,
         str_id="mcr_k174",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Hoplite": FF132ItemData(
-        code=735,
+        code=732,
         str_id="mcr_k182",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Yakshini": FF132ItemData(
-        code=736,
+        code=733,
         str_id="mcr_k185",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Microchu": FF132ItemData(
-        code=737,
+        code=734,
         str_id="mcr_k190",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Ahriman": FF132ItemData(
-        code=738,
+        code=735,
         str_id="mcr_k206",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Zwerg Metrodroid": FF132ItemData(
-        code=739,
+        code=736,
         str_id="mcr_k211",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Svarog": FF132ItemData(
-        code=740,
+        code=737,
         str_id="mcr_k213",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Circuitron": FF132ItemData(
-        code=741,
+        code=738,
         str_id="mcr_k214",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cryohedron": FF132ItemData(
-        code=742,
+        code=739,
         str_id="mcr_k215",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cactuar": FF132ItemData(
-        code=743,
+        code=740,
         str_id="mcr_k253",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Tonberry": FF132ItemData(
-        code=744,
+        code=741,
         str_id="mcr_k254",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Metal Gigantuar": FF132ItemData(
-        code=745,
+        code=742,
         str_id="mcr_k255",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Flowering Cactuar": FF132ItemData(
-        code=746,
+        code=743,
         str_id="mcr_k256",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gigantuar": FF132ItemData(
-        code=747,
+        code=744,
         str_id="mcr_k257",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Nekton": FF132ItemData(
-        code=748,
+        code=745,
         str_id="mcr_k270",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Meonekton": FF132ItemData(
-        code=749,
+        code=746,
         str_id="mcr_k271",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cait Sith": FF132ItemData(
-        code=750,
+        code=747,
         str_id="mcr_k273",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Miniflan": FF132ItemData(
-        code=751,
+        code=748,
         str_id="mcr_k275",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Uridimmu": FF132ItemData(
-        code=752,
+        code=749,
         str_id="mcr_k400",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Nanochu": FF132ItemData(
-        code=753,
+        code=750,
         str_id="mcr_k423",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Luminous Puma": FF132ItemData(
-        code=754,
+        code=751,
         str_id="mcr_k430",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Seeping Brie": FF132ItemData(
-        code=755,
+        code=752,
         str_id="mcr_k432",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Albino Lobo": FF132ItemData(
-        code=756,
+        code=753,
         str_id="mcr_k433",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Flandit": FF132ItemData(
-        code=757,
+        code=754,
         str_id="mcr_k434",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Garganzola": FF132ItemData(
-        code=758,
+        code=755,
         str_id="mcr_k435",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Flangonzola": FF132ItemData(
-        code=759,
+        code=756,
         str_id="mcr_k436",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Fencer": FF132ItemData(
-        code=760,
+        code=757,
         str_id="mcr_k437",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Yeoman": FF132ItemData(
-        code=761,
+        code=758,
         str_id="mcr_k438",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gandayaks": FF132ItemData(
-        code=762,
+        code=759,
         str_id="mcr_k441",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gahongas": FF132ItemData(
-        code=763,
+        code=760,
         str_id="mcr_k442",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Clematis": FF132ItemData(
-        code=764,
+        code=761,
         str_id="mcr_k443",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Necrosis": FF132ItemData(
-        code=765,
+        code=762,
         str_id="mcr_k444",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Koboldroid Yin": FF132ItemData(
-        code=766,
+        code=763,
         str_id="mcr_k445",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Koboldroid Yang": FF132ItemData(
-        code=767,
+        code=764,
         str_id="mcr_k446",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Buccaboo": FF132ItemData(
-        code=768,
+        code=765,
         str_id="mcr_k447",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gancanagh": FF132ItemData(
-        code=769,
+        code=766,
         str_id="mcr_k448",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Buccaboo Ace": FF132ItemData(
-        code=770,
+        code=767,
         str_id="mcr_k449",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Gancanagh Ace": FF132ItemData(
-        code=771,
+        code=768,
         str_id="mcr_k450",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Sahagin Prince": FF132ItemData(
-        code=772,
+        code=769,
         str_id="mcr_k451",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cloudburst": FF132ItemData(
-        code=773,
+        code=770,
         str_id="mcr_k452",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Tempest": FF132ItemData(
-        code=774,
+        code=771,
         str_id="mcr_k453",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Debris": FF132ItemData(
-        code=775,
+        code=772,
         str_id="mcr_k454",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Reaver": FF132ItemData(
-        code=776,
+        code=773,
         str_id="mcr_k455",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Zaghnal": FF132ItemData(
-        code=777,
+        code=774,
         str_id="mcr_k456",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Narasimha": FF132ItemData(
-        code=778,
+        code=775,
         str_id="mcr_k457",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Vodianoi": FF132ItemData(
-        code=779,
+        code=776,
         str_id="mcr_k458",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Samovira": FF132ItemData(
-        code=780,
+        code=777,
         str_id="mcr_k459",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Shaguma": FF132ItemData(
-        code=781,
+        code=778,
         str_id="mcr_k460",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Haguma": FF132ItemData(
-        code=782,
+        code=779,
         str_id="mcr_k461",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Dendrobium": FF132ItemData(
-        code=783,
+        code=780,
         str_id="mcr_k462",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Mandrake": FF132ItemData(
-        code=784,
+        code=781,
         str_id="mcr_k463",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Mewmao": FF132ItemData(
-        code=785,
+        code=782,
         str_id="mcr_k490",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Schrodinger": FF132ItemData(
-        code=786,
+        code=783,
         str_id="mcr_k491",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Forked Cat": FF132ItemData(
-        code=787,
+        code=784,
         str_id="mcr_k492",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Clione": FF132ItemData(
-        code=788,
+        code=785,
         str_id="mcr_k493",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pleuston": FF132ItemData(
-        code=789,
+        code=786,
         str_id="mcr_k494",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Chelicerata": FF132ItemData(
-        code=790,
+        code=787,
         str_id="mcr_k495",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pantopoda": FF132ItemData(
-        code=791,
+        code=788,
         str_id="mcr_k496",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Bamapama": FF132ItemData(
-        code=792,
+        code=789,
         str_id="mcr_k640",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Mimi": FF132ItemData(
-        code=793,
+        code=790,
         str_id="mcr_k641",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Fachan": FF132ItemData(
-        code=794,
+        code=791,
         str_id="mcr_k642",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Unsaganashi": FF132ItemData(
-        code=795,
+        code=792,
         str_id="mcr_k643",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Amanojaku": FF132ItemData(
-        code=796,
+        code=793,
         str_id="mcr_k644",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Notsugo": FF132ItemData(
-        code=797,
+        code=794,
         str_id="mcr_k645",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Vouivre": FF132ItemData(
-        code=798,
+        code=795,
         str_id="mcr_k646",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Kanna Kamuy": FF132ItemData(
-        code=799,
+        code=796,
         str_id="mcr_k647",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Deathgaze": FF132ItemData(
-        code=800,
+        code=797,
         str_id="mcr_k649",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Moblin": FF132ItemData(
-        code=801,
+        code=798,
         str_id="mcr_k650",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Major Moblin": FF132ItemData(
-        code=802,
+        code=799,
         str_id="mcr_k651",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Swampmonk": FF132ItemData(
-        code=803,
+        code=800,
         str_id="mcr_k652",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Apkallu": FF132ItemData(
-        code=804,
+        code=801,
         str_id="mcr_k653",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Oannes": FF132ItemData(
-        code=805,
+        code=802,
         str_id="mcr_k654",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Glyptodon": FF132ItemData(
-        code=806,
+        code=803,
         str_id="mcr_k655",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Bunkerbeast": FF132ItemData(
-        code=807,
+        code=804,
         str_id="mcr_k656",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Calautidon": FF132ItemData(
-        code=808,
+        code=805,
         str_id="mcr_k657",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Sarracenia": FF132ItemData(
-        code=809,
+        code=806,
         str_id="mcr_k660",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Spiranthes": FF132ItemData(
-        code=810,
+        code=807,
         str_id="mcr_k661",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Caterchipillar": FF132ItemData(
-        code=811,
+        code=808,
         str_id="mcr_k662",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Exoray": FF132ItemData(
-        code=812,
+        code=809,
         str_id="mcr_k663",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Dragoon": FF132ItemData(
-        code=813,
+        code=810,
         str_id="mcr_k664",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Spiceacilian": FF132ItemData(
-        code=814,
+        code=811,
         str_id="mcr_k665",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Tabasco Toad": FF132ItemData(
-        code=815,
+        code=812,
         str_id="mcr_k666",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pitterpatter": FF132ItemData(
-        code=816,
+        code=813,
         str_id="mcr_k667",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Chunerpeton": FF132ItemData(
-        code=817,
+        code=814,
         str_id="mcr_k668",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Testudo": FF132ItemData(
-        code=818,
+        code=815,
         str_id="mcr_k672",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Scutari": FF132ItemData(
-        code=819,
+        code=816,
         str_id="mcr_k673",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Chichu": FF132ItemData(
-        code=820,
+        code=817,
         str_id="mcr_k677",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Xolotl": FF132ItemData(
-        code=821,
+        code=818,
         str_id="mcr_k678",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Miquiztli": FF132ItemData(
-        code=822,
+        code=819,
         str_id="mcr_k679",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Tezcatlipoca": FF132ItemData(
-        code=823,
+        code=820,
         str_id="mcr_k681",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Metallicactuar": FF132ItemData(
-        code=824,
+        code=821,
         str_id="mcr_k682",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cactuaroni": FF132ItemData(
-        code=825,
+        code=822,
         str_id="mcr_k683",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cactuarama": FF132ItemData(
-        code=826,
+        code=823,
         str_id="mcr_k684",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Cactuarina": FF132ItemData(
-        code=827,
+        code=824,
         str_id="mcr_k685",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Don Tonberry": FF132ItemData(
-        code=828,
+        code=825,
         str_id="mcr_k686",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Apotamkin": FF132ItemData(
-        code=829,
+        code=826,
         str_id="mcr_k851",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Illuyankas": FF132ItemData(
-        code=830,
+        code=827,
         str_id="mcr_k852",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Grenade": FF132ItemData(
-        code=831,
+        code=828,
         str_id="mcr_k853",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Lancer": FF132ItemData(
-        code=832,
+        code=829,
         str_id="mcr_k856",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Pink Lily": FF132ItemData(
-        code=833,
+        code=830,
         str_id="mcr_k861",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Golden Chocobo": FF132ItemData(
-        code=834,
+        code=831,
         str_id="mcr_k865",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Silver Chocobo": FF132ItemData(
-        code=835,
+        code=832,
         str_id="mcr_k866",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "White Chocobo": FF132ItemData(
-        code=836,
+        code=833,
         str_id="mcr_k867",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Black Chocobo": FF132ItemData(
-        code=837,
+        code=834,
         str_id="mcr_k868",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Blue Chocobo": FF132ItemData(
-        code=838,
+        code=835,
         str_id="mcr_k869",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Red Chocobo": FF132ItemData(
-        code=839,
+        code=836,
         str_id="mcr_k870",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Green Chocobo": FF132ItemData(
-        code=840,
+        code=837,
         str_id="mcr_k871",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Purple Chocobo": FF132ItemData(
-        code=841,
+        code=838,
         str_id="mcr_k872",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Chocobo": FF132ItemData(
-        code=842,
+        code=839,
         str_id="mcr_k882",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Twilight Odin": FF132ItemData(
-        code=843,
+        code=840,
         str_id="mcr_k895",
         classification=ItemClassification.useful,
         category="Monster Crystal"
     ),
     "Typhon": FF132ItemData(
-        code=844,
+        code=841,
         str_id="mcr_k950",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Ultros": FF132ItemData(
-        code=845,
+        code=842,
         str_id="mcr_k951",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Omega": FF132ItemData(
-        code=846,
+        code=843,
         str_id="mcr_k952",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Gilgamesh": FF132ItemData(
-        code=847,
+        code=844,
         str_id="mcr_k953",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "PuPu": FF132ItemData(
-        code=848,
+        code=845,
         str_id="mcr_k954",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Valfodr": FF132ItemData(
-        code=849,
+        code=846,
         str_id="mcr_k959",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Nabaat": FF132ItemData(
-        code=850,
+        code=847,
         str_id="mcr_k961",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Lieutenant Amodar": FF132ItemData(
-        code=851,
+        code=848,
         str_id="mcr_k962",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Lightning A": FF132ItemData(
-        code=852,
+        code=849,
         str_id="mcr_k969",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Lightning B": FF132ItemData(
-        code=853,
+        code=850,
         str_id="mcr_k971",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Snow": FF132ItemData(
-        code=854,
+        code=851,
         str_id="mcr_k973",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Sazh": FF132ItemData(
-        code=855,
+        code=852,
         str_id="mcr_k974",
         classification=ItemClassification.useful,
         category="Monster Crystal",
         traits=["DLC"]
     ),
     "Vagabond Artefact": FF132ItemData(
-        code=856,
+        code=853,
         str_id="opt_aaea02_sp",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Tower Artefact": FF132ItemData(
-        code=857,
+        code=854,
         str_id="opt_acea01_gt",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Eclipse Artefact": FF132ItemData(
-        code=858,
+        code=855,
         str_id="opt_bjaa01_gy",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Reunion Artefact": FF132ItemData(
-        code=859,
+        code=856,
         str_id="opt_bjaa02_sn",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
-    "Illusionary Artefact": FF132ItemData(
-        code=860,
-        str_id="opt_ghsn01_cs",
-        classification=ItemClassification.progression,
-        category="Artefact",
-        traits=["Artefact"]
-    ),
-    "Restoration Artefact": FF132ItemData(
-        code=861,
-        str_id="opt_ghsn02_ac",
-        classification=ItemClassification.progression,
-        category="Artefact",
-        traits=["Artefact"]
-    ),
     "Artefact of Rebirth": FF132ItemData(
-        code=862,
+        code=857,
         str_id="opt_gtca01_aa",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Artefact of Origins": FF132ItemData(
-        code=863,
+        code=858,
         str_id="opt_gwca01_gh",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Hollow Artefact": FF132ItemData(
-        code=864,
+        code=859,
         str_id="opt_gyaa01_gw",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Giant's Artefact": FF132ItemData(
-        code=865,
+        code=860,
         str_id="opt_hmaa01_bj",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Artefact of the Ark": FF132ItemData(
-        code=866,
+        code=861,
         str_id="opt_hmha01_ac",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Wild Artefact": FF132ItemData(
-        code=867,
+        code=862,
         str_id="opt_silver",
         classification=ItemClassification.filler,
         category="Artefact",
@@ -5956,539 +5921,539 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["Wild"]
     ),
     "Combat Artefact": FF132ItemData(
-        code=868,
+        code=863,
         str_id="opt_snda01_cl",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Thundering Artefact": FF132ItemData(
-        code=869,
+        code=864,
         str_id="opt_snda02_gd",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Frozen Artefact": FF132ItemData(
-        code=870,
+        code=865,
         str_id="opt_bjaa03_bj",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Overgrown Artefact": FF132ItemData(
-        code=871,
+        code=866,
         str_id="opt_ddha01_bj",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Artefact of Penumbra": FF132ItemData(
-        code=872,
+        code=867,
         str_id="opt_bjba01_gy",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Spire Artefact": FF132ItemData(
-        code=873,
+        code=868,
         str_id="opt_ghaa01_gt",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Blitz Artefact": FF132ItemData(
-        code=874,
+        code=869,
         str_id="opt_gdaa01_vp",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Artefact of Umbra": FF132ItemData(
-        code=875,
+        code=870,
         str_id="opt_acea02_gy",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Rainbow Artefact": FF132ItemData(
-        code=876,
+        code=871,
         str_id="opt_gyba01_sn",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Sandstorm Artefact": FF132ItemData(
-        code=877,
+        code=872,
         str_id="opt_gtca02_gw",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Arenaceous Artefact": FF132ItemData(
-        code=878,
+        code=873,
         str_id="opt_gwda01_gw",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "Artefact of Wrack and Ruin": FF132ItemData(
-        code=879,
+        code=874,
         str_id="opt_aaea03_vp",
         classification=ItemClassification.progression,
         category="Artefact",
         traits=["Artefact"]
     ),
     "'Promises' Gate Seal": FF132ItemData(
-        code=880,
+        code=875,
         str_id="opt_aaea_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Flight' Gate Seal": FF132ItemData(
-        code=881,
+        code=876,
         str_id="opt_acea_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Final Battle' Gate Seal": FF132ItemData(
-        code=882,
+        code=877,
         str_id="opt_acfa_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Scars' Gate Seal": FF132ItemData(
-        code=883,
+        code=878,
         str_id="opt_bjaa_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Disaster' Gate Seal": FF132ItemData(
-        code=884,
+        code=879,
         str_id="opt_bjba_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Labyrinth' Gate Seal": FF132ItemData(
-        code=885,
+        code=880,
         str_id="opt_bjda_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Prediction' Gate Seal": FF132ItemData(
-        code=886,
+        code=881,
         str_id="opt_clza_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Eternity' Gate Seal": FF132ItemData(
-        code=887,
+        code=882,
         str_id="opt_csza_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Determination' Gate Seal": FF132ItemData(
-        code=888,
+        code=883,
         str_id="opt_ddha_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'The Calm' Gate Seal": FF132ItemData(
-        code=889,
+        code=884,
         str_id="opt_gdza_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'The Fall' Gate Seal": FF132ItemData(
-        code=890,
+        code=885,
         str_id="opt_ghaa_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Facts' Gate Seal": FF132ItemData(
-        code=891,
+        code=886,
         str_id="opt_gtca_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Silence' Gate Seal": FF132ItemData(
-        code=892,
+        code=887,
         str_id="opt_gtda_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Encounters' Gate Seal": FF132ItemData(
-        code=893,
+        code=888,
         str_id="opt_gwca_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'How Things Were' Gate Seal": FF132ItemData(
-        code=894,
+        code=889,
         str_id="opt_gwda_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Hometown' Gate Seal": FF132ItemData(
-        code=895,
+        code=890,
         str_id="opt_gwea_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Visions' Gate Seal": FF132ItemData(
-        code=896,
+        code=891,
         str_id="opt_gyaa_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Reminiscence' Gate Seal": FF132ItemData(
-        code=897,
+        code=892,
         str_id="opt_gyba_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Maleficence' Gate Seal": FF132ItemData(
-        code=898,
+        code=893,
         str_id="opt_gyca_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Leaving' Gate Seal": FF132ItemData(
-        code=899,
+        code=894,
         str_id="opt_hmaa_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Farewells' Gate Seal": FF132ItemData(
-        code=900,
+        code=895,
         str_id="opt_snda_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Thunderstruck' Gate Seal": FF132ItemData(
-        code=901,
+        code=896,
         str_id="opt_snea_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Sisters' Gate Seal": FF132ItemData(
-        code=902,
+        code=897,
         str_id="opt_spza_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Hope' Gate Seal": FF132ItemData(
-        code=903,
+        code=898,
         str_id="opt_vaza_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Afterimage' Gate Seal": FF132ItemData(
-        code=904,
+        code=899,
         str_id="opt_vpba_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "'Return' Gate Seal": FF132ItemData(
-        code=905,
+        code=900,
         str_id="opt_vpca_re",
         classification=ItemClassification.useful,
         category="Gate Seal",
         traits=["GateSeal"]
     ),
     "Map of Academia": FF132ItemData(
-        code=906,
+        code=901,
         str_id="tmap_ac",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of Academia 500 AF": FF132ItemData(
-        code=907,
+        code=902,
         str_id="tmap_af",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Bresha Ruins": FF132ItemData(
-        code=908,
+        code=903,
         str_id="tmap_bj",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Coliseum": FF132ItemData(
-        code=909,
+        code=904,
         str_id="tmap_cl",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of Serendipity": FF132ItemData(
-        code=910,
+        code=905,
         str_id="tmap_cs",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of a Dying World": FF132ItemData(
-        code=911,
+        code=906,
         str_id="tmap_dd",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Steppe": FF132ItemData(
-        code=912,
+        code=907,
         str_id="tmap_gd",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of Augusta Tower": FF132ItemData(
-        code=913,
+        code=908,
         str_id="tmap_gt",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of Oerba": FF132ItemData(
-        code=914,
+        code=909,
         str_id="tmap_gw",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Yaschas Massif": FF132ItemData(
-        code=915,
+        code=910,
         str_id="tmap_gy",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of New Bodhum 700 AF": FF132ItemData(
-        code=916,
+        code=911,
         str_id="tmap_hh",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of New Bodhum": FF132ItemData(
-        code=917,
+        code=912,
         str_id="tmap_hm",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Sunleth Waterscape": FF132ItemData(
-        code=918,
+        code=913,
         str_id="tmap_sn",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Void Beyond": FF132ItemData(
-        code=919,
+        code=914,
         str_id="tmap_sp",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Map of the Vile Peaks": FF132ItemData(
-        code=920,
+        code=915,
         str_id="tmap_vp",
         classification=ItemClassification.filler,
         category="Map",
         weight=50
     ),
     "Flame Fossil": FF132ItemData(
-        code=921,
+        code=916,
         str_id="wea_noe_001",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Howling Soul": FF132ItemData(
-        code=922,
+        code=917,
         str_id="wea_noe_002",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Volatile Spark": FF132ItemData(
-        code=923,
+        code=918,
         str_id="wea_noe_003",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Blazing Spirit": FF132ItemData(
-        code=924,
+        code=919,
         str_id="wea_noe_004",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Vajradanda": FF132ItemData(
-        code=925,
+        code=920,
         str_id="wea_noe_005",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Survivor's Edge": FF132ItemData(
-        code=926,
+        code=921,
         str_id="wea_noe_006",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Avenger's Edge": FF132ItemData(
-        code=927,
+        code=922,
         str_id="wea_noe_007",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Shellbreaker": FF132ItemData(
-        code=928,
+        code=923,
         str_id="wea_noe_008",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Fragarach": FF132ItemData(
-        code=929,
+        code=924,
         str_id="wea_noe_009",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Grasitha": FF132ItemData(
-        code=930,
+        code=925,
         str_id="wea_noe_010",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Rune Tooth": FF132ItemData(
-        code=931,
+        code=926,
         str_id="wea_noe_011",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Sargatanas": FF132ItemData(
-        code=932,
+        code=927,
         str_id="wea_noe_012",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Nomad's Machete": FF132ItemData(
-        code=933,
+        code=928,
         str_id="wea_noe_013",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Orochi": FF132ItemData(
-        code=934,
+        code=929,
         str_id="wea_noe_014",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Romulus & Remus": FF132ItemData(
-        code=935,
+        code=930,
         str_id="wea_noe_015",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Guardian's Edge": FF132ItemData(
-        code=936,
+        code=931,
         str_id="wea_noe_016",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Blessed Blade": FF132ItemData(
-        code=937,
+        code=932,
         str_id="wea_noe_017",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Sacred Cross": FF132ItemData(
-        code=938,
+        code=933,
         str_id="wea_noe_018",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "The Tower": FF132ItemData(
-        code=939,
+        code=934,
         str_id="wea_noe_019",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Mac an Luin": FF132ItemData(
-        code=940,
+        code=935,
         str_id="wea_noe_020",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "In Paradisum": FF132ItemData(
-        code=941,
+        code=936,
         str_id="wea_noe_021",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Odinblade": FF132ItemData(
-        code=942,
+        code=937,
         str_id="wea_noe_022",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Catastrophe Blade": FF132ItemData(
-        code=943,
+        code=938,
         str_id="wea_noe_023",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Muramasa": FF132ItemData(
-        code=944,
+        code=939,
         str_id="wea_noe_024",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6496,7 +6461,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Catastrophe Blade: ∑": FF132ItemData(
-        code=945,
+        code=940,
         str_id="wea_noe_025",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6504,7 +6469,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Catastrophe Blade: Ω": FF132ItemData(
-        code=946,
+        code=941,
         str_id="wea_noe_026",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6512,7 +6477,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Catastrophe Blade: ∞": FF132ItemData(
-        code=947,
+        code=942,
         str_id="wea_noe_027",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6520,7 +6485,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Muramasa: Kiku": FF132ItemData(
-        code=948,
+        code=943,
         str_id="wea_noe_028",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6528,7 +6493,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Muramasa: Sakura": FF132ItemData(
-        code=949,
+        code=944,
         str_id="wea_noe_029",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6536,7 +6501,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "True Muramasa": FF132ItemData(
-        code=950,
+        code=945,
         str_id="wea_noe_030",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6544,161 +6509,161 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Starseeker": FF132ItemData(
-        code=951,
+        code=946,
         str_id="wea_ser_001",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Meteorblaze": FF132ItemData(
-        code=952,
+        code=947,
         str_id="wea_ser_002",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Lunar Stinger": FF132ItemData(
-        code=953,
+        code=948,
         str_id="wea_ser_003",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Raging Arc": FF132ItemData(
-        code=954,
+        code=949,
         str_id="wea_ser_004",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Izanami": FF132ItemData(
-        code=955,
+        code=950,
         str_id="wea_ser_005",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Amazon Bow": FF132ItemData(
-        code=956,
+        code=951,
         str_id="wea_ser_006",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Fellowship Arc": FF132ItemData(
-        code=957,
+        code=952,
         str_id="wea_ser_007",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Trollspike": FF132ItemData(
-        code=958,
+        code=953,
         str_id="wea_ser_008",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Fatal Barb": FF132ItemData(
-        code=959,
+        code=954,
         str_id="wea_ser_009",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Gandiva": FF132ItemData(
-        code=960,
+        code=955,
         str_id="wea_ser_010",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Faerie's Bow": FF132ItemData(
-        code=961,
+        code=956,
         str_id="wea_ser_011",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Rune Feather": FF132ItemData(
-        code=962,
+        code=957,
         str_id="wea_ser_012",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Angel's Bow": FF132ItemData(
-        code=963,
+        code=958,
         str_id="wea_ser_013",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Eurytos's Bow": FF132ItemData(
-        code=964,
+        code=959,
         str_id="wea_ser_014",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Indrajit": FF132ItemData(
-        code=965,
+        code=960,
         str_id="wea_ser_015",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Butterfly Bow": FF132ItemData(
-        code=966,
+        code=961,
         str_id="wea_ser_016",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Wild Chorus": FF132ItemData(
-        code=967,
+        code=962,
         str_id="wea_ser_017",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Chrysalis Arc": FF132ItemData(
-        code=968,
+        code=963,
         str_id="wea_ser_018",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Nagaraja": FF132ItemData(
-        code=969,
+        code=964,
         str_id="wea_ser_019",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Sagittarius": FF132ItemData(
-        code=970,
+        code=965,
         str_id="wea_ser_020",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Arcus Chronica": FF132ItemData(
-        code=971,
+        code=966,
         str_id="wea_ser_021",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Odinbolt": FF132ItemData(
-        code=972,
+        code=967,
         str_id="wea_ser_022",
         classification=ItemClassification.filler,
         category="Weapon",
         weight=50
     ),
     "Seraphic Wing": FF132ItemData(
-        code=973,
+        code=968,
         str_id="wea_ser_023",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6706,7 +6671,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Azrael": FF132ItemData(
-        code=974,
+        code=969,
         str_id="wea_ser_024",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6714,7 +6679,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Genji Bow": FF132ItemData(
-        code=975,
+        code=970,
         str_id="wea_ser_025",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6722,7 +6687,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Seraphic Wing: ∑": FF132ItemData(
-        code=976,
+        code=971,
         str_id="wea_ser_026",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6730,7 +6695,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Seraphic Wing: Ω": FF132ItemData(
-        code=977,
+        code=972,
         str_id="wea_ser_027",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6738,7 +6703,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Seraphic Wing: ∞": FF132ItemData(
-        code=978,
+        code=973,
         str_id="wea_ser_028",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6746,7 +6711,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Azrael: ∑": FF132ItemData(
-        code=979,
+        code=974,
         str_id="wea_ser_029",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6754,7 +6719,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Azrael: Ω": FF132ItemData(
-        code=980,
+        code=975,
         str_id="wea_ser_030",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6762,7 +6727,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Azrael: ∞": FF132ItemData(
-        code=981,
+        code=976,
         str_id="wea_ser_031",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6770,7 +6735,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Genji Bow: Kiku": FF132ItemData(
-        code=982,
+        code=977,
         str_id="wea_ser_032",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6778,7 +6743,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Genji Bow: Sakura": FF132ItemData(
-        code=983,
+        code=978,
         str_id="wea_ser_033",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6786,7 +6751,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "True Genji Bow": FF132ItemData(
-        code=984,
+        code=979,
         str_id="wea_ser_034",
         classification=ItemClassification.filler,
         category="Weapon",
@@ -6794,98 +6759,98 @@ item_data_table: Dict[str, FF132ItemData] = {
         traits=["DLC"]
     ),
     "Mog's Manifestation": FF132ItemData(
-        code=985,
+        code=980,
         str_id="privilege01",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Bargain Hunter": FF132ItemData(
-        code=986,
+        code=981,
         str_id="privilege02",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Haggler": FF132ItemData(
-        code=987,
+        code=982,
         str_id="privilege03",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Chocobo Music": FF132ItemData(
-        code=988,
+        code=983,
         str_id="privilege04",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Anti-grav Jump": FF132ItemData(
-        code=989,
+        code=984,
         str_id="privilege05",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Paradox Scope (Skill)": FF132ItemData(
-        code=990,
+        code=985,
         str_id="privilege06",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Rolling in CP": FF132ItemData(
-        code=991,
+        code=986,
         str_id="privilege08",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Mobile Mog": FF132ItemData(
-        code=992,
+        code=987,
         str_id="privilege10",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Monster Collector": FF132ItemData(
-        code=993,
+        code=988,
         str_id="privilege11",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Encounter Master": FF132ItemData(
-        code=994,
+        code=989,
         str_id="privilege12",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Battlemania": FF132ItemData(
-        code=995,
+        code=990,
         str_id="privilege14",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Field Killer": FF132ItemData(
-        code=996,
+        code=991,
         str_id="privilege15",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "Eyes of the Goddess": FF132ItemData(
-        code=997,
+        code=992,
         str_id="privilege18",
         classification=ItemClassification.progression,
         category="FragmentSkill",
         traits=["FragmentSkill"]
     ),
     "10 Gil": FF132ItemData(
-        code=998,
+        code=993,
         str_id="",
         classification=ItemClassification.filler,
         category="Gil",
@@ -6894,7 +6859,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         duplicate_amount=0
     ),
     "500 Gil": FF132ItemData(
-        code=999,
+        code=994,
         str_id="",
         classification=ItemClassification.filler,
         category="Gil",
@@ -6903,7 +6868,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         duplicate_amount=0
     ),
     "1000 Gil": FF132ItemData(
-        code=1000,
+        code=995,
         str_id="",
         classification=ItemClassification.filler,
         category="Gil",
@@ -6912,7 +6877,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         duplicate_amount=0
     ),
     "2500 Gil": FF132ItemData(
-        code=1001,
+        code=996,
         str_id="",
         classification=ItemClassification.filler,
         category="Gil",
@@ -6921,7 +6886,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         duplicate_amount=0
     ),
     "7500 Gil": FF132ItemData(
-        code=1002,
+        code=997,
         str_id="",
         classification=ItemClassification.filler,
         category="Gil",
@@ -6930,7 +6895,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         duplicate_amount=0
     ),
     "20000 Gil": FF132ItemData(
-        code=1003,
+        code=998,
         str_id="",
         classification=ItemClassification.filler,
         category="Gil",
