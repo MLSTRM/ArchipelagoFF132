@@ -1,11 +1,51 @@
 from __future__ import annotations
 
-from worlds.ff132.MetaRules import HasTraitIncludingFixedRule
 from .Items import item_data_table
 import dataclasses
 from typing import Any, Dict, Tuple
 from BaseClasses import CollectionState
 from rule_builder.rules import CanReachRegion, Has, Rule, True_
+
+# This needs to be manually reinstated every time for now until the logic is moved up
+# Into the autodata generator so it doesn't get nuked on regeneration
+# Or just split out rule classes entirely...
+@dataclasses.dataclass()
+class HasTraitIncludingFixedRule(Rule[Any], game="Final Fantasy XIII-2"):
+    trait: str
+    count: int = 1
+
+    def _instantiate(self, world):
+        item_names = tuple(sorted(name for name, data in item_data_table.items() if self.trait in data.traits))
+        location_names = tuple(sorted(name for name, traits in location_trait_data_table.items() if self.trait in traits))
+        return self.Resolved(
+            self.trait,
+            item_names,
+            location_names,
+            count=self.count,
+            player=world.player,
+            caching_enabled=getattr(world, "rule_caching_enabled", False),
+        )
+    
+    class Resolved(Rule.Resolved):
+        trait: str
+        item_names: tuple[str, ...]
+        location_names: tuple[str, ...]
+        count: int = 1
+
+        def _evaluate(self, state: CollectionState) -> bool:
+            found = state.count_from_list(self.item_names, self.player)
+            for location in state.locations_checked:
+                if location.player == self.player and location.name in self.location_names:
+                    found += 1
+                    if found >= self.count:
+                        return True
+            return False
+        
+        def item_dependencies(self) -> dict[str, set[int]]:
+            return {item_name: {id(self)} for item_name in self.item_names}
+        
+        def location_dependencies(self) -> dict[str, set[int]]:
+            return {location_name: {id(self)} for location_name in self.location_names}
 
 @dataclasses.dataclass()
 class HasCategoryRule(Rule[Any], game="Final Fantasy XIII-2"):
