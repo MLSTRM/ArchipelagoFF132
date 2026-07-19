@@ -257,13 +257,14 @@ class FF132World(World):
         cur_sphere = 0
         for locations in self.multiworld.get_spheres():
             for loc in locations:
-                if loc.name in location_data_table.keys():
-                    spheres.append({"id": location_data_table[loc.name].str_id,
-                                    "sphere": cur_sphere})
-                elif loc.name in event_data_table.keys():
-                    spheres.append({"id": loc.name[:loc.name.index(" Event ")],
-                                    "item": event_data_table[loc.name].item,
-                                    "sphere": cur_sphere})
+                if loc.player == self.player:
+                    if loc.name in location_data_table.keys():
+                        spheres.append({"id": location_data_table[loc.name].str_id,
+                                        "sphere": cur_sphere})
+                    elif loc.name in event_data_table.keys():
+                        spheres.append({"id": loc.name[:loc.name.index(" Event ")],
+                                        "item": event_data_table[loc.name].item,
+                                        "sphere": cur_sphere})
             cur_sphere += 1
 
         # Build item placements for FF13-2 mod tool
@@ -305,7 +306,9 @@ class FF132World(World):
             "type": "archipelago",  # to identify the seed type
             # Retain archipelago details for debugging/auxiliary tools
             "archipelago": {
-                "version": self.world_version.as_simple_string(),
+                "world_version": self.world_version.as_simple_string(),
+                # This is the "API" version not the world version - world specific bugs can be fixed/incremented safely without requiring a standalone patch
+                "version": '0.1.0',
                 "used_items": list(self.used_items),
                 "spheres": spheres,
                 "item_placements": item_placements,
