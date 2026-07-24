@@ -1,7 +1,6 @@
-import os
 import asyncio
 import time
-from typing import List
+from typing import List, Dict
 
 import pymem
 
@@ -10,11 +9,9 @@ from Utils import async_start
 
 from NetUtils import ClientStatus, NetworkItem
 from CommonClient import gui_enabled, logger, get_base_parser, CommonContext, server_loop, ClientCommandProcessor, handle_url_arg
-from typing import Dict
 
 # TODO: relative imports - will need to ensure correct data
 from .Items import item_data_table, inv_item_table
-from.Locations import location_data_table
 
 tracker_loaded = False
 MEMORY_START_DELAY = 2.0
@@ -43,7 +40,13 @@ class FF132StateCache:
 
 
 class FF132CommandProcessor(ClientCommandProcessor):
-    def __init__(self, ctx: CommonContext):
+    def _cmd_debug(self):
+        """Enables client debug logging for item granting to help diagnose problems - likely very spammy"""
+        logger.info("Debug logging enabled")
+        self.ctx.log_debug = True
+
+
+    def __init__(self, ctx):
         super().__init__(ctx)
 
 
@@ -53,6 +56,8 @@ class FF132Context(CommonContext):
     # Indicates you get items sent from other worlds.
     items_handling = 0b111
     tags = {"AP"}
+    log_debug = False
+
 
     def __init__(self, server_address, password):
         super().__init__(server_address, password)
@@ -221,27 +226,35 @@ class FF132Context(CommonContext):
 
     async def give_items(self):
         if not self.ff132_connected:
+            if self.log_debug:
+                logger.info("Cannot grant items - not connected to game")
             return
 
         if self.game_state_cache.in_main_menu or not self.is_ap_save_loaded():
+            if self.log_debug:
+                logger.info("Cannot grant items - in main menu or save not loaded")
             return
         
         if not self.game_state_cache.rando_multi_item_address or not self.game_state_cache.rando_multi_count_address:
+            if self.log_debug:
+                logger.info("Cannot grant items - game state does not contain valid addresses")
             return
         
         try:
             if not self.game_state_cache.in_main_menu and not self.game_state_cache.in_normal_menu:
+                if self.log_debug:
+                    logger.info("Attempting item grant")
                 #logger.info("Not in menu")
                 # Send the next item in items_received using the index from get_ap_num_collected
                 ap_num_collected = self.get_ap_num_collected()
                 received : List[NetworkItem] = self.items_received
-                #logger.info(f" num collected {ap_num_collected}, received {len(received)}")
                 added_count = self.game_state_cache.key_items.get("key_r_added", 0)
                 multi_0 = self.game_state_cache.key_items.get("key_r_multi_0", 0)
                 multi_1 = self.game_state_cache.key_items.get("key_r_multi_1", 0)
                 multi_2 = self.game_state_cache.key_items.get("key_r_multi_2", 0)
-                #logger.info(f"added_count {added_count}, multi0 {multi_0} muli1 {multi_1} multi2 {multi_2}")
-                #logger.info(f"key items: {len(self.game_state_cache.key_items)}, {self.game_state_cache.key_items.keys()}")
+                if self.log_debug:
+                    logger.info(f"num collected {ap_num_collected}, received {len(received)}")
+                    logger.info(f"added_count {added_count}, multi0 {multi_0} muli1 {multi_1} multi2 {multi_2}")
                 if ap_num_collected < len(received) and (added_count > 0) and multi_0 > 0 and multi_1 > 0 and multi_2 > 0:
                     #logger.info("Checking received item")
                     item = received[ap_num_collected]
@@ -249,23 +262,35 @@ class FF132Context(CommonContext):
                         item_name = inv_item_table[item.item]
                         item_info = item_data_table[item_name]
 
-                        #logger.info(f"writing item name {item_info.str_id} amount {item_info.amount}")
+                        if self.log_debug:
+                            logger.info(f"writing item name {item_info.str_id} amount {item_info.amount}")
 
                         amount = item_info.amount if not ("Fragment" in item_info.traits or "Graviton" in item_info.traits) else 0
 
                         # Only write the item if it is not an initial garb item
                         if item_name not in self.slot_data.get("initial_equipment", []):
+                            if self.log_debug:
+                                logger.info(f"Adding item {item_name} to receive")
                             # Write the item name and set count to the item amount
                             self.write_string(self.game_state_cache.rando_multi_item_address, item_info.str_id, False, 15)
                             self.write_u32(self.game_state_cache.rando_multi_count_address, amount, False)
+                            if self.log_debug:
+                                returned_id = self.read_string(self.game_state_cache.rando_multi_item_address, 15, False)
+                                sanity_amount = self.read_u32(self.game_state_cache.rando_multi_count_address, False)
+                                logger.info(f"Grant sanity check: {returned_id} amount {sanity_amount}")
 
                             # Set the key_r_added to 0 to indicate the game can add the item now
                             self.game_state_cache.key_items["key_r_added"] = 0
                             if "key_r_added" in self.game_state_cache.key_items_addresses:
                                 self.write_byte(self.game_state_cache.key_items_addresses["key_r_added"] + 16, 0, False)
+                            else:
+                                if self.log_debug:
+                                    logger.info("Unable to resolve key_r_added address, game will not consume the item")
                         else:
                             # Skip this item and mark it as collected
                             self.set_ap_num_collected(ap_num_collected + 1)
+                            if self.log_debug:
+                                logger.info("Item was skipped due to being marked as initial")
                             
 
                         # logger.debug(f"Received {item_name}.")

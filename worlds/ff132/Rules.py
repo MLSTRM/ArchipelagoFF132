@@ -1640,6 +1640,7 @@ entrance_rule_data_table: Dict[Tuple[str, str], Rule[Any]] = {
     ("h_gy_AD0200", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0200", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gh_AD0010", "hs_ghaa02_gt"): rule_data_list[142],
+    # This should be h_gh_AD0010
     ("h_sn_AD0300", "hs_ghaa01_cs"): rule_data_list[143],
     ("h_gh_AD0010", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gh_AD0010", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],

@@ -10,12 +10,12 @@ class ShuffleHistoriaCrux(Toggle):
 class AllowDLCLocations(Toggle):
     """Allow DLC locations to be in scope for Crux randomisation"""
     display_name = "Allow DLC Locations"
-    default = True
+    default = False
 
 class AllowDLCItems(Toggle):
     """Allow DLC items in the pool (requires additional DLC Restoration mod)"""
     display_name = "Allow DLC Items"
-    default = True
+    default = False
 
 class FullyRemoteItems(Toggle):
     """
