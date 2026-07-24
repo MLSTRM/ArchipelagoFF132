@@ -408,18 +408,24 @@ class FF132Context(CommonContext):
 
                 name_addr = self.game_state_cache.rando_multi_name_address or 0
                 item_addr = self.game_state_cache.rando_multi_item_address or 0
+                first_str = ""
                 if treasures_start_ptr and (not name_addr or not item_addr):
                     for i in range(50000):
                         try:
                             addr = treasures_start_ptr + i
-                            byteTest = self.read_byte(addr, False)
                             first_char = self.read_string(addr, 1, False)
                             if first_char != "r":
                                 continue
                             s = self.read_string(addr, 16, False)
+                            if len(first_str) == 0 and len(s) > 0:
+                                first_str = s
                             if s == "ran_multi":
+                                if self.log_debug:
+                                    logger.info("found name addr")
                                 name_addr = addr
                             elif s == "rando_findstrin":
+                                if self.log_debug:
+                                    logger.info("found findstr addr")
                                 item_addr = addr
                             if name_addr and item_addr:
                                 break
@@ -440,6 +446,8 @@ class FF132Context(CommonContext):
                         new_cache.rando_multi_count_address = count_addr
                     except Exception:
                         new_cache.rando_multi_count_address = 0
+                elif self.log_debug:
+                    logger.info(f"Unable to resolve name addr - first item name resolved to {first_str}")
                 
                 #logger.info(f"ptrs, name {hex(name_addr)}, item {hex(item_addr + 16 + 1)}, count {hex(count_addr)}")
             else:
@@ -454,8 +462,9 @@ class FF132Context(CommonContext):
             #logger.info(f"FF132: Key Items: {new_cache.key_items}")
             ## logger.info(f"LRFF13: Max EP: {new_cache.max_ep}")
             ## # Log the rando_multi item current value and the count
-            #logger.info(f"LRFF13: Rando Multi Item: {new_cache.rando_multi_item}")
-            #logger.info(f"LRFF13: Rando Multi Count: {new_cache.rando_multi_count}")
+            if self.log_debug:
+                logger.info(f"LRFF13: Rando Multi Item: {new_cache.rando_multi_item}")
+                logger.info(f"LRFF13: Rando Multi Count: {new_cache.rando_multi_count}")
 
             self.game_state_cache = new_cache
         except Exception as e:

@@ -182,6 +182,10 @@ class FF132World(World):
             if self.excluded_locations.get(location_name) is not None: #  and not self.options.fully_remote_items
                 continue
 
+            traits = location_trait_data_table[location_name]
+            if not self.options.allow_dlc_locations.value and "DLC" in traits:
+                continue
+
             region = self.multiworld.get_region(loc_data.region, self.player)
             region.add_locations({location_name: loc_data.address}, FF132Location)
             self.multiworld.get_location(location_name, self.player).progress_type = (
@@ -189,6 +193,9 @@ class FF132World(World):
 
         # Add events in their respective regions
         for event_name, e_data in event_data_table.items():
+            traits = location_trait_data_table[event_name]
+            if  "DLC" in traits and not self.options.allow_dlc_locations.value:
+                continue
             region = self.multiworld.get_region(e_data.region, self.player)
             region.locations.append(FF132Location(self.player, event_name, None, region))
         
@@ -219,6 +226,9 @@ class FF132World(World):
 
         # Set event locked items
         for event_name, e_data in event_data_table.items():
+            traits = location_trait_data_table[event_name]
+            if  "DLC" in traits and not self.options.allow_dlc_locations.value:
+                continue
             location = self.multiworld.get_location(event_name, self.player)
             location.place_locked_item(self.create_event(e_data.item))
 
@@ -241,9 +251,13 @@ class FF132World(World):
         excluded_str_ids = set()
         # TODO: exclusions
 
+        allowDLC = self.options.allow_dlc_locations
+
         # Add all excluded locations to the dictionary with an empty item
         for loc_name, loc_data in location_data_table.items():
             if loc_data.classification == LocationProgressType.EXCLUDED:
+                excluded_str_ids.add(loc_data.str_id)
+            if not allowDLC and "DLC" in location_trait_data_table[loc_name]:
                 excluded_str_ids.add(loc_data.str_id)
 
         self.excluded_locations = {name: ("", 0) for str_id in excluded_str_ids

@@ -332,11 +332,12 @@ def generate_crux_graph(world: World):
     startingCoords = (2,6)
     attempts = 0
     finalPlacement: dict[tuple[int,int],str] = {}
+    allowDLC = world.options.allow_dlc_locations.value
     while True:
         unplaced = list(unplacedStarter)
         expectedCount = len(nodes)
         expectedCount -= 1 # To account for dlc node
-        if not world.options.allow_dlc_locations.value:
+        if not allowDLC:
             expectedCount -= 3
 
         if world.options.fixed_crux_start.value > 0:
@@ -364,7 +365,7 @@ def generate_crux_graph(world: World):
             coordMap[startingCoords] = initial
             rootNode = nodes[initial]
         
-        if world.options.allow_dlc_locations:
+        if allowDLC:
             rootNode.children.append(nodes['h_zz_NA0970'])
             nodes['h_zz_NA0970'].parent = rootNode
             expectedCount += 1
@@ -376,8 +377,8 @@ def generate_crux_graph(world: World):
         (success, added, remaining, nowOpen) = try_place_children(
             rootNode, startingCoords, coordMap, 0, 0,
             unplaced, nodes, 1.0,
-            1 if world.options.allow_dlc_locations else 0,
-            1 if world.options.allow_dlc_locations else 0,
+            1 if allowDLC else 0,
+            1 if allowDLC else 0,
             world.random)
         if success and len(added) == expectedCount and len(remaining) == 0:
             finalPlacement = added
@@ -409,8 +410,11 @@ def generate_crux_graph(world: World):
             # Doesn't actually appear on the crux
             if node.name == 'h_hp_AD0003':
                 coordMatch = [(-1,-1)]
+            # If DLC isn't enabled then the nodes won't have coordinates
+            elif not allowDLC and node.name in ['h_cl_NA0001', 'h_va_NA0001', 'h_cs_NA0001', 'h_zz_NA0970']:
+                coordMatch = [(-1, -1)]
             else:
-                raise Exception("Found node with no coordinates!")
+                raise Exception(f"Found node {node.name} with no coordinates!")
         (x,y) = coordMatch[0]
         final_graph[node.name] = FF132AreaGraphNode(
             loc_x=x, loc_y=y, links=map_links_for_area(node.name, node.children, node.name == rootLocation)
