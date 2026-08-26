@@ -3588,7 +3588,7 @@ item_data_table: Dict[str, FF132ItemData] = {
         category="Material",
         weight=22400
     ),
-    "Potent Silver": FF132ItemData(
+    "Potent Sliver": FF132ItemData(
         code=508,
         str_id="material_a001",
         classification=ItemClassification.filler,

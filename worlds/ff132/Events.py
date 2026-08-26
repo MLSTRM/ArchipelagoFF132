@@ -639,6 +639,10 @@ event_data_table: Dict[str, FF132EventData] = {
         region="h_sp_NA0100",
         item="access_h_sp_NA0100"
     ),
+    "Gysahl Greens in shop Event (1)": FF132EventData(
+        region="Historia Crux",
+        item="greens_in_shop"
+    ),
     "Access Final Bosses Event (1)": FF132EventData(
         region="h_ac_AD0500",
         item="final_boss_access"

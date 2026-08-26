@@ -305,14 +305,14 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_bjaa_019"
     ),
-    "Bresha Ruins: 5AF - Echoes of the Past Locked Inside North": FF132LocationData(
+    "Bresha Ruins: 5AF - Echoes of the Past Locked Inside North Reveal": FF132LocationData(
         region="h_bj_AD0005",
         address=42,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjaa_021"
     ),
-    "Bresha Ruins: 5AF - Echoes of the Past Wild Artefact": FF132LocationData(
+    "Bresha Ruins: 5AF - Echoes of the Past Wild Artefact Reveal": FF132LocationData(
         region="h_bj_AD0005",
         address=43,
         classification=LocationProgressType.DEFAULT,
@@ -333,7 +333,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_bjaa_opt02"
     ),
-    "Bresha Ruins: 5AF - Echoes of the Past Fragment": FF132LocationData(
+    "Bresha Ruins: 5AF - Echoes of the Past Chocobo jump area Fragment Reveal": FF132LocationData(
         region="h_bj_AD0005",
         address=46,
         classification=LocationProgressType.DEFAULT,
@@ -382,14 +382,14 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_bjaa_016"
     ),
-    "Bresha Ruins: 100AF - Echoes of the Past North Inside central": FF132LocationData(
+    "Bresha Ruins: 100AF - Echoes of the Past North Inside central Advanced Reveal": FF132LocationData(
         region="h_bj_AD0100",
         address=53,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_bjba_001"
     ),
-    "Bresha Ruins: 100AF - Echoes of the Past Near control panel": FF132LocationData(
+    "Bresha Ruins: 100AF - Echoes of the Past Near control panel Advanced Reveal": FF132LocationData(
         region="h_bj_AD0100",
         address=54,
         classification=LocationProgressType.DEFAULT,
@@ -529,7 +529,7 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="tre_bjaa_020"
     ),
-    "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside West": FF132LocationData(
+    "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside West Reveal": FF132LocationData(
         region="h_bj_AD0005|h_bj_AD0100|h_bj_AD0300",
         address=74,
         classification=LocationProgressType.DEFAULT,
