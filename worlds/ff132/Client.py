@@ -294,6 +294,8 @@ class FF132Context(CommonContext):
                             
 
                         # logger.debug(f"Received {item_name}.")
+                    elif self.log_debug:
+                        logger.info("Attempted to grant item with code {ap_num_collected}")
                 # After loading a save, it's possible it's in a state where key_r_added is 0 but no item is set to be added
                 elif self.game_state_cache.key_items.get("key_r_added", 0) == 0 and self.game_state_cache.rando_multi_count == 32500 and self.game_state_cache.key_items.get("key_r_multi_0", 0) > 0 and self.game_state_cache.key_items.get("key_r_multi_1", 0) > 0 and self.game_state_cache.key_items.get("key_r_multi_2", 0) > 0:
                     # Set key_r_added to 1
@@ -463,8 +465,8 @@ class FF132Context(CommonContext):
             ## logger.info(f"LRFF13: Max EP: {new_cache.max_ep}")
             ## # Log the rando_multi item current value and the count
             if self.log_debug:
-                logger.info(f"LRFF13: Rando Multi Item: {new_cache.rando_multi_item}")
-                logger.info(f"LRFF13: Rando Multi Count: {new_cache.rando_multi_count}")
+                logger.info(f"FF132: Rando Multi Item: {new_cache.rando_multi_item}")
+                logger.info(f"FF132: Rando Multi Count: {new_cache.rando_multi_count}")
 
             self.game_state_cache = new_cache
         except Exception as e:
