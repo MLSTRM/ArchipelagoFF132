@@ -322,7 +322,7 @@ class FF132World(World):
             "archipelago": {
                 "world_version": self.world_version.as_simple_string(),
                 # This is the "API" version not the world version - world specific bugs can be fixed/incremented safely without requiring a standalone patch
-                "version": '0.1.1',
+                "version": '0.3.0',
                 "used_items": list(self.used_items),
                 "spheres": spheres,
                 "item_placements": item_placements,

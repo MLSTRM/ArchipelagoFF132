@@ -186,6 +186,7 @@ class FF132Context(CommonContext):
             try:
                 self.ff132_game = pymem.Pymem(process_name="ffxiii2img")
                 logger.info("You are now auto-tracking")
+                logger.info("Hold L2 or R2 on the field to accept items")
                 self.ff132_connected = True
                 self.ff132_connected_at = time.monotonic()
                 self.ap_save_ready_frames = 0
