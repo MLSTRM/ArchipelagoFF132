@@ -148,153 +148,155 @@ rule_data_list: list[Rule[Any]] = [
     (Has("Iridium Ring") & Has("Progressive Mog Level", 1)),  # Rule 12
     Has("frg_bj_11_init"),  # Rule 13
     Has("frg_bj_8_init"),  # Rule 14
-    (Has("greens_in_shop") | Has("Progressive Mog Level", 2)),  # Rule 15
+    ((Has("greens_in_shop") & Has("Hollow Artefact")) | Has("Progressive Mog Level", 2)),  # Rule 15
     Has("Rossweisse Skyblossom"),  # Rule 16
     Has("frg_bj_14_init"),  # Rule 17
     Has("Service Manual"),  # Rule 18
-    ((Has("greens_in_shop") | Has("Anti-grav Jump")) & Has("Progressive Mog Level", 1)),  # Rule 19
-    ((CanReachRegion("h_gw_AD0200") & Has("Progressive Mog Level")) | (CanReachRegion("h_gw_AD0300") & Has("Progressive Mog Level")) | CanReachRegion("h_gw_AD0400")),  # Rule 20
-    ((CanReachRegion("h_gw_AD0200") & Has("Progressive Mog Level")) | CanReachRegion("h_gw_AD0300") | CanReachRegion("h_gw_AD0400")),  # Rule 21
-    ((CanReachRegion("h_gw_AD0200") & Has("boss_caius_1")) | CanReachRegion("h_gw_AD0300") | CanReachRegion("h_gw_AD0400")),  # Rule 22
-    Has("boss_mutantomato"),  # Rule 23
-    ((Has("gd_choco") | Has("Progressive Mog Level", 2)) & Has("Progressive Mog Level", 2)),  # Rule 24
-    (Has("Woolly Stone") & Has("Progressive Mog Level", 1)),  # Rule 25
-    (CanReachRegion("h_bj_AD0005") & CanReachRegion("h_bj_AD0100") & CanReachRegion("h_bj_AD0300")),  # Rule 26
-    (CanReachRegion("h_hm_AD0003") & CanReachRegion("h_hm_AD0700")),  # Rule 27
-    (CanReachRegion("h_gy_AD0100") | CanReachRegion("h_gy_AD0200")),  # Rule 28
-    CanReachRegion("h_gw_AD0400"),  # Rule 29
-    (CanReachRegion("h_sn_AD0400") | (CanReachRegion("h_sn_AD0300") & Has("mutantomato_weakened"))),  # Rule 30
-    (CanReachRegion("h_aa_AD0400") & CanReachRegion("h_ac_AD0400")),  # Rule 31
-    ((Has("Access Key 13") & Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52") & Has("Top Floor Access Key")) & CanReachRegion("h_gt_AD0200") & CanReachRegion("h_gt_AD0300")),  # Rule 32
-    CanReachRegion("h_vp_AD0010"),  # Rule 33
-    (Has("gd_choco") & CanReachRegion("h_gd_NA0000")),  # Rule 34
-    (Has("Progressive Mog Level", 3) & CanReachRegion("h_dd_AD0700")),  # Rule 35
-    HasTraitRule("TravelGuide", 10),  # Rule 36
-    HasCategoryRule("Graviton", 5),  # Rule 37
-    Has("Anti-grav Jump"),  # Rule 38
-    (Has("Anti-grav Jump") & Has("Progressive Mog Level", 3)),  # Rule 39
-    (Has("Anti-grav Jump") & Has("Progressive Mog Level", 2)),  # Rule 40
-    Has("Access Key 50"),  # Rule 41
-    (Has("Access Key 50") & Has("Progressive Mog Level", 2)),  # Rule 42
-    (Has("Access Key 50") & Has("Access Key 51")),  # Rule 43
-    ((Has("Access Key 50") & Has("Access Key 51")) & Has("Progressive Mog Level", 2)),  # Rule 44
-    (Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52")),  # Rule 45
-    ((Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52")) & Has("Progressive Mog Level", 2)),  # Rule 46
-    Has("Top Floor Access Key"),  # Rule 47
-    (Has("Top Floor Access Key") & Has("Progressive Mog Level", 1)),  # Rule 48
-    (Has("Top Floor Access Key") & Has("Progressive Mog Level", 2)),  # Rule 49
-    (Has("Enigma Codex") & Has("Paradox Agent Type C")),  # Rule 50
-    (Has("Access Key 13") & Has("Progressive Mog Level", 2)),  # Rule 51
-    (Has("Access Key 13") & Has("Progressive Mog Level", 3)),  # Rule 52
-    (Has("'Promises' Gate Seal") & CanReachRegion("h_dd_AD0700")),  # Rule 53
-    (Has("'Promises' Gate Seal") & Has("Progressive Mog Level", 2) & CanReachRegion("h_dd_AD0700")),  # Rule 54
-    Has("Time's Coral"),  # Rule 55
-    Has("Etro's Sorrow"),  # Rule 56
-    Has("Mutantomato Fragment"),  # Rule 57
-    (HasTraitIncludingFixedRule("frgmb", 21) & HasTraitIncludingFixedRule("frgbh", 8)),  # Rule 58
-    Has("Gogmagog Fragment Gamma"),  # Rule 59
-    Has("Paradox Scope"),  # Rule 60
-    (HasTraitIncludingFixedRule("Yaschas10", 5) & HasTraitIncludingFixedRule("Yaschas1x", 4) & HasTraitIncludingFixedRule("Yaschas", 13) & HasTraitIncludingFixedRule("Bresha5", 8) & HasTraitIncludingFixedRule("Bresha", 10)),  # Rule 61
-    (HasTraitIncludingFixedRule("Oerba200", 5) & HasTraitIncludingFixedRule("Oerba300", 9) & HasTraitIncludingFixedRule("Oerba400", 8) & Has("Transcript: Vanille's Truth")),  # Rule 62
-    HasTraitIncludingFixedRule("frgvp", 12),  # Rule 63
-    (HasTraitIncludingFixedRule("Yaschas10", 5) & HasTraitIncludingFixedRule("Yaschas1x", 4) & HasTraitIncludingFixedRule("Yaschas", 13)),  # Rule 64
-    (HasTraitRule("TravelGuide", 10) & Has("Academic Rank: Paradox Professor")),  # Rule 65
-    (HasTraitIncludingFixedRule("frgmw", 21) & HasTraitIncludingFixedRule("frgac", 5) & HasTraitIncludingFixedRule("TravelGuide", 10)),  # Rule 66
-    (HasTraitIncludingFixedRule("Bodhum3", 4) & HasTraitIncludingFixedRule("Bresha5", 8) & HasTraitIncludingFixedRule("Yaschas10", 5) & HasTraitIncludingFixedRule("Yaschas1x", 4) & HasTraitIncludingFixedRule("Sunleth300", 2) & HasTraitIncludingFixedRule("Oerba200", 5)),  # Rule 67
-    ((Has("'Scars' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_bj_AD0005")),  # Rule 68
-    ((Has("'Encounters' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_gw_AD0200")),  # Rule 69
-    ((Has("'Farewells' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_sn_AD0300")),  # Rule 70
-    ((Has("'Facts' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_gt_AD0200")),  # Rule 71
-    ((Has("'Promises' Gate Seal")) & CanReachRegion("h_aa_AD0400")),  # Rule 72
-    ((Has("'Promises' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_sp_NA0100")),  # Rule 73
-    ((Has("'Determination' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_dd_AD0700")),  # Rule 74
-    ((True_() & Has("Mog's Manifestation")) & Has("Progressive Mog Level", 2)),  # Rule 75
-    (((Has("Paradox Agent Type A") & Has("Paradox Agent Type B") & Has("Paradox Agent Type C")) & Has("Mog's Manifestation")) & Has("Progressive Mog Level", 2) & CanReachRegion("h_gt_AD0200")),  # Rule 76
-    (((Has("'Farewells' Gate Seal") & Has("'The Fall' Gate Seal")) & Has("Mog's Manifestation")) & Has("Progressive Mog Level", 2)),  # Rule 77
-    (Has("Black Hole Gem") & Has("White Hole Gem")),  # Rule 78
-    Has("mutantomato_weakened"),  # Rule 79
-    Has("key_unk_s_opt"),  # Rule 80
-    (Has("boss_mutantomato") & Has("Progressive Mog Level", 2)),  # Rule 81
-    Has("Woolly Stone"),  # Rule 82
-    (Has("Book of Shambala") & Has("Book of Avalon")),  # Rule 83
-    Has("key_unk_y_opt"),  # Rule 84
-    Has("Medical Kit"),  # Rule 85
-    Has("Capsule", 2),  # Rule 86
-    (Has("boss_atlas") & Has("Ghast Fragment") & Has("Unio Mystica")),  # Rule 87
-    (Has("frg_bj_3_init") & Has("Personal Notes")),  # Rule 88
-    Has("Army Comm Device"),  # Rule 89
-    (Has("boss_atlas") & Has("Ghast Fragment") & Has("Unio Mystica") & Has("Ars Symphonica")),  # Rule 90
-    (Has("Silver Petal") & Has("frg_bj_8_init")),  # Rule 91
-    (Has("Palladium Ring") & Has("Osmium Ring") & Has("Ruthenium Ring")),  # Rule 92
-    (Has("frg_bj_11_init") & Has("Old Device")),  # Rule 93
-    Has("Weapon Material"),  # Rule 94
-    Has("Monster Analysis Report"),  # Rule 95
-    Has("Rhodium Ring"),  # Rule 96
-    (Has("frg_bj_14_init") & Has("Control Device Password 2") & Has("Control Device Password 1")),  # Rule 97
-    Has("Recording Device"),  # Rule 98
-    Has("Commander's Report"),  # Rule 99
-    Has("My Buddy's Message"),  # Rule 100
-    (Has("Platinum Ring") & Has("Mythril Ring") & Has("Iridium Ring") & Has("frg_bj_14_init")),  # Rule 101
-    Has("Behemoth Fang"),  # Rule 102
-    Has("Old Battery"),  # Rule 103
-    Has("Outdoor Watch"),  # Rule 104
-    Has("Fruit of Fenrir"),  # Rule 105
-    Has("Tablet of Paddra"),  # Rule 106
-    (Has("Emerald Crystal") & Has("Onyx Crystal") & Has("Ivory Crystal")),  # Rule 107
-    (Has("Comm Device") & Has("Helmwige's Nightshade")),  # Rule 108
-    Has("Picture Frame"),  # Rule 109
-    (Has("Bulb of Hope") & Has("Helmwige's Nightshade")),  # Rule 110
-    (Has("Sealed Tablet") & Has("Helmwige's Nightshade") & Has("Siegrune's Spiritbloom") & Has("Schwertleite's Flower")),  # Rule 111
-    (Has("Thorne's Information") & CanReachRegion("h_gy_AD0100")),  # Rule 112
-    (Has("Gerhilde's Blossom") & Has("Service Manual") & Has("Technician's Note") & Has("greens_in_shop")),  # Rule 113
-    Has("Wedding Jewelry"),  # Rule 114
-    (Has("Waltraute's Flower") & Has("Gerhilde's Blossom") & Has("Terrorists' Mark")),  # Rule 115
-    Has("Ortlinde's Bloom"),  # Rule 116
-    HasLocationTraitRule("Oerba300", 6),  # Rule 117
-    HasLocationTraitRule("Oerba300", 8),  # Rule 118
-    HasLocationTraitRule("Oerba400", 7),  # Rule 119
-    (Has("Woolly Stone") & Has("gd_choco")),  # Rule 120
-    (Has("Rough Wool") & Has("Fluffy Wool") & Has("Thick Wool")),  # Rule 121
-    HasTraitRule("GDChoco", 5),  # Rule 122
-    Has("Paradox Agent Type A"),  # Rule 123
-    (Has("Idea Circuit") & Has("Paradox Agent Type B")),  # Rule 124
-    (Has("Ray's Last Light") & CanReachRegion("h_vp_AD0200")),  # Rule 125
-    Has("Falcon's Compass"),  # Rule 126
-    (Has("Twilight Fragment Alpha") & Has("Progressive Mog Level", 1) & CanReachRegion("h_vp_AD0200")),  # Rule 127
-    Has("Thunder's Last Light"),  # Rule 128
-    Has("Twilight Fragment Alpha"),  # Rule 129
-    (Has("Twilight Fragment Beta") & Has("Twilight Fragment Alpha") & Has("Ray's Last Light") & Has("Sarge's Last Light") & Has("Thunder's Last Light") & Has("Falcon's Last Light") & Has("Torreno's Last Light") & Has("Baxter's Last Light")),  # Rule 130
-    (Has("Blitz Squadron Mission Report") & Has("Progressive Mog Level", 1)),  # Rule 131
-    HasLocationTraitRule("Boss", 13),  # Rule 132
-    (CanReachRegion("h_bj_AD0005") | CanReachRegion("h_bj_AD0300") | CanReachRegion("h_gy_AD0200") | CanReachRegion("h_gt_AD0300") | CanReachRegion("h_gy_AD0100") | CanReachRegion("h_bj_AD0100") | CanReachRegion("h_gw_AD0300") | CanReachRegion("h_gw_AD0400") | CanReachRegion("h_sn_AD0400") | CanReachRegion("h_gd_NA0000")),  # Rule 133
-    Has("final_boss_access"),  # Rule 134
-    (Has("boss_gog_1") & Has("boss_gog_2") & Has("Giant's Artefact")),  # Rule 135
-    Has("Artefact of the Ark"),  # Rule 136
-    Has("Reunion Artefact"),  # Rule 137
-    (Has("Eclipse Artefact") & Has("Progressive Mog Level", 1)),  # Rule 138
-    (Has("Frozen Artefact") & Has("Holding Cell Key")),  # Rule 139
-    Has("Artefact of Penumbra"),  # Rule 140
-    (Has("boss_aloeidai") & Has("Hollow Artefact")),  # Rule 141
-    Has("Rainbow Artefact"),  # Rule 142
-    Has("Spire Artefact"),  # Rule 143
-    (Has("Illusionary Artefact") & Has("Progressive Mog Level", 1)),  # Rule 144
-    (Has("Artefact of Origins") & Has("Progressive Mog Level", 1)),  # Rule 145
-    (Has("Arenaceous Artefact") & Has("Progressive Mog Level", 1)),  # Rule 146
-    Has("Combat Artefact"),  # Rule 147
-    (Has("Thundering Artefact") & Has("Progressive Mog Level", 1)),  # Rule 148
-    (Has("Restoration Artefact") & Has("Progressive Mog Level", 2)),  # Rule 149
-    ((Has("Blitz Artefact") & Has("boss_faeryl")) & Has("Progressive Mog Level", 1)),  # Rule 150
-    (Has("boss_zenobia") & Has("Tower Artefact")),  # Rule 151
-    Has("Artefact of Umbra"),  # Rule 152
-    ((HasCategoryRule("Graviton", 5) & Has("Vagabond Artefact")) & Has("Progressive Mog Level", 1)),  # Rule 153
-    Has("Artefact of Wrack and Ruin"),  # Rule 154
-    (Has("Artefact of Rebirth") & Has("Top Floor Access Key") & Has("boss_adam")),  # Rule 155
-    (Has("Sandstorm Artefact") & Has("Top Floor Access Key")),  # Rule 156
-    Has("boss_gog_3"),  # Rule 157
-    (Has("Overgrown Artefact") & Has("Progressive Mog Level", 3)),  # Rule 158
-    Has("boss_caius_2"),  # Rule 159
-    (Has("Reunion Artefact") & Has("Progressive Mog Level", 1)),  # Rule 160
-    (Has("boss_gog_3") & Has("Progressive Mog Level", 1)),  # Rule 161
+    ((Has("greens_in_shop") & (CanReachRegion("h_gh_AD0010") | CanReachRegion("h_gy_AD0200") | CanReachRegion("h_gy_AD0100")) & Has("Hollow Artefact")) | Has("Progressive Mog Level", 2)),  # Rule 19
+    ((Has("greens_in_shop") | Has("Anti-grav Jump")) & Has("Progressive Mog Level", 1)),  # Rule 20
+    HasTraitRule("Oerba300", 6),  # Rule 21
+    HasTraitRule("Oerba300", 8),  # Rule 22
+    HasTraitRule("Oerba400", 7),  # Rule 23
+    ((CanReachRegion("h_gw_AD0200") & Has("Progressive Mog Level")) | (CanReachRegion("h_gw_AD0300") & Has("Progressive Mog Level")) | CanReachRegion("h_gw_AD0400")),  # Rule 24
+    ((CanReachRegion("h_gw_AD0200") & Has("Progressive Mog Level")) | CanReachRegion("h_gw_AD0300") | CanReachRegion("h_gw_AD0400")),  # Rule 25
+    ((CanReachRegion("h_gw_AD0200") & Has("boss_caius_1")) | CanReachRegion("h_gw_AD0300") | CanReachRegion("h_gw_AD0400")),  # Rule 26
+    Has("boss_mutantomato"),  # Rule 27
+    ((Has("gd_choco") | Has("Progressive Mog Level", 2)) & Has("Progressive Mog Level", 2)),  # Rule 28
+    (Has("Woolly Stone") & Has("Progressive Mog Level", 1)),  # Rule 29
+    (CanReachRegion("h_bj_AD0005") & CanReachRegion("h_bj_AD0100") & CanReachRegion("h_bj_AD0300")),  # Rule 30
+    (CanReachRegion("h_hm_AD0003") & CanReachRegion("h_hm_AD0700")),  # Rule 31
+    (CanReachRegion("h_gy_AD0100") | CanReachRegion("h_gy_AD0200")),  # Rule 32
+    CanReachRegion("h_gw_AD0400"),  # Rule 33
+    (CanReachRegion("h_sn_AD0400") | (CanReachRegion("h_sn_AD0300") & Has("mutantomato_weakened"))),  # Rule 34
+    (CanReachRegion("h_aa_AD0400") & CanReachRegion("h_ac_AD0400")),  # Rule 35
+    ((Has("Access Key 13") & Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52") & Has("Top Floor Access Key")) & CanReachRegion("h_gt_AD0200") & CanReachRegion("h_gt_AD0300")),  # Rule 36
+    CanReachRegion("h_vp_AD0010"),  # Rule 37
+    (Has("gd_choco") & CanReachRegion("h_gd_NA0000")),  # Rule 38
+    (Has("Progressive Mog Level", 3) & CanReachRegion("h_dd_AD0700")),  # Rule 39
+    HasTraitRule("TravelGuide", 10),  # Rule 40
+    HasCategoryRule("Graviton", 5),  # Rule 41
+    Has("Anti-grav Jump"),  # Rule 42
+    (Has("Anti-grav Jump") & Has("Progressive Mog Level", 3)),  # Rule 43
+    (Has("Anti-grav Jump") & Has("Progressive Mog Level", 2)),  # Rule 44
+    Has("Access Key 50"),  # Rule 45
+    (Has("Access Key 50") & Has("Progressive Mog Level", 2)),  # Rule 46
+    (Has("Access Key 50") & Has("Access Key 51")),  # Rule 47
+    ((Has("Access Key 50") & Has("Access Key 51")) & Has("Progressive Mog Level", 2)),  # Rule 48
+    (Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52")),  # Rule 49
+    ((Has("Access Key 50") & Has("Access Key 51") & Has("Access Key 52")) & Has("Progressive Mog Level", 2)),  # Rule 50
+    Has("Top Floor Access Key"),  # Rule 51
+    (Has("Top Floor Access Key") & Has("Progressive Mog Level", 1)),  # Rule 52
+    (Has("Top Floor Access Key") & Has("Progressive Mog Level", 2)),  # Rule 53
+    (Has("Enigma Codex") & Has("Paradox Agent Type C")),  # Rule 54
+    (Has("Access Key 13") & Has("Progressive Mog Level", 2)),  # Rule 55
+    (Has("Access Key 13") & Has("Progressive Mog Level", 3)),  # Rule 56
+    (Has("'Promises' Gate Seal") & CanReachRegion("h_dd_AD0700")),  # Rule 57
+    (Has("'Promises' Gate Seal") & Has("Progressive Mog Level", 2) & CanReachRegion("h_dd_AD0700")),  # Rule 58
+    HasTraitRule("CasinoCoins", 1),  # Rule 59
+    Has("Time's Coral"),  # Rule 60
+    Has("Etro's Sorrow"),  # Rule 61
+    Has("Mutantomato Fragment"),  # Rule 62
+    (HasTraitIncludingFixedRule("frgmb", 21) & HasTraitIncludingFixedRule("frgbh", 8)),  # Rule 63
+    Has("Gogmagog Fragment Gamma"),  # Rule 64
+    Has("Paradox Scope"),  # Rule 65
+    (HasTraitIncludingFixedRule("Yaschas10", 5) & HasTraitIncludingFixedRule("Yaschas1x", 4) & HasTraitIncludingFixedRule("Yaschas", 13) & HasTraitIncludingFixedRule("Bresha5", 8) & HasTraitIncludingFixedRule("Bresha", 10)),  # Rule 66
+    (HasTraitIncludingFixedRule("Oerba200", 5) & HasTraitIncludingFixedRule("Oerba300", 9) & HasTraitIncludingFixedRule("Oerba400", 8) & Has("Transcript: Vanille's Truth")),  # Rule 67
+    HasTraitIncludingFixedRule("frgvp", 12),  # Rule 68
+    (HasTraitIncludingFixedRule("Yaschas10", 5) & HasTraitIncludingFixedRule("Yaschas1x", 4) & HasTraitIncludingFixedRule("Yaschas", 13)),  # Rule 69
+    (HasTraitRule("TravelGuide", 10) & Has("Academic Rank: Paradox Professor")),  # Rule 70
+    (HasTraitIncludingFixedRule("frgmw", 21) & HasTraitIncludingFixedRule("frgac", 5) & HasTraitIncludingFixedRule("TravelGuide", 10)),  # Rule 71
+    (HasTraitIncludingFixedRule("Bodhum3", 4) & HasTraitIncludingFixedRule("Bresha5", 8) & HasTraitIncludingFixedRule("Yaschas10", 5) & HasTraitIncludingFixedRule("Yaschas1x", 4) & HasTraitIncludingFixedRule("Sunleth300", 2) & HasTraitIncludingFixedRule("Oerba200", 5)),  # Rule 72
+    ((Has("'Scars' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_bj_AD0005")),  # Rule 73
+    ((Has("'Encounters' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_gw_AD0200")),  # Rule 74
+    ((Has("'Farewells' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_sn_AD0300")),  # Rule 75
+    ((Has("'Facts' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_gt_AD0200")),  # Rule 76
+    ((Has("'Promises' Gate Seal")) & CanReachRegion("h_aa_AD0400")),  # Rule 77
+    ((Has("'Promises' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_sp_NA0100")),  # Rule 78
+    ((Has("'Determination' Gate Seal") & Has("Paradox Scope (Skill)")) & CanReachRegion("h_dd_AD0700")),  # Rule 79
+    ((True_() & Has("Mog's Manifestation")) & Has("Progressive Mog Level", 2)),  # Rule 80
+    (((Has("Paradox Agent Type A") & Has("Paradox Agent Type B") & Has("Paradox Agent Type C")) & Has("Mog's Manifestation")) & Has("Progressive Mog Level", 2) & CanReachRegion("h_gt_AD0200")),  # Rule 81
+    (((Has("'Farewells' Gate Seal") & Has("'The Fall' Gate Seal")) & Has("Mog's Manifestation")) & Has("Progressive Mog Level", 2)),  # Rule 82
+    (Has("Black Hole Gem") & Has("White Hole Gem")),  # Rule 83
+    Has("mutantomato_weakened"),  # Rule 84
+    Has("key_unk_s_opt"),  # Rule 85
+    (Has("boss_mutantomato") & Has("Progressive Mog Level", 2)),  # Rule 86
+    Has("Woolly Stone"),  # Rule 87
+    (Has("Book of Shambala") & Has("Book of Avalon")),  # Rule 88
+    Has("key_unk_y_opt"),  # Rule 89
+    Has("Medical Kit"),  # Rule 90
+    Has("Capsule", 2),  # Rule 91
+    (Has("boss_atlas") & Has("Ghast Fragment") & Has("Unio Mystica")),  # Rule 92
+    (Has("frg_bj_3_init") & Has("Personal Notes")),  # Rule 93
+    Has("Army Comm Device"),  # Rule 94
+    (Has("boss_atlas") & Has("Ghast Fragment") & Has("Unio Mystica") & Has("Ars Symphonica")),  # Rule 95
+    (Has("Silver Petal") & Has("frg_bj_8_init")),  # Rule 96
+    (Has("Palladium Ring") & Has("Osmium Ring") & Has("Ruthenium Ring")),  # Rule 97
+    (Has("frg_bj_11_init") & Has("Old Device")),  # Rule 98
+    Has("Weapon Material"),  # Rule 99
+    Has("Monster Analysis Report"),  # Rule 100
+    Has("Rhodium Ring"),  # Rule 101
+    (Has("frg_bj_14_init") & Has("Control Device Password 2") & Has("Control Device Password 1")),  # Rule 102
+    Has("Recording Device"),  # Rule 103
+    Has("Commander's Report"),  # Rule 104
+    Has("My Buddy's Message"),  # Rule 105
+    (Has("Platinum Ring") & Has("Mythril Ring") & Has("Iridium Ring") & Has("frg_bj_14_init")),  # Rule 106
+    Has("Behemoth Fang"),  # Rule 107
+    Has("Old Battery"),  # Rule 108
+    Has("Outdoor Watch"),  # Rule 109
+    Has("Fruit of Fenrir"),  # Rule 110
+    Has("Tablet of Paddra"),  # Rule 111
+    (Has("Emerald Crystal") & Has("Onyx Crystal") & Has("Ivory Crystal")),  # Rule 112
+    (Has("Comm Device") & Has("Helmwige's Nightshade")),  # Rule 113
+    Has("Picture Frame"),  # Rule 114
+    (Has("Bulb of Hope") & Has("Helmwige's Nightshade")),  # Rule 115
+    (Has("Sealed Tablet") & Has("Helmwige's Nightshade") & Has("Siegrune's Spiritbloom") & Has("Schwertleite's Flower")),  # Rule 116
+    (Has("Thorne's Information") & CanReachRegion("h_gy_AD0100")),  # Rule 117
+    (Has("Gerhilde's Blossom") & Has("Service Manual") & Has("Technician's Note") & Has("greens_in_shop")),  # Rule 118
+    Has("Wedding Jewelry"),  # Rule 119
+    (Has("Waltraute's Flower") & Has("Gerhilde's Blossom") & Has("Terrorists' Mark")),  # Rule 120
+    Has("Ortlinde's Bloom"),  # Rule 121
+    (Has("Woolly Stone") & Has("gd_choco")),  # Rule 122
+    (Has("Rough Wool") & Has("Fluffy Wool") & Has("Thick Wool")),  # Rule 123
+    HasTraitRule("GDChoco", 5),  # Rule 124
+    Has("Paradox Agent Type A"),  # Rule 125
+    (Has("Idea Circuit") & Has("Paradox Agent Type B")),  # Rule 126
+    (Has("Ray's Last Light") & CanReachRegion("h_vp_AD0200")),  # Rule 127
+    Has("Falcon's Compass"),  # Rule 128
+    (Has("Twilight Fragment Alpha") & Has("Progressive Mog Level", 1) & CanReachRegion("h_vp_AD0200")),  # Rule 129
+    Has("Thunder's Last Light"),  # Rule 130
+    Has("Twilight Fragment Alpha"),  # Rule 131
+    (Has("Twilight Fragment Beta") & Has("Twilight Fragment Alpha") & Has("Ray's Last Light") & Has("Sarge's Last Light") & Has("Thunder's Last Light") & Has("Falcon's Last Light") & Has("Torreno's Last Light") & Has("Baxter's Last Light")),  # Rule 132
+    (Has("Blitz Squadron Mission Report") & Has("Progressive Mog Level", 1)),  # Rule 133
+    HasLocationTraitRule("Boss", 13),  # Rule 134
+    (CanReachRegion("h_bj_AD0005") | CanReachRegion("h_bj_AD0300") | CanReachRegion("h_gy_AD0200") | CanReachRegion("h_gt_AD0300") | CanReachRegion("h_gy_AD0100") | CanReachRegion("h_bj_AD0100") | CanReachRegion("h_gw_AD0300") | CanReachRegion("h_gw_AD0400") | CanReachRegion("h_sn_AD0400") | CanReachRegion("h_gd_NA0000")),  # Rule 135
+    Has("final_boss_access"),  # Rule 136
+    (Has("boss_gog_1") & Has("boss_gog_2") & Has("Giant's Artefact")),  # Rule 137
+    Has("Artefact of the Ark"),  # Rule 138
+    Has("Reunion Artefact"),  # Rule 139
+    (Has("Eclipse Artefact") & Has("Progressive Mog Level", 1)),  # Rule 140
+    (Has("Frozen Artefact") & Has("Holding Cell Key")),  # Rule 141
+    Has("Artefact of Penumbra"),  # Rule 142
+    (Has("boss_aloeidai") & Has("Hollow Artefact")),  # Rule 143
+    Has("Rainbow Artefact"),  # Rule 144
+    Has("Spire Artefact"),  # Rule 145
+    (Has("Illusionary Artefact") & Has("Progressive Mog Level", 1)),  # Rule 146
+    (Has("Artefact of Origins") & Has("Progressive Mog Level", 1)),  # Rule 147
+    ((Has("Arenaceous Artefact") & HasTraitRule("Oerba300", 6)) & Has("Progressive Mog Level", 1)),  # Rule 148
+    Has("Combat Artefact"),  # Rule 149
+    (Has("Thundering Artefact") & Has("Progressive Mog Level", 1)),  # Rule 150
+    (Has("Restoration Artefact") & Has("Progressive Mog Level", 2)),  # Rule 151
+    ((Has("Blitz Artefact") & Has("boss_faeryl")) & Has("Progressive Mog Level", 1)),  # Rule 152
+    (Has("boss_zenobia") & Has("Tower Artefact")),  # Rule 153
+    Has("Artefact of Umbra"),  # Rule 154
+    ((HasCategoryRule("Graviton", 5) & Has("Vagabond Artefact")) & Has("Progressive Mog Level", 1)),  # Rule 155
+    Has("Artefact of Wrack and Ruin"),  # Rule 156
+    (Has("Artefact of Rebirth") & Has("Top Floor Access Key") & Has("boss_adam")),  # Rule 157
+    (Has("Sandstorm Artefact") & Has("Top Floor Access Key")),  # Rule 158
+    Has("boss_gog_3"),  # Rule 159
+    (Has("Overgrown Artefact") & Has("Progressive Mog Level", 3)),  # Rule 160
+    Has("boss_caius_2"),  # Rule 161
+    (Has("Reunion Artefact") & Has("Progressive Mog Level", 1)),  # Rule 162
+    (Has("boss_gog_3") & Has("Progressive Mog Level", 1)),  # Rule 163
 ]
 
 location_trait_data_table = {
@@ -422,9 +424,9 @@ location_trait_data_table = {
     "Access h_bj_AD0100 Event (1)": ("AreaAccess", "Fake"),
     "Access h_bj_AD0300 Event (1)": ("AreaAccess", "Fake"),
     "Access h_cl_NA0000 Event (1)": ("AreaAccess", "Fake"),
-    "Access h_cl_NA0001 Event (1)": ("AreaAccess", "Fake", "DLC"),
+    "Access h_cl_NA0001 Event (1)": ("AreaAccess", "DLC", "Fake"),
     "Access h_cs_NA0000 Event (1)": ("AreaAccess", "Fake"),
-    "Access h_cs_NA0001 Event (1)": ("AreaAccess", "Fake", "DLC"),
+    "Access h_cs_NA0001 Event (1)": ("AreaAccess", "DLC", "Fake"),
     "Access h_dd_AD0700 Event (1)": ("AreaAccess", "Fake"),
     "Access h_dd_NA0900 Event (1)": ("AreaAccess", "Fake"),
     "Access h_gd_NA0000 Event (1)": ("AreaAccess", "Fake"),
@@ -450,7 +452,7 @@ location_trait_data_table = {
     "Access h_sp_NA0001 Event (1)": ("AreaAccess", "Fake"),
     "Access h_sp_NA0100 Event (1)": ("AreaAccess", "Fake"),
     "Access h_va_NA0000 Event (1)": ("AreaAccess", "Fake"),
-    "Access h_va_NA0001 Event (1)": ("AreaAccess", "Fake", "DLC"),
+    "Access h_va_NA0001 Event (1)": ("AreaAccess", "DLC", "Fake"),
     "Access h_vp_AD0010 Event (1)": ("AreaAccess", "Fake"),
     "Access h_vp_AD0200 Event (1)": ("AreaAccess", "Fake"),
     "Adamantite Ring Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgbh"),
@@ -500,7 +502,6 @@ location_trait_data_table = {
     "Archylte Steppe: ???AF - Transcript: A Giant Mistake": ("Missable", "Paradox", "ScrEvent"),
     "Archylte Steppe: ???AF - Violet Crystal": ("Fragment", "ScrEvent"),
     "Ars Symphonica Event (1)": ("Bresha5", "Fake", "Fixed", "Fragment", "Fragment"),
-    "Astonishing Limestone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
     "Augusta Tower: 200AF - 49th Floor Outer Ring East": (),
     "Augusta Tower: 200AF - 49th Floor Outer Ring Northeast Throw": ("SideKey"),
     "Augusta Tower: 200AF - 49th Floor Outer Ring West Throw": ("SideKey"),
@@ -552,8 +553,6 @@ location_trait_data_table = {
     "Augusta Tower: 300AF - 15th Floor Search Item (1)": (),
     "Augusta Tower: 300AF - 15th Floor Search Item (2)": (),
     "Augusta Tower: 900AF - Transcript: Test Subjects": ("Missable", "Paradox", "ScrEvent"),
-    "Beloved Cinnamon Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
-    "Bittersweet Chiffon Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
     "Black Hole Gem Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Blitz Squadron Mission Report Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgvp"),
     "Book of Avalon Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas"),
@@ -574,7 +573,7 @@ location_trait_data_table = {
     "Bresha Ruins: 300AF - Echoes of the Past Wild gate area": (),
     "Bresha Ruins: 300AF - Lamentable Rest Wild Artefact": ("Wild"),
     "Bresha Ruins: 300AF - My Buddy's Message": ("Missable", "ScrEvent", "SideKey"),
-    "Bresha Ruins: 300AF - Old Device": ("ScrEvent", "SideKey"),
+    "Bresha Ruins: 300AF - Old Device": ("ScrEvent", "SideKey", "Missable"),
     "Bresha Ruins: 300AF - Silver Petal": ("ScrEvent", "SideKey"),
     "Bresha Ruins: 5AF - Academy Communicator": ("ScrEvent", "SideKey"),
     "Bresha Ruins: 5AF - Atlas Fragment": ("Fragment", "ScrEvent"),
@@ -608,10 +607,7 @@ location_trait_data_table = {
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside East": (),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside Lower": ("SideKey"),
     "Bresha Ruins: 5AF/300AF/100AF - Echoes of the Past South Inside West Reveal": (),
-    "Bubbly Stone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
-    "Chaos Crystal Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Chocobo access Event (1)": ("Fake", "SideKey"),
-    "Chocochick Down Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Coliseum: ???AF - Coliseum 10pm": (),
     "Coliseum: ???AF - Coliseum 11pm": (),
     "Coliseum: ???AF - Coliseum 12pm": (),
@@ -642,14 +638,11 @@ location_trait_data_table = {
     "Defeat Proto Fal'Cie Adam Event (1)": ("Boss", "Fake"),
     "Defeat Ugallu Event (1)": ("Boss", "Fake"),
     "Defeat Zenobia Event (1)": ("Boss", "Fake"),
-    "Dewy Bloodstone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
     "Difference Engine Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgac"),
-    "Dishonest Mille-feuille Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
     "Enigma Codex Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgac"),
     "Entropy Board Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Epicurean Song Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Falcon's Compass Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgvp"),
-    "Farewell Madeleine Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
     "Father's Song Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgvp"),
     "Fragment of Invincibility Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgmb"),
     "Gerhilde's Blossom Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas"),
@@ -667,12 +660,9 @@ location_trait_data_table = {
     "Iridium Ring Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgbh"),
     "Kalavinka Fragment Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgmb"),
     "Long Gui Fragment Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgmb"),
-    "Lovely Starstone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
-    "Lucky Coin Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Lyceum Knowledge Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Mirror of Atropos Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas1x"),
     "Misery's Bead Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas10"),
-    "Mossy Rosetta Stone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "frgmw"),
     "Mutantomato Weakened Event (1)": ("Fake", "SideKey"),
     "Mythril Ring Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgbh"),
     "New Bodhum: 3AF - Giant's Artefact": ("Artefact", "ScrEvent"),
@@ -732,6 +722,9 @@ location_trait_data_table = {
     "Oerba: 200AF - Ashensand Search Item (2)": (),
     "Oerba: 200AF - Progressive Shop Level (3)": ("ScrEvent", "ShopLevel"),
     "Oerba: 200AF - The Ashensand Fragment Near Entry": ("Fragment"),
+    "Oerba: 200AF - Time's Coral": ("Fragment", "ScrEvent"),
+    "Oerba: 200AF - Time's Shell": ("Fragment", "ScrEvent"),
+    "Oerba: 200AF - Time's Stardust": ("Fragment", "ScrEvent"),
     "Oerba: 200AF - Village Proper Bhakti's House": ("GateSeal"),
     "Oerba: 200AF - Village Proper Fragment On top of building": ("Graviton"),
     "Oerba: 200AF - Village Proper Search Item (1)": (),
@@ -748,21 +741,36 @@ location_trait_data_table = {
     "Oerba: 200AF/300AF/400AF - Village Proper Raise area south of beach stairs": (),
     "Oerba: 200AF/300AF/400AF - Village Proper West Alcove": (),
     "Oerba: 200AF/300AF/400AF - Village Proper West of beach stairs": (),
+    "Oerba: 300AF - Ashensand Hidden Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Entrance Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Proper Billboard Rift": ("Fragment", "ScrEvent"),
     "Oerba: 300AF - Village Proper Central Throw": ("GateSeal"),
+    "Oerba: 300AF - Village Proper Gate Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Proper Near Tree Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Proper Northeast Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Proper Northwest Hidden Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Proper Southeast Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 300AF - Village Proper West Rift (1)": ("Fragment", "ScrEvent"),
     "Oerba: 300AF - Village Proper West Throw": ("GateSeal"),
+    "Oerba: 400AF - Ashensand Rift near stairs": ("Fragment", "ScrEvent"),
+    "Oerba: 400AF - Ashensand Shoreline Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 400AF - Deserted Schoolhouse Hiden Rift": ("Fragment", "ScrEvent"),
     "Oerba: 400AF - The Ashensand East Shoreline": (),
     "Oerba: 400AF - The Ashensand Far east shore": (),
     "Oerba: 400AF - The Ashensand Fragment West Shoreline": ("Graviton"),
     "Oerba: 400AF - The Ashensand Village entrance": (),
     "Oerba: 400AF - Village Proper Branches Throw near beach": ("GateSeal"),
+    "Oerba: 400AF - Village Proper Central Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 400AF - Village Proper Hidden Rift in building": ("Fragment", "ScrEvent"),
+    "Oerba: 400AF - Village Proper North Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 400AF - Village Proper South Rift": ("Fragment", "ScrEvent"),
+    "Oerba: 400AF - Village Proper West Rift (2)": ("Fragment", "ScrEvent"),
     "Oerba: 900AF - Transcript: Vanille's Truth": ("Missable", "Paradox", "ScrEvent"),
     "Orb of Clotho Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas1x"),
     "Ortlinde's Bloom Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas"),
     "Osmium Ring Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgbh"),
     "Palladium Ring Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgbh"),
-    "Pink Parfait Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "frgmw"),
     "Platinum Ring Event (1)": ("Bresha", "Fake", "Fixed", "Fragment", "Fragment", "frgbh"),
-    "Priceless Gift Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Quiz Rank: Colonel Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Quiz Rank: General Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Quiz Rank: Lieutenant Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
@@ -775,30 +783,33 @@ location_trait_data_table = {
     "Rossweisse Skyblossom Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas"),
     "Sarge's Last Light Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgvp"),
     "Schwertleite's Flower Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas"),
-    "Scorching Firestone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
-    "Selfish Pancake Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
     "Serendipity: ???AF - Anti-grav Jump": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Bargain Hunter": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Battlemania": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Casino Ticket": ("Casino", "ScrEvent"),
-    "Serendipity: ???AF - Chocobo Music": ("FragmentSkill", "ScrEvent"),
-    "Serendipity: ???AF - Encounter Master": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Chaos Crystal": ("Fragment", "ScrEvent"),
+    "Serendipity: ???AF - Chocobo Music (Cocoon)": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Chocobo Music (Crazy)": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Chocobo Music (Pulse)": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Chocobo Music (Race)": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Chocochick Down": ("Fragment", "ScrEvent"),
+    "Serendipity: ???AF - Encounter Master (Less)": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Encounter Master (More)": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Eyes of the Goddess": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Field Killer": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Haggler": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Lucky Coin": ("Fragment", "Missable", "ScrEvent"),
     "Serendipity: ???AF - Map of Serendipity": ("Map", "ScrEvent"),
     "Serendipity: ???AF - Mobile Mog": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Mog's Manifestation": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Monster Collector": ("FragmentSkill", "ScrEvent"),
     "Serendipity: ???AF - Paradox Scope (Skill)": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Priceless Gift": ("Fragment", "ScrEvent"),
     "Serendipity: ???AF - Rolling in CP": ("FragmentSkill", "ScrEvent"),
+    "Serendipity: ???AF - Setzer's Dice": ("Fragment", "ScrEvent"),
     "Serendipity: ???AF - Temptation Plaza Inside": ("GateSeal"),
     "Serendipity: ???AF - Temptation Plaza Outside": (),
-    "Serendipity: ???AF - Wild Artefact In Shop": ("Fixed", "Wild"),
-    "Setzer's Dice Event (1)": ("Fake", "Fixed", "Fragment", "Fragment"),
     "Siegrune's Spiritbloom Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas"),
-    "Sparkling Runestone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
-    "Spinning Moonstone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
     "Start Adamantite Ring Quest Event (1)": ("Fake"),
     "Start Anima Miseria Quest Event (1)": ("Fake"),
     "Start Ars Symphonica Quest Event (1)": ("Fake"),
@@ -842,13 +853,7 @@ location_trait_data_table = {
     "Sunleth Waterscape: 400AF - Miniflan Fragment": ("Fragment", "ScrEvent"),
     "Sunleth Waterscape: 900AF - Transcript: Mog's Marvelous Flan Plan": ("Missable", "Paradox", "ScrEvent"),
     "Sword of Lachesis Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Yaschas1x"),
-    "Teatime Mont Blanc Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
-    "Temulous Muffin Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba400", "Oerba400", "frgmw"),
-    "Thrilling Milestone Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba300", "Oerba300", "frgmw"),
     "Thunder's Last Light Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgvp"),
-    "Time's Coral Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba200", "frgmw"),
-    "Time's Shell Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba200", "frgmw"),
-    "Time's Stardust Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "Oerba200", "frgmw"),
     "Top Floor Access Key Event (1)": ("AugustaKey", "Fake", "Fixed", "SideKey", "SideKey"),
     "Twilight Fragment Alpha Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgmb", "frgvp"),
     "Twilight Fragment Beta Event (1)": ("Fake", "Fixed", "Fragment", "Fragment", "frgmb", "frgvp"),
@@ -1064,7 +1069,7 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra Southwest reveal": rule_data_list[1],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra Southeast throw": rule_data_list[4],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra Northwest alcove": rule_data_list[0],
-    "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra Raised area": rule_data_list[15],
+    "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra Raised area": rule_data_list[19],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra West alcove": rule_data_list[0],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra Northeast junction reveal": rule_data_list[1],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Pass of Paddra East alcove": rule_data_list[0],
@@ -1076,35 +1081,55 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Paddreaean Archaeopolis Statue slopes": rule_data_list[0],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Paddreaean Archaeopolis Plaza Southeast": rule_data_list[0],
     "Yaschas Massif: 10AF/1XAF/110AF/100AF - Paddreaean Archaeopolis Plaza Northeast": rule_data_list[1],
-    "Oerba: 200AF - Village Proper Fragment On top of building": rule_data_list[19],
+    "Oerba: 200AF - Village Proper Fragment On top of building": rule_data_list[20],
     "Oerba: 200AF - The Ashensand Fragment Near Entry": rule_data_list[1],
     "Oerba: 200AF - Village Proper Wild Artefact West Throw": rule_data_list[4],
     "Oerba: 200AF - Village Proper Bhakti's House": rule_data_list[1],
     "Oerba: 200AF - Artefact of Origins": rule_data_list[1],
+    "Oerba: 200AF - Time's Stardust": rule_data_list[1],
+    "Oerba: 200AF - Time's Shell": rule_data_list[1],
+    "Oerba: 200AF - Time's Coral": rule_data_list[1],
     "Oerba: 300AF - Village Proper West Throw": rule_data_list[4],
     "Oerba: 300AF - Village Proper Central Throw": rule_data_list[4],
+    "Oerba: 300AF - Village Proper West Rift (1)": rule_data_list[0],
+    "Oerba: 300AF - Village Proper Southeast Rift": rule_data_list[0],
+    "Oerba: 300AF - Village Proper Northeast Rift": rule_data_list[0],
+    "Oerba: 300AF - Village Proper Billboard Rift": rule_data_list[0],
+    "Oerba: 300AF - Village Proper Northwest Hidden Rift": rule_data_list[1],
+    "Oerba: 300AF - Ashensand Hidden Rift": rule_data_list[1],
+    "Oerba: 300AF - Village Proper Gate Rift": rule_data_list[21],
+    "Oerba: 300AF - Village Proper Near Tree Rift": rule_data_list[0],
+    "Oerba: 300AF - Village Entrance Rift": rule_data_list[22],
     "Oerba: 400AF - Village Proper Branches Throw near beach": rule_data_list[4],
     "Oerba: 400AF - The Ashensand Far east shore": rule_data_list[1],
     "Oerba: 400AF - The Ashensand East Shoreline": rule_data_list[1],
     "Oerba: 400AF - The Ashensand Village entrance": rule_data_list[0],
     "Oerba: 400AF - The Ashensand Fragment West Shoreline": rule_data_list[1],
-    "Oerba: 200AF/300AF/400AF - Village Proper West Alcove": rule_data_list[20],
-    "Oerba: 200AF/300AF/400AF - Village Proper Behind Central Building": rule_data_list[21],
-    "Oerba: 200AF/300AF/400AF - Village Proper Between trees": rule_data_list[21],
+    "Oerba: 400AF - Village Proper Central Rift": rule_data_list[0],
+    "Oerba: 400AF - Village Proper South Rift": rule_data_list[0],
+    "Oerba: 400AF - Ashensand Shoreline Rift": rule_data_list[0],
+    "Oerba: 400AF - Village Proper North Rift": rule_data_list[0],
+    "Oerba: 400AF - Village Proper West Rift (2)": rule_data_list[0],
+    "Oerba: 400AF - Deserted Schoolhouse Hiden Rift": rule_data_list[1],
+    "Oerba: 400AF - Village Proper Hidden Rift in building": rule_data_list[1],
+    "Oerba: 400AF - Ashensand Rift near stairs": rule_data_list[23],
+    "Oerba: 200AF/300AF/400AF - Village Proper West Alcove": rule_data_list[24],
+    "Oerba: 200AF/300AF/400AF - Village Proper Behind Central Building": rule_data_list[25],
+    "Oerba: 200AF/300AF/400AF - Village Proper Between trees": rule_data_list[25],
     "Oerba: 200AF/300AF/400AF - Village Proper Raise area south of beach stairs": rule_data_list[1],
-    "Oerba: 200AF/300AF/400AF - Village Proper West of beach stairs": rule_data_list[21],
-    "Oerba: 200AF/300AF/400AF - Village Proper Main road": rule_data_list[21],
-    "Oerba: 200AF/300AF/400AF - Village Proper Inside East building": rule_data_list[21],
-    "Oerba: 200AF/300AF/400AF - Deserted Schoolhouse Drop down": rule_data_list[22],
-    "Oerba: 200AF/300AF/400AF - Deserted Schoolhouse Entry": rule_data_list[21],
-    "Oerba: 200AF/300AF/400AF - The Ashensand On stairs": rule_data_list[21],
+    "Oerba: 200AF/300AF/400AF - Village Proper West of beach stairs": rule_data_list[25],
+    "Oerba: 200AF/300AF/400AF - Village Proper Main road": rule_data_list[25],
+    "Oerba: 200AF/300AF/400AF - Village Proper Inside East building": rule_data_list[25],
+    "Oerba: 200AF/300AF/400AF - Deserted Schoolhouse Drop down": rule_data_list[26],
+    "Oerba: 200AF/300AF/400AF - Deserted Schoolhouse Entry": rule_data_list[25],
+    "Oerba: 200AF/300AF/400AF - The Ashensand On stairs": rule_data_list[25],
     "Sunleth Waterscape: 300AF - Unlock Moogle Throw": rule_data_list[0],
     "Sunleth Waterscape: 300AF - Overgrown Forest Fragment Lower": rule_data_list[4],
     "Sunleth Waterscape: 300AF - Animal Trail Wild Artefact South east throw": rule_data_list[4],
     "Sunleth Waterscape: 300AF - Map of the Sunleth Waterscape": rule_data_list[0],
     "Sunleth Waterscape: 300AF - Combat Artefact": rule_data_list[1],
     "Sunleth Waterscape: 300AF - Thundering Artefact": rule_data_list[1],
-    "Sunleth Waterscape: 300AF - Mutantomato Fragment": rule_data_list[23],
+    "Sunleth Waterscape: 300AF - Mutantomato Fragment": rule_data_list[27],
     "Sunleth Waterscape: 400AF - Assembly Area Minflans": rule_data_list[1],
     "Sunleth Waterscape: 400AF - Assembly Area Graviton Core": rule_data_list[1],
     "Sunleth Waterscape: 400AF - Lapis Lazuli": rule_data_list[1],
@@ -1146,7 +1171,7 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Archylte Steppe: ???AF - Grave Ridge Top of Alcove": rule_data_list[0],
     "Archylte Steppe: ???AF - Grave Ridge Alcove reveal": rule_data_list[1],
     "Archylte Steppe: ???AF - Grave Ridge Southeast": rule_data_list[1],
-    "Archylte Steppe: ???AF - Grave Ridge On pillar": rule_data_list[24],
+    "Archylte Steppe: ???AF - Grave Ridge On pillar": rule_data_list[28],
     "Archylte Steppe: ???AF - Clearwater Marshes North alcove": rule_data_list[1],
     "Archylte Steppe: ???AF - Clearwater Marshes Central": rule_data_list[1],
     "Archylte Steppe: ???AF - Clearwater Marshes West": rule_data_list[1],
@@ -1155,7 +1180,7 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Archylte Steppe: ???AF - Azure Crystal": rule_data_list[1],
     "Archylte Steppe: ???AF - Forest Crystal": rule_data_list[1],
     "Archylte Steppe: ???AF - Amber Crystal": rule_data_list[1],
-    "Archylte Steppe: ???AF - Violet Crystal": rule_data_list[25],
+    "Archylte Steppe: ???AF - Violet Crystal": rule_data_list[29],
     "Archylte Steppe: ???AF - Rough Wool": rule_data_list[0],
     "Archylte Steppe: ???AF - Thick Wool": rule_data_list[0],
     "Archylte Steppe: ???AF - Fluffy Wool": rule_data_list[0],
@@ -1163,17 +1188,17 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Academia: 400AF - Alley near shop": rule_data_list[0],
     "Academia: 400AF - New Town Graviton Core near Zenobia": rule_data_list[1],
     "Academia: 400AF - Tower Artefact": rule_data_list[0],
-    "Academia: 400AF - Travel Guide: Bresha Ruins": rule_data_list[26],
-    "Academia: 400AF - Travel Guide: New Bodhum": rule_data_list[27],
-    "Academia: 400AF - Travel Guide: Yachas Massif": rule_data_list[28],
-    "Academia: 400AF - Travel Guide: Oerba": rule_data_list[29],
-    "Academia: 400AF - Travel Guide: Sunleth Waterscape": rule_data_list[30],
-    "Academia: 400AF - Travel Guide: Academia": rule_data_list[31],
-    "Academia: 400AF - Travel Guide: Augusta Tower": rule_data_list[32],
-    "Academia: 400AF - Travel Guide: Vile Peaks": rule_data_list[33],
-    "Academia: 400AF - Travel Guide: Archylte Steppe": rule_data_list[34],
-    "Academia: 400AF - Travel Guide: A Dying World": rule_data_list[35],
-    "Academia: 400AF - Academic Rank: Paradox Professor": rule_data_list[36],
+    "Academia: 400AF - Travel Guide: Bresha Ruins": rule_data_list[30],
+    "Academia: 400AF - Travel Guide: New Bodhum": rule_data_list[31],
+    "Academia: 400AF - Travel Guide: Yachas Massif": rule_data_list[32],
+    "Academia: 400AF - Travel Guide: Oerba": rule_data_list[33],
+    "Academia: 400AF - Travel Guide: Sunleth Waterscape": rule_data_list[34],
+    "Academia: 400AF - Travel Guide: Academia": rule_data_list[35],
+    "Academia: 400AF - Travel Guide: Augusta Tower": rule_data_list[36],
+    "Academia: 400AF - Travel Guide: Vile Peaks": rule_data_list[37],
+    "Academia: 400AF - Travel Guide: Archylte Steppe": rule_data_list[38],
+    "Academia: 400AF - Travel Guide: A Dying World": rule_data_list[39],
+    "Academia: 400AF - Academic Rank: Paradox Professor": rule_data_list[40],
     "Academia: 400AF - Zenobia Fragment": rule_data_list[0],
     "Academia: 4XXAF - Central Bridge West of Academy entrance": rule_data_list[0],
     "Academia: 4XXAF - Entrance inside desk": rule_data_list[4],
@@ -1193,7 +1218,7 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Academia: 4XXAF - Brain Blast Northwest Terminal (New Town) Round 1": rule_data_list[0],
     "Academia: 4XXAF - Brain Blast Northwest Terminal (New Town) Round 2": rule_data_list[0],
     "Academia: 4XXAF - Brain Blast Northwest Terminal (New Town) Round 3": rule_data_list[0],
-    "Academia: 4XXAF - Vagabond Artefact": rule_data_list[37],
+    "Academia: 4XXAF - Vagabond Artefact": rule_data_list[41],
     "Academia: 400AF/4XXAF - Central Bridge East jump": rule_data_list[0],
     "Academia: 400AF/4XXAF - Central Bridge Southwest": rule_data_list[0],
     "Academia: 400AF/4XXAF - Alley Central": rule_data_list[0],
@@ -1209,46 +1234,46 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Academia: 400AF/4XXAF - New Town North Upper": rule_data_list[0],
     "Academia: 4XXAF/400AF - Map of Academia": rule_data_list[0],
     "Academia: 500AF - Academia 500 Initial Platform East": rule_data_list[0],
-    "Academia: 500AF - Academia 500 West static platform": rule_data_list[38],
-    "Academia: 500AF - Academia 500 East initial platform": rule_data_list[38],
-    "Academia: 500AF - Academia 500 First central platform": rule_data_list[38],
-    "Academia: 500AF - Academia 500 Second half west drop platform": rule_data_list[38],
-    "Academia: 500AF - Academia 500 Second half east drop platform": rule_data_list[39],
-    "Academia: 500AF - Academia 500 Second half west platform": rule_data_list[40],
-    "Academia: 500AF - Academia 500 Second half east platform": rule_data_list[40],
-    "Academia: 500AF - Academia 500 Second half middle platform": rule_data_list[40],
-    "Academia: 500AF - Academia 500 Above first central platform": rule_data_list[38],
+    "Academia: 500AF - Academia 500 West static platform": rule_data_list[42],
+    "Academia: 500AF - Academia 500 East initial platform": rule_data_list[42],
+    "Academia: 500AF - Academia 500 First central platform": rule_data_list[42],
+    "Academia: 500AF - Academia 500 Second half west drop platform": rule_data_list[42],
+    "Academia: 500AF - Academia 500 Second half east drop platform": rule_data_list[43],
+    "Academia: 500AF - Academia 500 Second half west platform": rule_data_list[44],
+    "Academia: 500AF - Academia 500 Second half east platform": rule_data_list[44],
+    "Academia: 500AF - Academia 500 Second half middle platform": rule_data_list[44],
+    "Academia: 500AF - Academia 500 Above first central platform": rule_data_list[42],
     "Academia: 500AF - Academia 500 Initial platform": rule_data_list[0],
-    "Academia: 500AF - Academia 500 Final platform": rule_data_list[38],
-    "Academia: 500AF - Academia 500 Second half central platform": rule_data_list[38],
-    "Academia: 500AF - Amethyst and Luvulite Fragment": rule_data_list[38],
+    "Academia: 500AF - Academia 500 Final platform": rule_data_list[42],
+    "Academia: 500AF - Academia 500 Second half central platform": rule_data_list[42],
+    "Academia: 500AF - Amethyst and Luvulite Fragment": rule_data_list[42],
     "Augusta Tower: 200AF - 50th Floor Small Outer Ring Segment South": rule_data_list[0],
     "Augusta Tower: 200AF - 50th Floor Small Outer Ring Segment West": rule_data_list[0],
-    "Augusta Tower: 200AF - 50th Floor East Inner Ring North": rule_data_list[41],
-    "Augusta Tower: 200AF - 50th Floor Large Outer Ring Segment West": rule_data_list[41],
-    "Augusta Tower: 200AF - 50th Floor Large Outer Ring Segment South": rule_data_list[41],
-    "Augusta Tower: 200AF - 50th Floor Southeast Room Ceiling": rule_data_list[42],
+    "Augusta Tower: 200AF - 50th Floor East Inner Ring North": rule_data_list[45],
+    "Augusta Tower: 200AF - 50th Floor Large Outer Ring Segment West": rule_data_list[45],
+    "Augusta Tower: 200AF - 50th Floor Large Outer Ring Segment South": rule_data_list[45],
+    "Augusta Tower: 200AF - 50th Floor Southeast Room Ceiling": rule_data_list[46],
     "Augusta Tower: 200AF - 50th Floor West Inner Ring Wild Artefact": rule_data_list[0],
-    "Augusta Tower: 200AF - 51st Floor Inner Ring South": rule_data_list[43],
-    "Augusta Tower: 200AF - 51st Floor Outer Ring West South Throw": rule_data_list[44],
-    "Augusta Tower: 200AF - 51st Floor Outer Ring West Central Throw": rule_data_list[44],
-    "Augusta Tower: 200AF - 51st Floor Inner Ring North": rule_data_list[43],
-    "Augusta Tower: 200AF - 51st Floor East Throw": rule_data_list[44],
-    "Augusta Tower: 200AF - 52nd Floor Inner Ring East": rule_data_list[45],
-    "Augusta Tower: 200AF - 52nd Floor Middle Ring North": rule_data_list[45],
-    "Augusta Tower: 200AF - 52nd Floor Inner Ring West": rule_data_list[45],
-    "Augusta Tower: 200AF - 52nd Floor Outer Ring Northwest": rule_data_list[45],
-    "Augusta Tower: 200AF - 52nd Floor Outer Ring North Throw": rule_data_list[46],
-    "Augusta Tower: 200AF - 52nd Floor Outer Ring East Throw": rule_data_list[46],
-    "Augusta Tower: 200AF - 52nd Floor Middle Ring South": rule_data_list[45],
-    "Augusta Tower: 200AF - 52nd Floor Outer Ring South Throw": rule_data_list[46],
-    "Augusta Tower: 200AF - Top Floor": rule_data_list[47],
-    "Augusta Tower: 200AF - 49th Floor Outer Ring East": rule_data_list[48],
-    "Augusta Tower: 200AF - 49th Floor Outer Ring West Throw": rule_data_list[49],
-    "Augusta Tower: 200AF - 49th Floor Outer Ring Northeast Throw": rule_data_list[49],
-    "Augusta Tower: 200AF - Proto Fal'Cie Adam Fragment": rule_data_list[48],
-    "Augusta Tower: 200AF - Artefact of Rebirth": rule_data_list[47],
-    "Augusta Tower: 200AF - Access Key 13": rule_data_list[50],
+    "Augusta Tower: 200AF - 51st Floor Inner Ring South": rule_data_list[47],
+    "Augusta Tower: 200AF - 51st Floor Outer Ring West South Throw": rule_data_list[48],
+    "Augusta Tower: 200AF - 51st Floor Outer Ring West Central Throw": rule_data_list[48],
+    "Augusta Tower: 200AF - 51st Floor Inner Ring North": rule_data_list[47],
+    "Augusta Tower: 200AF - 51st Floor East Throw": rule_data_list[48],
+    "Augusta Tower: 200AF - 52nd Floor Inner Ring East": rule_data_list[49],
+    "Augusta Tower: 200AF - 52nd Floor Middle Ring North": rule_data_list[49],
+    "Augusta Tower: 200AF - 52nd Floor Inner Ring West": rule_data_list[49],
+    "Augusta Tower: 200AF - 52nd Floor Outer Ring Northwest": rule_data_list[49],
+    "Augusta Tower: 200AF - 52nd Floor Outer Ring North Throw": rule_data_list[50],
+    "Augusta Tower: 200AF - 52nd Floor Outer Ring East Throw": rule_data_list[50],
+    "Augusta Tower: 200AF - 52nd Floor Middle Ring South": rule_data_list[49],
+    "Augusta Tower: 200AF - 52nd Floor Outer Ring South Throw": rule_data_list[50],
+    "Augusta Tower: 200AF - Top Floor": rule_data_list[51],
+    "Augusta Tower: 200AF - 49th Floor Outer Ring East": rule_data_list[52],
+    "Augusta Tower: 200AF - 49th Floor Outer Ring West Throw": rule_data_list[53],
+    "Augusta Tower: 200AF - 49th Floor Outer Ring Northeast Throw": rule_data_list[53],
+    "Augusta Tower: 200AF - Proto Fal'Cie Adam Fragment": rule_data_list[52],
+    "Augusta Tower: 200AF - Artefact of Rebirth": rule_data_list[51],
+    "Augusta Tower: 200AF - Access Key 13": rule_data_list[54],
     "Augusta Tower: 200AF - Map of Augusta Tower": rule_data_list[0],
     "Augusta Tower: 300AF - 12th Floor Outer Ring East": rule_data_list[0],
     "Augusta Tower: 300AF - 12th Floor Inner Ring North": rule_data_list[0],
@@ -1258,15 +1283,15 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Augusta Tower: 300AF - 15th Floor Outer Ring South Throw": rule_data_list[4],
     "Augusta Tower: 300AF - 15th Floor North Throw": rule_data_list[4],
     "Augusta Tower: 300AF - 15th Floor Access Key 50": rule_data_list[0],
-    "Augusta Tower: 300AF - 13th Floor Southwest Throw": rule_data_list[51],
-    "Augusta Tower: 300AF - 13th Floor East Throw": rule_data_list[51],
-    "Augusta Tower: 300AF - 13th Floor Northwest": rule_data_list[52],
-    "Void Beyond - Throne of the Goddess Southwest": rule_data_list[53],
-    "Void Beyond - Throne of the Goddess North Ledge": rule_data_list[53],
-    "Void Beyond - Throne of the Goddess Southeast": rule_data_list[53],
-    "Void Beyond - Throne of the Goddess South Throw": rule_data_list[54],
-    "Void Beyond - Throne of the Goddess North Throw": rule_data_list[54],
-    "Void Beyond - Walk of Time Outer Ledge": rule_data_list[53],
+    "Augusta Tower: 300AF - 13th Floor Southwest Throw": rule_data_list[55],
+    "Augusta Tower: 300AF - 13th Floor East Throw": rule_data_list[55],
+    "Augusta Tower: 300AF - 13th Floor Northwest": rule_data_list[56],
+    "Void Beyond - Throne of the Goddess Southwest": rule_data_list[57],
+    "Void Beyond - Throne of the Goddess North Ledge": rule_data_list[57],
+    "Void Beyond - Throne of the Goddess Southeast": rule_data_list[57],
+    "Void Beyond - Throne of the Goddess South Throw": rule_data_list[58],
+    "Void Beyond - Throne of the Goddess North Throw": rule_data_list[58],
+    "Void Beyond - Walk of Time Outer Ledge": rule_data_list[57],
     "Void Beyond - Etro's Sorrow": rule_data_list[1],
     "Void Beyond - Pulse's Resolution": rule_data_list[1],
     "Void Beyond - Lindzei's Desire": rule_data_list[1],
@@ -1276,20 +1301,28 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Serendipity: ???AF - Casino Ticket": rule_data_list[0],
     "Serendipity: ???AF - Temptation Plaza Outside": rule_data_list[0],
     "Serendipity: ???AF - Temptation Plaza Inside": rule_data_list[0],
-    "Serendipity: ???AF - Wild Artefact In Shop": rule_data_list[0],
-    "Serendipity: ???AF - Mog's Manifestation": rule_data_list[55],
-    "Serendipity: ???AF - Bargain Hunter": rule_data_list[56],
-    "Serendipity: ???AF - Haggler": rule_data_list[57],
-    "Serendipity: ???AF - Chocobo Music": rule_data_list[58],
-    "Serendipity: ???AF - Anti-grav Jump": rule_data_list[59],
-    "Serendipity: ???AF - Paradox Scope (Skill)": rule_data_list[60],
-    "Serendipity: ???AF - Rolling in CP": rule_data_list[61],
-    "Serendipity: ???AF - Mobile Mog": rule_data_list[62],
-    "Serendipity: ???AF - Monster Collector": rule_data_list[63],
-    "Serendipity: ???AF - Encounter Master": rule_data_list[64],
-    "Serendipity: ???AF - Battlemania": rule_data_list[65],
-    "Serendipity: ???AF - Field Killer": rule_data_list[66],
-    "Serendipity: ???AF - Eyes of the Goddess": rule_data_list[67],
+    "Serendipity: ???AF - Lucky Coin": rule_data_list[0],
+    "Serendipity: ???AF - Chocochick Down": rule_data_list[0],
+    "Serendipity: ???AF - Priceless Gift": rule_data_list[0],
+    "Serendipity: ???AF - Chaos Crystal": rule_data_list[0],
+    "Serendipity: ???AF - Setzer's Dice": rule_data_list[0],
+    "Serendipity: ???AF - Mog's Manifestation": rule_data_list[60],
+    "Serendipity: ???AF - Bargain Hunter": rule_data_list[61],
+    "Serendipity: ???AF - Haggler": rule_data_list[62],
+    "Serendipity: ???AF - Chocobo Music (Cocoon)": rule_data_list[63],
+    "Serendipity: ???AF - Chocobo Music (Pulse)": rule_data_list[63],
+    "Serendipity: ???AF - Chocobo Music (Crazy)": rule_data_list[63],
+    "Serendipity: ???AF - Chocobo Music (Race)": rule_data_list[63],
+    "Serendipity: ???AF - Anti-grav Jump": rule_data_list[64],
+    "Serendipity: ???AF - Paradox Scope (Skill)": rule_data_list[65],
+    "Serendipity: ???AF - Rolling in CP": rule_data_list[66],
+    "Serendipity: ???AF - Mobile Mog": rule_data_list[67],
+    "Serendipity: ???AF - Monster Collector": rule_data_list[68],
+    "Serendipity: ???AF - Encounter Master (More)": rule_data_list[69],
+    "Serendipity: ???AF - Encounter Master (Less)": rule_data_list[69],
+    "Serendipity: ???AF - Battlemania": rule_data_list[70],
+    "Serendipity: ???AF - Field Killer": rule_data_list[71],
+    "Serendipity: ???AF - Eyes of the Goddess": rule_data_list[72],
     "A Dying World: 700AF - Abyssal Fissure Northwest": rule_data_list[1],
     "A Dying World: 700AF - Abyssal Fissure Southwest debris": rule_data_list[3],
     "A Dying World: 700AF - Abyssal Fissure West Alcove": rule_data_list[3],
@@ -1326,14 +1359,14 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Vile Peaks: 200AF/10AF - Another Man's Treasure West alcove": rule_data_list[1],
     "Vile Peaks: 200AF/10AF - Another Man's Treasure West": rule_data_list[0],
     "Valhalla: ???AF - Paradox Scope": rule_data_list[0],
-    "Archylte Steppe: ???AF - Transcript: A Giant Mistake": rule_data_list[68],
-    "Oerba: 900AF - Transcript: Vanille's Truth": rule_data_list[69],
-    "Sunleth Waterscape: 900AF - Transcript: Mog's Marvelous Flan Plan": rule_data_list[70],
-    "Augusta Tower: 900AF - Transcript: Test Subjects": rule_data_list[71],
-    "Academia: 4XXAF - Transcript: The Future Is Hope": rule_data_list[72],
-    "New Bodhum: 900AF - Transcript: Beneath a Timeless Sky": rule_data_list[73],
-    "A Dying World: ???AF - Transcript: Heir to Chaos": rule_data_list[74],
-    "New Bodhum: 3AF - Transcript: Fate and Freedom": rule_data_list[73],
+    "Archylte Steppe: ???AF - Transcript: A Giant Mistake": rule_data_list[73],
+    "Oerba: 900AF - Transcript: Vanille's Truth": rule_data_list[74],
+    "Sunleth Waterscape: 900AF - Transcript: Mog's Marvelous Flan Plan": rule_data_list[75],
+    "Augusta Tower: 900AF - Transcript: Test Subjects": rule_data_list[76],
+    "Academia: 4XXAF - Transcript: The Future Is Hope": rule_data_list[77],
+    "New Bodhum: 900AF - Transcript: Beneath a Timeless Sky": rule_data_list[78],
+    "A Dying World: ???AF - Transcript: Heir to Chaos": rule_data_list[79],
+    "New Bodhum: 3AF - Transcript: Fate and Freedom": rule_data_list[78],
     "Bresha Ruins: 5AF - Progressive Shop Level (1)": rule_data_list[0],
     "Yaschas Massif: 10AF - Progressive Shop Level (2)": rule_data_list[0],
     "Oerba: 200AF - Progressive Shop Level (3)": rule_data_list[0],
@@ -1345,226 +1378,201 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "A Dying World: 700AF - Progressive Shop Level (9)": rule_data_list[0],
     "Academia: 500AF - Progressive Shop Level (10)": rule_data_list[0],
     "Valhalla: ???AF - Progressive Shop Level (11)": rule_data_list[0],
-    "Academia: 4XXAF - Central Bridge Gate Search Item (1)": rule_data_list[75],
-    "Academia: 4XXAF - Central Bridge Gate Search Item (2)": rule_data_list[75],
-    "Academia: 4XXAF - Grand Avenue Search Item (1)": rule_data_list[75],
-    "Academia: 4XXAF - Grand Avenue Search Item (2)": rule_data_list[75],
-    "Academia: 4XXAF - Grand Avenue Search Item (3)": rule_data_list[75],
-    "Academia: 4XXAF - New Town Search Item (1)": rule_data_list[75],
-    "Academia: 4XXAF - New Town Search Item (2)": rule_data_list[75],
-    "Academia: 4XXAF - Research Facility Search Item (1)": rule_data_list[75],
-    "Academia: 4XXAF - Research Facility Search Item (2)": rule_data_list[75],
-    "Academia: 4XXAF - Research Facility Projector Search Item (1)": rule_data_list[75],
-    "Academia: 4XXAF - Research Facility Projector Search Item (2)": rule_data_list[75],
-    "Bresha Ruins: 100AF/5AF/300AF - Echoes of the Past Search Item (1)": rule_data_list[75],
-    "Bresha Ruins: 100AF/5AF/300AF - Echoes of the Past Search Item (2)": rule_data_list[75],
-    "Bresha Ruins: 5AF - Excavation Site Atlas' Hand Search Item": rule_data_list[75],
-    "Coliseum: ???AF - Coliseum Search Item (1)": rule_data_list[75],
-    "Coliseum: ???AF - Coliseum Search Item (2)": rule_data_list[75],
-    "Coliseum: ???AF - Coliseum Search Item (3)": rule_data_list[75],
-    "Coliseum: ???AF - Coliseum Search Item (4)": rule_data_list[75],
-    "Coliseum: ???AF - Coliseum Search Item (5)": rule_data_list[75],
-    "Coliseum: ???AF - Coliseum Search Item (6)": rule_data_list[75],
-    "A Dying World: 700AF - Beaten Path Search Item (1)": rule_data_list[75],
-    "A Dying World: 700AF - Beaten Path Search Item (2)": rule_data_list[75],
-    "A Dying World: 700AF - Beaten Path Search Item (3)": rule_data_list[75],
-    "A Dying World: 700AF - The Dead Sands Search Item (1)": rule_data_list[75],
-    "A Dying World: 700AF - The Dead Sands Search Item (2)": rule_data_list[75],
-    "A Dying World: 700AF - The Dead Sands Search Item (3)": rule_data_list[75],
-    "A Dying World: 700AF - The Border Search Item (1)": rule_data_list[75],
-    "A Dying World: 700AF - The Border Search Item (2)": rule_data_list[75],
-    "A Dying World: 700AF - Abyssal Fissure Search Item (1)": rule_data_list[75],
-    "A Dying World: 700AF - Abyssal Fissure Search Item (2)": rule_data_list[75],
-    "A Dying World: 700AF - The Black Sands Chocolina Search Item (1)": rule_data_list[75],
-    "A Dying World: 700AF - The Black Sands Chocolina Search Item (2)": rule_data_list[75],
-    "A Dying World: 700AF - The Black Sands Chocolina Search Item (3)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Plains of Eternity Flower Patch Search Item (1)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Plains of Eternity Flower Patch Search Item (2)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Clearwater Marshes Lake Search Item": rule_data_list[75],
-    "Archylte Steppe: ???AF - Nomad Camp Search Item (1)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Nomad Camp Search Item (2)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Plains of Eternity Search Item (1)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Plains of Eternity Search Item (2)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Grave Ridge Search Item (1)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Grave Ridge Search Item (2)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Grave Ridge Search Item (3)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Clearwater Marshes Search Item (1)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Clearwater Marshes Search Item (2)": rule_data_list[75],
-    "Archylte Steppe: ???AF - Clearwater Marshes Search Item (3)": rule_data_list[75],
-    "Augusta Tower: 200AF - Augusta 200 Search Item (1)": rule_data_list[75],
-    "Augusta Tower: 200AF - Augusta 200 Search Item (2)": rule_data_list[75],
-    "Augusta Tower: 300AF - 12th Floor Search Item (1)": rule_data_list[75],
-    "Augusta Tower: 300AF - 12th Floor Search Item (2)": rule_data_list[75],
-    "Augusta Tower: 300AF - 14th Floor Search Item (1)": rule_data_list[75],
-    "Augusta Tower: 300AF - 14th Floor Search Item (2)": rule_data_list[75],
-    "Augusta Tower: 300AF - 15th Floor Search Item (1)": rule_data_list[75],
-    "Augusta Tower: 300AF - 15th Floor Search Item (2)": rule_data_list[75],
-    "Augusta Tower: 300AF - 13th Floor Search Item (1)": rule_data_list[76],
-    "Augusta Tower: 300AF - 13th Floor Search Item (2)": rule_data_list[76],
-    "Oerba: 200AF - Village Proper Search Item (1)": rule_data_list[75],
-    "Oerba: 200AF - Village Proper Search Item (2)": rule_data_list[75],
-    "Oerba: 200AF - Ashensand Search Item (1)": rule_data_list[75],
-    "Oerba: 200AF - Ashensand Search Item (2)": rule_data_list[75],
-    "Oerba: 200AF - Village Proper Tree Search Item": rule_data_list[75],
-    "Yaschas Massif: 10AF - Pass of Paddra Search Item (1)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Pass of Paddra Search Item (2)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Pass of Paddra Chasm Near Chocolina Search Item (1)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Pass of Paddra Chasm Near Chocolina Search Item (2)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (1)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (2)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (3)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Near Fragment Search Item (1)": rule_data_list[75],
-    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Near Fragment Search Item (2)": rule_data_list[75],
-    "Yaschas Massif: 1XAF - Paddreaean Archaeopolis Top Search Item (1)": rule_data_list[75],
-    "Yaschas Massif: 1XAF - Paddreaean Archaeopolis Top Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - NORA House Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - NORA House Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - Town Square Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - Town Square Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - Winding Way Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - Winding Way Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (3)": rule_data_list[75],
-    "New Bodhum: 3AF - Tidal Shallows Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - Tidal Shallows Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - NORA House Roof Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - NORA House Roof Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - Pier Search Item (1)": rule_data_list[75],
-    "New Bodhum: 3AF - Pier Search Item (2)": rule_data_list[75],
-    "New Bodhum: 3AF - Pier Search Item (3)": rule_data_list[75],
-    "New Bodhum: 700AF - Town Square Search Item (3)": rule_data_list[75],
-    "New Bodhum: 700AF - Town Square Search Item (4)": rule_data_list[75],
-    "New Bodhum: 700AF - Town Square Search Item (5)": rule_data_list[75],
-    "New Bodhum: 700AF - Town Square Search Item (6)": rule_data_list[75],
-    "New Bodhum: 700AF - Town Square Search Item (7)": rule_data_list[75],
-    "New Bodhum: 700AF - Town Square Search Item (8)": rule_data_list[75],
-    "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (1)": rule_data_list[75],
-    "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (2)": rule_data_list[75],
-    "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (3)": rule_data_list[75],
-    "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (1)": rule_data_list[75],
-    "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (2)": rule_data_list[75],
-    "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (3)": rule_data_list[75],
-    "Void Beyond - Throne of the Goddess Search Item (1)": rule_data_list[77],
-    "Void Beyond - Throne of the Goddess Search Item (2)": rule_data_list[77],
-    "Vile Peaks: 10AF - Dismal Dunescape Search Item (1)": rule_data_list[75],
-    "Vile Peaks: 10AF - Dismal Dunescape Search Item (2)": rule_data_list[75],
-    "Vile Peaks: 10AF - Wrack and Ruin Search Item (1)": rule_data_list[75],
-    "Vile Peaks: 10AF - Wrack and Ruin Search Item (2)": rule_data_list[75],
-    "Vile Peaks: 200AF - Another Man's Treasure Search Item (1)": rule_data_list[75],
-    "Vile Peaks: 200AF - Another Man's Treasure Search Item (2)": rule_data_list[75],
-    "Vile Peaks: 200AF - Another Man's Treasure Search Item (3)": rule_data_list[75],
+    "Academia: 4XXAF - Central Bridge Gate Search Item (1)": rule_data_list[80],
+    "Academia: 4XXAF - Central Bridge Gate Search Item (2)": rule_data_list[80],
+    "Academia: 4XXAF - Grand Avenue Search Item (1)": rule_data_list[80],
+    "Academia: 4XXAF - Grand Avenue Search Item (2)": rule_data_list[80],
+    "Academia: 4XXAF - Grand Avenue Search Item (3)": rule_data_list[80],
+    "Academia: 4XXAF - New Town Search Item (1)": rule_data_list[80],
+    "Academia: 4XXAF - New Town Search Item (2)": rule_data_list[80],
+    "Academia: 4XXAF - Research Facility Search Item (1)": rule_data_list[80],
+    "Academia: 4XXAF - Research Facility Search Item (2)": rule_data_list[80],
+    "Academia: 4XXAF - Research Facility Projector Search Item (1)": rule_data_list[80],
+    "Academia: 4XXAF - Research Facility Projector Search Item (2)": rule_data_list[80],
+    "Bresha Ruins: 100AF/5AF/300AF - Echoes of the Past Search Item (1)": rule_data_list[80],
+    "Bresha Ruins: 100AF/5AF/300AF - Echoes of the Past Search Item (2)": rule_data_list[80],
+    "Bresha Ruins: 5AF - Excavation Site Atlas' Hand Search Item": rule_data_list[80],
+    "Coliseum: ???AF - Coliseum Search Item (1)": rule_data_list[80],
+    "Coliseum: ???AF - Coliseum Search Item (2)": rule_data_list[80],
+    "Coliseum: ???AF - Coliseum Search Item (3)": rule_data_list[80],
+    "Coliseum: ???AF - Coliseum Search Item (4)": rule_data_list[80],
+    "Coliseum: ???AF - Coliseum Search Item (5)": rule_data_list[80],
+    "Coliseum: ???AF - Coliseum Search Item (6)": rule_data_list[80],
+    "A Dying World: 700AF - Beaten Path Search Item (1)": rule_data_list[80],
+    "A Dying World: 700AF - Beaten Path Search Item (2)": rule_data_list[80],
+    "A Dying World: 700AF - Beaten Path Search Item (3)": rule_data_list[80],
+    "A Dying World: 700AF - The Dead Sands Search Item (1)": rule_data_list[80],
+    "A Dying World: 700AF - The Dead Sands Search Item (2)": rule_data_list[80],
+    "A Dying World: 700AF - The Dead Sands Search Item (3)": rule_data_list[80],
+    "A Dying World: 700AF - The Border Search Item (1)": rule_data_list[80],
+    "A Dying World: 700AF - The Border Search Item (2)": rule_data_list[80],
+    "A Dying World: 700AF - Abyssal Fissure Search Item (1)": rule_data_list[80],
+    "A Dying World: 700AF - Abyssal Fissure Search Item (2)": rule_data_list[80],
+    "A Dying World: 700AF - The Black Sands Chocolina Search Item (1)": rule_data_list[80],
+    "A Dying World: 700AF - The Black Sands Chocolina Search Item (2)": rule_data_list[80],
+    "A Dying World: 700AF - The Black Sands Chocolina Search Item (3)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Plains of Eternity Flower Patch Search Item (1)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Plains of Eternity Flower Patch Search Item (2)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Clearwater Marshes Lake Search Item": rule_data_list[80],
+    "Archylte Steppe: ???AF - Nomad Camp Search Item (1)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Nomad Camp Search Item (2)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Plains of Eternity Search Item (1)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Plains of Eternity Search Item (2)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Grave Ridge Search Item (1)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Grave Ridge Search Item (2)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Grave Ridge Search Item (3)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Clearwater Marshes Search Item (1)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Clearwater Marshes Search Item (2)": rule_data_list[80],
+    "Archylte Steppe: ???AF - Clearwater Marshes Search Item (3)": rule_data_list[80],
+    "Augusta Tower: 200AF - Augusta 200 Search Item (1)": rule_data_list[80],
+    "Augusta Tower: 200AF - Augusta 200 Search Item (2)": rule_data_list[80],
+    "Augusta Tower: 300AF - 12th Floor Search Item (1)": rule_data_list[80],
+    "Augusta Tower: 300AF - 12th Floor Search Item (2)": rule_data_list[80],
+    "Augusta Tower: 300AF - 14th Floor Search Item (1)": rule_data_list[80],
+    "Augusta Tower: 300AF - 14th Floor Search Item (2)": rule_data_list[80],
+    "Augusta Tower: 300AF - 15th Floor Search Item (1)": rule_data_list[80],
+    "Augusta Tower: 300AF - 15th Floor Search Item (2)": rule_data_list[80],
+    "Augusta Tower: 300AF - 13th Floor Search Item (1)": rule_data_list[81],
+    "Augusta Tower: 300AF - 13th Floor Search Item (2)": rule_data_list[81],
+    "Oerba: 200AF - Village Proper Search Item (1)": rule_data_list[80],
+    "Oerba: 200AF - Village Proper Search Item (2)": rule_data_list[80],
+    "Oerba: 200AF - Ashensand Search Item (1)": rule_data_list[80],
+    "Oerba: 200AF - Ashensand Search Item (2)": rule_data_list[80],
+    "Oerba: 200AF - Village Proper Tree Search Item": rule_data_list[80],
+    "Yaschas Massif: 10AF - Pass of Paddra Search Item (1)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Pass of Paddra Search Item (2)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Pass of Paddra Chasm Near Chocolina Search Item (1)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Pass of Paddra Chasm Near Chocolina Search Item (2)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (1)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (2)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Search Item (3)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Near Fragment Search Item (1)": rule_data_list[80],
+    "Yaschas Massif: 10AF - Paddreaean Archaeopolis Near Fragment Search Item (2)": rule_data_list[80],
+    "Yaschas Massif: 1XAF - Paddreaean Archaeopolis Top Search Item (1)": rule_data_list[80],
+    "Yaschas Massif: 1XAF - Paddreaean Archaeopolis Top Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - NORA House Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - NORA House Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - Town Square Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - Town Square Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - Winding Way Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - Winding Way Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - Meteorite Impact Site Gate Search Item (3)": rule_data_list[80],
+    "New Bodhum: 3AF - Tidal Shallows Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - Tidal Shallows Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - NORA House Roof Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - NORA House Roof Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - Pier Search Item (1)": rule_data_list[80],
+    "New Bodhum: 3AF - Pier Search Item (2)": rule_data_list[80],
+    "New Bodhum: 3AF - Pier Search Item (3)": rule_data_list[80],
+    "New Bodhum: 700AF - Town Square Search Item (3)": rule_data_list[80],
+    "New Bodhum: 700AF - Town Square Search Item (4)": rule_data_list[80],
+    "New Bodhum: 700AF - Town Square Search Item (5)": rule_data_list[80],
+    "New Bodhum: 700AF - Town Square Search Item (6)": rule_data_list[80],
+    "New Bodhum: 700AF - Town Square Search Item (7)": rule_data_list[80],
+    "New Bodhum: 700AF - Town Square Search Item (8)": rule_data_list[80],
+    "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (1)": rule_data_list[80],
+    "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (2)": rule_data_list[80],
+    "Sunleth Waterscape: 300AF - Animal Trail or Generic Sunleth Search Item (3)": rule_data_list[80],
+    "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (1)": rule_data_list[80],
+    "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (2)": rule_data_list[80],
+    "Sunleth Waterscape: 300AF - Animal Trail North Miniflan Search Item (3)": rule_data_list[80],
+    "Void Beyond - Throne of the Goddess Search Item (1)": rule_data_list[82],
+    "Void Beyond - Throne of the Goddess Search Item (2)": rule_data_list[82],
+    "Vile Peaks: 10AF - Dismal Dunescape Search Item (1)": rule_data_list[80],
+    "Vile Peaks: 10AF - Dismal Dunescape Search Item (2)": rule_data_list[80],
+    "Vile Peaks: 10AF - Wrack and Ruin Search Item (1)": rule_data_list[80],
+    "Vile Peaks: 10AF - Wrack and Ruin Search Item (2)": rule_data_list[80],
+    "Vile Peaks: 200AF - Another Man's Treasure Search Item (1)": rule_data_list[80],
+    "Vile Peaks: 200AF - Another Man's Treasure Search Item (2)": rule_data_list[80],
+    "Vile Peaks: 200AF - Another Man's Treasure Search Item (3)": rule_data_list[80],
     "Starting Area Unlocked Event (1)": rule_data_list[0],
     "Defeat Gogmagog Alpha Event (1)": rule_data_list[0],
     "Defeat Gogmagog Beta Event (1)": rule_data_list[0],
-    "Access Key 51 Event (1)": rule_data_list[41],
-    "Access Key 52 Event (1)": rule_data_list[43],
-    "Top Floor Access Key Event (1)": rule_data_list[45],
-    "Mutantomato Weakened Event (1)": rule_data_list[78],
-    "Defeat Mutantomato Event (1)": rule_data_list[79],
+    "Access Key 51 Event (1)": rule_data_list[45],
+    "Access Key 52 Event (1)": rule_data_list[47],
+    "Top Floor Access Key Event (1)": rule_data_list[49],
+    "Mutantomato Weakened Event (1)": rule_data_list[83],
+    "Defeat Mutantomato Event (1)": rule_data_list[84],
     "Weaken Atlas Event (1)": rule_data_list[0],
     "Defeat Atlas (Weakened) Event (1)": rule_data_list[8],
-    "Restoration Artefact exchange Event (1)": rule_data_list[80],
-    "Sunleth Mysterious Artefact Event (1)": rule_data_list[81],
+    "Restoration Artefact exchange Event (1)": rule_data_list[85],
+    "Sunleth Mysterious Artefact Event (1)": rule_data_list[86],
     "Defeat Aloeidai Event (1)": rule_data_list[0],
     "Defeat Caius (Oerba) Event (1)": rule_data_list[1],
-    "Defeat Faeryl Event (1)": rule_data_list[82],
+    "Defeat Faeryl Event (1)": rule_data_list[87],
     "Defeat Zenobia Event (1)": rule_data_list[0],
-    "Defeat Proto Fal'Cie Adam Event (1)": rule_data_list[47],
+    "Defeat Proto Fal'Cie Adam Event (1)": rule_data_list[51],
     "Defeat Caius (Void Beyond) Event (1)": rule_data_list[1],
     "Defeat Gogmagog Gamma Event (1)": rule_data_list[1],
     "Defeat Pacos Amethyst/Luvulite Event (1)": rule_data_list[0],
     "Defeat Kalavinka Event (1)": rule_data_list[11],
-    "Defeat Ugallu Event (1)": rule_data_list[83],
+    "Defeat Ugallu Event (1)": rule_data_list[88],
     "Defeat Gorgyra Event (1)": rule_data_list[0],
-    "Illusionary Artefact exchange Event (1)": rule_data_list[84],
+    "Illusionary Artefact exchange Event (1)": rule_data_list[89],
     "Yaschas Mysterious Artefact Event (1)": rule_data_list[1],
-    "Heart Prism Event (1)": rule_data_list[85],
+    "Heart Prism Event (1)": rule_data_list[90],
     "Ghast Fragment Event (1)": rule_data_list[0],
-    "Unio Mystica Event (1)": rule_data_list[86],
-    "Start Ars Symphonica Quest Event (1)": rule_data_list[87],
-    "Ars Symphonica Event (1)": rule_data_list[88],
-    "Vita Lyrica Event (1)": rule_data_list[89],
-    "Start Anima Miseria Quest Event (1)": rule_data_list[90],
-    "Anima Miseria Event (1)": rule_data_list[91],
+    "Unio Mystica Event (1)": rule_data_list[91],
+    "Start Ars Symphonica Quest Event (1)": rule_data_list[92],
+    "Ars Symphonica Event (1)": rule_data_list[93],
+    "Vita Lyrica Event (1)": rule_data_list[94],
+    "Start Anima Miseria Quest Event (1)": rule_data_list[95],
+    "Anima Miseria Event (1)": rule_data_list[96],
     "Kalavinka Fragment Event (1)": rule_data_list[11],
     "Rhuthenium Ring Event (1)": rule_data_list[0],
-    "Start Rhodium Ring Event (1)": rule_data_list[92],
-    "Rhodium Ring Event (1)": rule_data_list[93],
-    "Palladium Ring Event (1)": rule_data_list[94],
-    "Osmium Ring Event (1)": rule_data_list[95],
-    "Start Adamantite Ring Quest Event (1)": rule_data_list[96],
-    "Adamantite Ring Event (1)": rule_data_list[97],
-    "Platinum Ring Event (1)": rule_data_list[98],
-    "Mythril Ring Event (1)": rule_data_list[99],
-    "Iridium Ring Event (1)": rule_data_list[100],
-    "Control Device Password 2 Event (1)": rule_data_list[101],
-    "Misery's Bead Event (1)": rule_data_list[102],
-    "Amur's Sphere Event (1)": rule_data_list[103],
-    "Innocence's Sacred Sphere Event (1)": rule_data_list[104],
-    "Sword of Lachesis Event (1)": rule_data_list[105],
+    "Start Rhodium Ring Event (1)": rule_data_list[97],
+    "Rhodium Ring Event (1)": rule_data_list[98],
+    "Palladium Ring Event (1)": rule_data_list[99],
+    "Osmium Ring Event (1)": rule_data_list[100],
+    "Start Adamantite Ring Quest Event (1)": rule_data_list[101],
+    "Adamantite Ring Event (1)": rule_data_list[102],
+    "Platinum Ring Event (1)": rule_data_list[103],
+    "Mythril Ring Event (1)": rule_data_list[104],
+    "Iridium Ring Event (1)": rule_data_list[105],
+    "Control Device Password 2 Event (1)": rule_data_list[106],
+    "Misery's Bead Event (1)": rule_data_list[107],
+    "Amur's Sphere Event (1)": rule_data_list[108],
+    "Innocence's Sacred Sphere Event (1)": rule_data_list[109],
+    "Sword of Lachesis Event (1)": rule_data_list[110],
     "Gorgyra Fragment Event (1)": rule_data_list[0],
-    "Orb of Clotho Event (1)": rule_data_list[106],
-    "Mirror of Atropos Event (1)": rule_data_list[107],
-    "Schwertleite's Flower Event (1)": rule_data_list[108],
-    "Helmwige's Nightshade Event (1)": rule_data_list[109],
-    "Siegrune's Spiritbloom Event (1)": rule_data_list[110],
-    "Rossweisse Skyblossom Event (1)": rule_data_list[111],
+    "Orb of Clotho Event (1)": rule_data_list[111],
+    "Mirror of Atropos Event (1)": rule_data_list[112],
+    "Schwertleite's Flower Event (1)": rule_data_list[113],
+    "Helmwige's Nightshade Event (1)": rule_data_list[114],
+    "Siegrune's Spiritbloom Event (1)": rule_data_list[115],
+    "Rossweisse Skyblossom Event (1)": rule_data_list[116],
     "Book of Shambala Event (1)": rule_data_list[16],
     "Book of Valhalla Event (1)": rule_data_list[0],
-    "Control Device Password 1 Event (1)": rule_data_list[112],
-    "Ugallu Fragment Event (1)": rule_data_list[83],
-    "Waltraute's Flower Event (1)": rule_data_list[113],
-    "Gerhilde's Blossom Event (1)": rule_data_list[114],
-    "Ortlinde's Bloom Event (1)": rule_data_list[115],
-    "Book of Avalon Event (1)": rule_data_list[116],
-    "Time's Stardust Event (1)": rule_data_list[1],
-    "Time's Shell Event (1)": rule_data_list[1],
-    "Time's Coral Event (1)": rule_data_list[1],
-    "Spinning Moonstone Event (1)": rule_data_list[0],
-    "Sparkling Runestone Event (1)": rule_data_list[0],
-    "Astonishing Limestone Event (1)": rule_data_list[0],
-    "Thrilling Milestone Event (1)": rule_data_list[0],
-    "Lovely Starstone Event (1)": rule_data_list[1],
-    "Bubbly Stone Event (1)": rule_data_list[1],
-    "Scorching Firestone Event (1)": rule_data_list[117],
-    "Dewy Bloodstone Event (1)": rule_data_list[0],
-    "Mossy Rosetta Stone Event (1)": rule_data_list[118],
-    "Bittersweet Chiffon Event (1)": rule_data_list[0],
-    "Temulous Muffin Event (1)": rule_data_list[0],
-    "Beloved Cinnamon Event (1)": rule_data_list[0],
-    "Selfish Pancake Event (1)": rule_data_list[0],
-    "Farewell Madeleine Event (1)": rule_data_list[0],
-    "Teatime Mont Blanc Event (1)": rule_data_list[1],
-    "Dishonest Mille-feuille Event (1)": rule_data_list[1],
-    "Pink Parfait Event (1)": rule_data_list[119],
-    "Black Hole Gem Event (1)": rule_data_list[82],
+    "Control Device Password 1 Event (1)": rule_data_list[117],
+    "Ugallu Fragment Event (1)": rule_data_list[88],
+    "Waltraute's Flower Event (1)": rule_data_list[118],
+    "Gerhilde's Blossom Event (1)": rule_data_list[119],
+    "Ortlinde's Bloom Event (1)": rule_data_list[120],
+    "Book of Avalon Event (1)": rule_data_list[121],
+    "Black Hole Gem Event (1)": rule_data_list[87],
     "Goblin Fragment Event (1)": rule_data_list[0],
-    "Fragment of Invincibility Event (1)": rule_data_list[82],
-    "Ochu Fragment Event (1)": rule_data_list[82],
-    "Long Gui Fragment Event (1)": rule_data_list[82],
-    "Yomi Fragment Event (1)": rule_data_list[120],
-    "Woolly Stone Event (1)": rule_data_list[121],
-    "Chocobo access Event (1)": rule_data_list[122],
-    "Chocochick Down Event (1)": rule_data_list[0],
-    "Priceless Gift Event (1)": rule_data_list[0],
-    "Setzer's Dice Event (1)": rule_data_list[0],
-    "Lucky Coin Event (1)": rule_data_list[0],
-    "Chaos Crystal Event (1)": rule_data_list[0],
-    "Idea Circuit Event (1)": rule_data_list[123],
-    "Enigma Codex Event (1)": rule_data_list[124],
-    "Difference Engine Event (1)": rule_data_list[50],
+    "Fragment of Invincibility Event (1)": rule_data_list[87],
+    "Ochu Fragment Event (1)": rule_data_list[87],
+    "Long Gui Fragment Event (1)": rule_data_list[87],
+    "Yomi Fragment Event (1)": rule_data_list[122],
+    "Woolly Stone Event (1)": rule_data_list[123],
+    "Chocobo access Event (1)": rule_data_list[124],
+    "Idea Circuit Event (1)": rule_data_list[125],
+    "Enigma Codex Event (1)": rule_data_list[126],
+    "Difference Engine Event (1)": rule_data_list[54],
     "Entropy Board Event (1)": rule_data_list[0],
-    "Twilight Fragment Alpha Event (1)": rule_data_list[125],
-    "Ray's Last Light Event (1)": rule_data_list[126],
-    "Sarge's Last Light Event (1)": rule_data_list[127],
-    "Falcon's Compass Event (1)": rule_data_list[128],
-    "Twilight Fragment Beta Event (1)": rule_data_list[129],
+    "Twilight Fragment Alpha Event (1)": rule_data_list[127],
+    "Ray's Last Light Event (1)": rule_data_list[128],
+    "Sarge's Last Light Event (1)": rule_data_list[129],
+    "Falcon's Compass Event (1)": rule_data_list[130],
+    "Twilight Fragment Beta Event (1)": rule_data_list[131],
     "Thunder's Last Light Event (1)": rule_data_list[0],
-    "Blitz Squadron Mission Report Event (1)": rule_data_list[130],
-    "Words of Light Event (1)": rule_data_list[131],
-    "Father's Song Event (1)": rule_data_list[131],
-    "Academic Rank: Monster Professor Event (1)": rule_data_list[132],
+    "Blitz Squadron Mission Report Event (1)": rule_data_list[132],
+    "Words of Light Event (1)": rule_data_list[133],
+    "Father's Song Event (1)": rule_data_list[133],
+    "Academic Rank: Monster Professor Event (1)": rule_data_list[134],
     "Quiz Rank: Private Event (1)": rule_data_list[1],
     "Quiz Rank: Sergeant Event (1)": rule_data_list[1],
     "Quiz Rank: Lieutenant Event (1)": rule_data_list[1],
@@ -1612,9 +1620,9 @@ location_rule_data_table: Dict[str, Rule[Any]] = {
     "Access h_dd_NA0900 Event (1)": rule_data_list[0],
     "Access h_sp_NA0001 Event (1)": rule_data_list[0],
     "Access h_sp_NA0100 Event (1)": rule_data_list[0],
-    "Gysahl Greens in shop Event (1)": rule_data_list[133],
+    "Gysahl Greens in shop Event (1)": rule_data_list[135],
     "Access Final Bosses Event (1)": rule_data_list[0],
-    "Win! Event (1)": rule_data_list[134],
+    "Win! Event (1)": rule_data_list[136],
 }
 
 item_rule_data_table: Dict[str, Callable[[Item], bool]] = {
@@ -1623,69 +1631,69 @@ item_rule_data_table: Dict[str, Callable[[Item], bool]] = {
 entrance_rule_data_table: Dict[Tuple[str, str], Rule[Any]] = {
     ("Historia Crux", "hs_hmaa_def"): rule_data_list[0],
     ("Historia Crux", "hs_hmaa10_zz"): rule_data_list[0],
-    ("h_hm_AD0003", "hs_hmaa01_bj"): rule_data_list[135],
-    ("h_hm_AD0700", "hs_hmha01_ac"): rule_data_list[136],
+    ("h_hm_AD0003", "hs_hmaa01_bj"): rule_data_list[137],
+    ("h_hm_AD0700", "hs_hmha01_ac"): rule_data_list[138],
     ("h_hp_AD0003", "hs_hpaa01_zz"): rule_data_list[0],
-    ("h_bj_AD0005", "hs_bjaa02_zz"): rule_data_list[137],
-    ("h_bj_AD0005", "hs_bjaa01_gy"): rule_data_list[138],
-    ("h_bj_AD0005", "hs_bjaa03_bj"): rule_data_list[139],
+    ("h_bj_AD0005", "hs_bjaa02_zz"): rule_data_list[139],
+    ("h_bj_AD0005", "hs_bjaa01_gy"): rule_data_list[140],
+    ("h_bj_AD0005", "hs_bjaa03_bj"): rule_data_list[141],
     ("h_bj_AD0005", "h_bj_AD0005|h_bj_AD0300"): rule_data_list[0],
     ("h_bj_AD0005", "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300"): rule_data_list[0],
     ("h_bj_AD0100", "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300"): rule_data_list[0],
-    ("h_bj_AD0300", "hs_bjda01_gy"): rule_data_list[140],
+    ("h_bj_AD0300", "hs_bjda01_gy"): rule_data_list[142],
     ("h_bj_AD0300", "h_bj_AD0005|h_bj_AD0300"): rule_data_list[0],
     ("h_bj_AD0300", "h_bj_AD0005|h_bj_AD0100|h_bj_AD0300"): rule_data_list[0],
-    ("h_gy_AD0010", "hs_gyaa01_gw"): rule_data_list[141],
+    ("h_gy_AD0010", "hs_gyaa01_gw"): rule_data_list[143],
     ("h_gy_AD0010", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
-    ("h_gy_AD0100", "hs_gyba01_sn"): rule_data_list[142],
+    ("h_gy_AD0100", "hs_gyba01_sn"): rule_data_list[144],
     ("h_gy_AD0100", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0100", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0200", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gy_AD0200", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
-    ("h_gh_AD0010", "hs_ghaa02_gt"): rule_data_list[143],
-    ("h_gh_AD0010", "hs_ghaa01_cs"): rule_data_list[144],
+    ("h_gh_AD0010", "hs_ghaa02_gt"): rule_data_list[145],
+    ("h_gh_AD0010", "hs_ghaa01_cs"): rule_data_list[146],
     ("h_gh_AD0010", "h_gh_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
     ("h_gh_AD0010", "h_gh_AD0010|h_gy_AD0010|h_gy_AD0100|h_gy_AD0200"): rule_data_list[0],
-    ("h_gw_AD0200", "hs_gwca01_zz"): rule_data_list[145],
+    ("h_gw_AD0200", "hs_gwca01_zz"): rule_data_list[147],
     ("h_gw_AD0200", "h_gw_AD0200|h_gw_AD0300|h_gw_AD0400"): rule_data_list[0],
-    ("h_gw_AD0300", "hs_gwda01_gw"): rule_data_list[146],
+    ("h_gw_AD0300", "hs_gwda01_gw"): rule_data_list[148],
     ("h_gw_AD0300", "h_gw_AD0200|h_gw_AD0300|h_gw_AD0400"): rule_data_list[0],
     ("h_gw_AD0400", "h_gw_AD0200|h_gw_AD0300|h_gw_AD0400"): rule_data_list[0],
-    ("h_sn_AD0300", "hs_snda01_zz"): rule_data_list[147],
-    ("h_sn_AD0300", "hs_snda02_gd"): rule_data_list[148],
-    ("h_sn_AD0300", "hs_snda03_ac"): rule_data_list[149],
+    ("h_sn_AD0300", "hs_snda01_zz"): rule_data_list[149],
+    ("h_sn_AD0300", "hs_snda02_gd"): rule_data_list[150],
+    ("h_sn_AD0300", "hs_snda03_ac"): rule_data_list[151],
     ("h_sn_AD0300", "h_sn_AD0300|h_sn_AD0400"): rule_data_list[0],
     ("h_sn_AD0400", "h_sn_AD0300|h_sn_AD0400"): rule_data_list[0],
-    ("h_gd_NA0000", "hs_gdza01_vp"): rule_data_list[150],
-    ("h_ac_AD0400", "hs_acea01_gt"): rule_data_list[151],
-    ("h_ac_AD0400", "hs_acea02_gy"): rule_data_list[152],
+    ("h_gd_NA0000", "hs_gdza01_vp"): rule_data_list[152],
+    ("h_ac_AD0400", "hs_acea01_gt"): rule_data_list[153],
+    ("h_ac_AD0400", "hs_acea02_gy"): rule_data_list[154],
     ("h_ac_AD0400", "h_aa_AD0400|h_ac_AD0400"): rule_data_list[0],
-    ("h_ac_AD0500", "hs_acfa01_zz"): rule_data_list[38],
-    ("h_aa_AD0400", "hs_aaea02_sp"): rule_data_list[153],
-    ("h_aa_AD0400", "hs_aaea01_vp"): rule_data_list[154],
+    ("h_ac_AD0500", "hs_acfa01_zz"): rule_data_list[42],
+    ("h_aa_AD0400", "hs_aaea02_sp"): rule_data_list[155],
+    ("h_aa_AD0400", "hs_aaea01_vp"): rule_data_list[156],
     ("h_aa_AD0400", "h_aa_AD0400|h_ac_AD0400"): rule_data_list[0],
-    ("h_gt_AD0200", "hs_gtca01_zz"): rule_data_list[155],
-    ("h_gt_AD0200", "hs_gtca02_gw"): rule_data_list[156],
+    ("h_gt_AD0200", "hs_gtca01_zz"): rule_data_list[157],
+    ("h_gt_AD0200", "hs_gtca02_gw"): rule_data_list[158],
     ("h_vp_AD0010", "h_vp_AD0010|h_vp_AD0200"): rule_data_list[0],
     ("h_vp_AD0200", "h_vp_AD0010|h_vp_AD0200"): rule_data_list[0],
-    ("h_dd_AD0700", "hs_ddha01_zz"): rule_data_list[157],
-    ("h_dd_AD0700", "hs_ddha02_bj"): rule_data_list[158],
+    ("h_dd_AD0700", "hs_ddha01_zz"): rule_data_list[159],
+    ("h_dd_AD0700", "hs_ddha02_bj"): rule_data_list[160],
     ("h_sp_NA0001", "hs_spza02_ac"): rule_data_list[0],
     ("h_sp_NA0001", "h_sp_NA0001|h_sp_NA0100"): rule_data_list[0],
-    ("h_sp_NA0100", "hs_spza03_hp"): rule_data_list[159],
+    ("h_sp_NA0100", "hs_spza03_hp"): rule_data_list[161],
     ("h_sp_NA0100", "h_sp_NA0001|h_sp_NA0100"): rule_data_list[0],
     ("h_zz_NA0910", "hs_bjaa91_gd"): rule_data_list[1],
-    ("h_zz_NA0910", "hs_bjaa02_sn"): rule_data_list[160],
+    ("h_zz_NA0910", "hs_bjaa02_sn"): rule_data_list[162],
     ("h_zz_NA0920", "hs_gwca92_gw"): rule_data_list[1],
-    ("h_zz_NA0920", "hs_gwca01_gh"): rule_data_list[145],
+    ("h_zz_NA0920", "hs_gwca01_gh"): rule_data_list[147],
     ("h_zz_NA0930", "hs_snda93_sn"): rule_data_list[0],
-    ("h_zz_NA0930", "hs_snda01_cl"): rule_data_list[147],
+    ("h_zz_NA0930", "hs_snda01_cl"): rule_data_list[149],
     ("h_zz_NA0940", "hs_gtca94_gt"): rule_data_list[0],
-    ("h_zz_NA0940", "hs_gtca01_aa"): rule_data_list[155],
+    ("h_zz_NA0940", "hs_gtca01_aa"): rule_data_list[157],
     ("h_zz_NA0950", "hs_hpaa95_hm"): rule_data_list[0],
     ("h_zz_NA0950", "hs_hpaa01_dd"): rule_data_list[0],
     ("h_zz_NA0960", "hs_ddha96_dd"): rule_data_list[0],
-    ("h_zz_NA0960", "hs_ddha01_hm"): rule_data_list[161],
+    ("h_zz_NA0960", "hs_ddha01_hm"): rule_data_list[163],
     ("h_zz_NA0970", "hs_hmaa11_va"): rule_data_list[0],
     ("h_zz_NA0970", "hs_hmaa12_cl"): rule_data_list[0],
     ("h_zz_NA0970", "hs_hmaa13_cs"): rule_data_list[0],

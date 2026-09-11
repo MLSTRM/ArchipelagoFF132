@@ -263,86 +263,6 @@ event_data_table: Dict[str, FF132EventData] = {
         region="h_gy_AD0200",
         item="Book of Avalon"
     ),
-    "Time's Stardust Event (1)": FF132EventData(
-        region="h_gw_AD0200",
-        item="Time's Stardust"
-    ),
-    "Time's Shell Event (1)": FF132EventData(
-        region="h_gw_AD0200",
-        item="Time's Shell"
-    ),
-    "Time's Coral Event (1)": FF132EventData(
-        region="h_gw_AD0200",
-        item="Time's Coral"
-    ),
-    "Spinning Moonstone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Spinning Moonstone"
-    ),
-    "Sparkling Runestone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Sparkling Runestone"
-    ),
-    "Astonishing Limestone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Astonishing Limestone"
-    ),
-    "Thrilling Milestone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Thrilling Milestone"
-    ),
-    "Lovely Starstone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Lovely Starstone"
-    ),
-    "Bubbly Stone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Bubbly Stone"
-    ),
-    "Scorching Firestone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Scorching Firestone"
-    ),
-    "Dewy Bloodstone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Dewy Bloodstone"
-    ),
-    "Mossy Rosetta Stone Event (1)": FF132EventData(
-        region="h_gw_AD0300",
-        item="Mossy Rosetta Stone"
-    ),
-    "Bittersweet Chiffon Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Bittersweet Chiffon"
-    ),
-    "Temulous Muffin Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Tremulous Muffin"
-    ),
-    "Beloved Cinnamon Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Beloved Cinnamon"
-    ),
-    "Selfish Pancake Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Selfish Pancake"
-    ),
-    "Farewell Madeleine Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Farewell Madeleine"
-    ),
-    "Teatime Mont Blanc Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Teatime Mont Blanc"
-    ),
-    "Dishonest Mille-feuille Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Dishonest Mille-feuille"
-    ),
-    "Pink Parfait Event (1)": FF132EventData(
-        region="h_gw_AD0400",
-        item="Pink Parfait"
-    ),
     "Black Hole Gem Event (1)": FF132EventData(
         region="h_gd_NA0000",
         item="Black Hole Gem"
@@ -374,26 +294,6 @@ event_data_table: Dict[str, FF132EventData] = {
     "Chocobo access Event (1)": FF132EventData(
         region="h_gd_NA0000",
         item="gd_choco"
-    ),
-    "Chocochick Down Event (1)": FF132EventData(
-        region="h_cs_NA0000",
-        item="Chocochick Down"
-    ),
-    "Priceless Gift Event (1)": FF132EventData(
-        region="h_cs_NA0000",
-        item="Just 1 gil!"
-    ),
-    "Setzer's Dice Event (1)": FF132EventData(
-        region="h_cs_NA0000",
-        item="Setzer's Dice"
-    ),
-    "Lucky Coin Event (1)": FF132EventData(
-        region="h_cs_NA0000",
-        item="Lucky Coin"
-    ),
-    "Chaos Crystal Event (1)": FF132EventData(
-        region="h_cs_NA0000",
-        item="Chaos Crystal"
     ),
     "Idea Circuit Event (1)": FF132EventData(
         region="h_gt_AD0200",
