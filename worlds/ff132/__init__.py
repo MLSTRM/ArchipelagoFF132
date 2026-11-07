@@ -322,12 +322,13 @@ class FF132World(World):
             "archipelago": {
                 "world_version": self.world_version.as_simple_string(),
                 # This is the "API" version not the world version - world specific bugs can be fixed/incremented safely without requiring a standalone patch
-                "version": '0.3.0',
+                "version": '0.3.1',
                 "used_items": list(self.used_items),
                 "spheres": spheres,
                 "item_placements": item_placements,
                 "local_item_placements": local_item_placements,
                 "allow_dlc_items": bool(self.options.allow_dlc_items),
+                "allow_dlc_locations": bool(self.options.allow_dlc_locations),
                 "fully_remote_items": self.options.fully_remote_items.value,
                 "area_graph": self.serialise_area_graph(),
                 "win_condition": {
@@ -370,7 +371,15 @@ class FF132World(World):
         return {
             "options": {
                 "fully_remote_items": self.options.fully_remote_items.value,
-                "allow_dlc_items": self.options.allow_dlc_items.value
+                "allow_dlc_items": self.options.allow_dlc_items.value,
+                "win_condition": {
+                    "type": self.options.win_condition.value,
+                    "require_final": self.options.win_condition_require_final.value,
+                    "frag_count": self.options.win_condition_fragment_hunt.value
+                },
+                "shuffle_crux": self.options.shuffle_historia_crux.value,
+                "fixed_crux_start": self.options.fixed_crux_start.value,
+                "allow_dlc_locations": self.options.allow_dlc_locations.value
             },
             "area_graph": self.serialise_area_graph()
         }
@@ -384,8 +393,14 @@ class FF132World(World):
         # returning slot_data so it regens, giving it back in multiworld.re_gen_passthrough
         interpreted = {
             "options": {
+                "shuffle_historia_crux": slot_data["options"]["shuffle_crux"],
+                "allow_dlc_items": slot_data["options"]["allow_dlc_items"],
                 "fully_remote_items": slot_data["options"]["fully_remote_items"],
-                "allow_dlc_items": slot_data["options"]["allow_dlc_items"]
+                "allow_dlc_locations": slot_data["options"]["allow_dlc_locations"],
+                "fixed_crux_start": slot_data["options"]["fixed_crux_start"],
+                "win_condition": slot_data["options"]["win_condition"]["type"],
+                "win_condition_fragment_hunt": slot_data["options"]["win_condition"]["frag_count"],
+                "win_condition_require_final": slot_data["options"]["win_condition"]["require_final"]
             },
             "area_graph": parse_area_graph(slot_data["area_graph"])
         }
@@ -403,10 +418,17 @@ class FF132World(World):
         if not slot_data:
             return None
 
+        logging.info(json.dumps(slot_data))
+
         # Parse out any options that UT requires
-        self.options.fully_remote_items.value = slot_data["options"]["fully_remote_items"]
+        self.options.shuffle_historia_crux.value = slot_data["options"]["shuffle_historia_crux"]
         self.options.allow_dlc_items.value = slot_data["options"]["allow_dlc_items"]
-        self.options.shuffle_historia_crux.value = True
+        self.options.fully_remote_items.value = slot_data["options"]["fully_remote_items"]
+        self.options.allow_dlc_locations.value = slot_data["options"]["allow_dlc_locations"]
+        self.options.fixed_crux_start.value = slot_data["options"]["fixed_crux_start"]
+        self.options.win_condition.value = slot_data["options"]["win_condition"]
+        self.options.win_condition_fragment_hunt.value = slot_data["options"]["win_condition_fragment_hunt"]
+        self.options.win_condition_require_final.value = slot_data["options"]["win_condition_require_final"]
 
 
 def parse_area_graph(data: Dict[str, Any]) -> Dict[str, FF132AreaGraphNode]:

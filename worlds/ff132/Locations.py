@@ -2685,103 +2685,103 @@ location_data_table: Dict[str, FF132LocationData] = {
         type="treasure",
         str_id="zfrgcmn_vpca005"
     ),
-    "Vile Peaks: 200AF - Map of the Vile Peaks": FF132LocationData(
-        region="h_vp_AD0200",
-        address=382,
-        classification=LocationProgressType.DEFAULT,
-        type="treasure",
-        str_id="ztmap_vp"
-    ),
     "Vile Peaks: 200AF - Torreno's Last Light": FF132LocationData(
         region="h_vp_AD0200",
-        address=383,
+        address=382,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_vpca001"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Central northwest": FF132LocationData(
         region="h_vp_AD0010",
-        address=384,
+        address=383,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_011"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Central west": FF132LocationData(
         region="h_vp_AD0010",
-        address=385,
+        address=384,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_002"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin East": FF132LocationData(
         region="h_vp_AD0010",
-        address=386,
+        address=385,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_003"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Circular platform": FF132LocationData(
         region="h_vp_AD0010",
-        address=387,
+        address=386,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_005"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Final ledge": FF132LocationData(
         region="h_vp_AD0010",
-        address=388,
+        address=387,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_007"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin Central east": FF132LocationData(
         region="h_vp_AD0010",
-        address=389,
+        address=388,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_008"
     ),
-    "Vile Peaks: 10AF - Wrack and Ruin Central southwest": FF132LocationData(
+    "Vile Peaks: 10AF - Wrack and Ruin Central southwest reveal": FF132LocationData(
         region="h_vp_AD0010",
-        address=390,
+        address=389,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_009"
     ),
     "Vile Peaks: 10AF - Wrack and Ruin North alcove": FF132LocationData(
         region="h_vp_AD0010",
-        address=391,
+        address=390,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_010"
     ),
     "Vile Peaks: 10AF - Baxter's Last Light": FF132LocationData(
         region="h_vp_AD0010",
-        address=392,
+        address=391,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="zfrgcmn_vpba001"
     ),
     "Vile Peaks: 200AF/10AF - Dismal Dunescape North Advanced reveal": FF132LocationData(
         region="h_vp_AD0010|h_vp_AD0200",
-        address=393,
+        address=392,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_004"
     ),
     "Vile Peaks: 200AF/10AF - Another Man's Treasure West alcove": FF132LocationData(
         region="h_vp_AD0010|h_vp_AD0200",
-        address=394,
+        address=393,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_001"
     ),
     "Vile Peaks: 200AF/10AF - Another Man's Treasure West": FF132LocationData(
         region="h_vp_AD0010|h_vp_AD0200",
-        address=395,
+        address=394,
         classification=LocationProgressType.DEFAULT,
         type="treasure",
         str_id="tre_vpba_006"
+    ),
+    "Vile Peaks: 200AF/10AF - Map of the Vile Peaks": FF132LocationData(
+        region="h_vp_AD0010|h_vp_AD0200",
+        address=395,
+        classification=LocationProgressType.DEFAULT,
+        type="treasure",
+        str_id="ztmap_vp"
     ),
     "Valhalla: ???AF - Paradox Scope": FF132LocationData(
         region="h_va_NA0000",
